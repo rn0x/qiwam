@@ -50,22 +50,42 @@
 
 ## اللقطات
 
-20 لقطة تسويقية جاهزة لمتجر Google Play بدقة **1080×1920 (9:16)** وبتنسيق JPEG. هذه أبرزها:
+20 لقطة تسويقية جاهزة لمتجر Google Play بدقة **1080×1920 (9:16)** وبتنسيق JPEG — جميعها معروضة هنا بأسلوب هوية قِوام:
 
-<table>
+<table dir="rtl">
   <tr>
-    <td align="center"><img src="store/play/screenshots/01-onboarding-welcome.jpg" width="220" alt="رحلة التهيئة الأولى في قِوام"><br><sub>تهيئة من 6 خطوات تستأنف تلقائياً</sub></td>
-    <td align="center"><img src="store/play/screenshots/05-home-dashboard.jpg" width="220" alt="الشاشة الرئيسية"><br><sub>يومك كله في شاشة واحدة</sub></td>
-    <td align="center"><img src="store/play/screenshots/07-ai-meal-analysis.jpg" width="220" alt="تحليل الوجبة بالذكاء المحلي"><br><sub>تحليل الوجبة بالذكاء المحلي</sub></td>
+    <td align="center"><img src="store/play/screenshots/01-onboarding-welcome.jpg" width="190" alt="تهيئة من 6 خطوات"><br><sub>01 — تهيئة من 6 خطوات</sub></td>
+    <td align="center"><img src="store/play/screenshots/02-profile-bmi.jpg" width="190" alt="بياناتك ومؤشر كتلة الجسم"><br><sub>02 — بياناتك ومؤشر كتلة الجسم</sub></td>
+    <td align="center"><img src="store/play/screenshots/03-goal-lifestyle.jpg" width="190" alt="هدفك ونمط حياتك"><br><sub>03 — هدفك ونمط حياتك</sub></td>
+    <td align="center"><img src="store/play/screenshots/04-personal-plan.jpg" width="190" alt="خطتك التقديرية"><br><sub>04 — خطتك التقديرية</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="store/play/screenshots/08-ai-coach.jpg" width="220" alt="المدرب الذكي المحلي"><br><sub>مدرب ذكي خاص بجهازك</sub></td>
-    <td align="center"><img src="store/play/screenshots/09-local-models.jpg" width="220" alt="النماذج المحلية"><br><sub>ذكاء محلي بلا إنترنت</sub></td>
-    <td align="center"><img src="store/play/screenshots/11-product-library.jpg" width="220" alt="مكتبة المنتجات الغذائية"><br><sub>518,251 منتجاً في متناول يدك</sub></td>
+    <td align="center"><img src="store/play/screenshots/05-home-dashboard.jpg" width="190" alt="الرئيسية اليومية"><br><sub>05 — الرئيسية اليومية</sub></td>
+    <td align="center"><img src="store/play/screenshots/06-add-meal.jpg" width="190" alt="أضف وجبتك بأي طريقة"><br><sub>06 — أضف وجبتك بأي طريقة</sub></td>
+    <td align="center"><img src="store/play/screenshots/07-ai-meal-analysis.jpg" width="190" alt="تحليل الوجبة بالذكاء المحلي"><br><sub>07 — تحليل الوجبة بالذكاء المحلي</sub></td>
+    <td align="center"><img src="store/play/screenshots/08-ai-coach.jpg" width="190" alt="المدرب الذكي المحلي"><br><sub>08 — المدرب الذكي المحلي</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="store/play/screenshots/09-local-models.jpg" width="190" alt="النماذج المحلية دون إنترنت"><br><sub>09 — النماذج المحلية دون إنترنت</sub></td>
+    <td align="center"><img src="store/play/screenshots/10-barcode-scanner.jpg" width="190" alt="ماسح الباركود"><br><sub>10 — ماسح الباركود</sub></td>
+    <td align="center"><img src="store/play/screenshots/11-product-library.jpg" width="190" alt="مكتبة 518,251 منتجاً"><br><sub>11 — مكتبة 518,251 منتجاً</sub></td>
+    <td align="center"><img src="store/play/screenshots/12-meals-distribution.jpg" width="190" alt="توزيع الوجبات بذكاء"><br><sub>12 — توزيع الوجبات بذكاء</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="store/play/screenshots/13-weekly-plan.jpg" width="190" alt="الخطة الأسبوعية"><br><sub>13 — الخطة الأسبوعية</sub></td>
+    <td align="center"><img src="store/play/screenshots/14-training-hub.jpg" width="190" alt="مركز التدريب"><br><sub>14 — مركز التدريب</sub></td>
+    <td align="center"><img src="store/play/screenshots/15-training-session.jpg" width="190" alt="جلسة التمرين"><br><sub>15 — جلسة التمرين</sub></td>
+    <td align="center"><img src="store/play/screenshots/16-exercise-guide.jpg" width="190" alt="دليل التمارين بالتفصيل"><br><sub>16 — دليل التمارين بالتفصيل</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="store/play/screenshots/17-progress.jpg" width="190" alt="تقدّمك بالأرقام"><br><sub>17 — تقدّمك بالأرقام</sub></td>
+    <td align="center"><img src="store/play/screenshots/18-share-card.jpg" width="190" alt="بطاقة مشاركة الخطوات"><br><sub>18 — بطاقة مشاركة الخطوات</sub></td>
+    <td align="center"><img src="store/play/screenshots/19-reminders.jpg" width="190" alt="التذكيرات الذكية"><br><sub>19 — التذكيرات الذكية</sub></td>
+    <td align="center"><img src="store/play/screenshots/20-privacy.jpg" width="190" alt="خصوصية وبيانات محلية"><br><sub>20 — خصوصية وبيانات محلية</sub></td>
   </tr>
 </table>
 
-كل اللقطات في [`store/play/screenshots/`](store/play/screenshots/) — 20 صورة بدقة 1080×1920 وبتنسيق JPEG.
+كل اللقطات في [`store/play/screenshots/`](store/play/screenshots/). يسمح Play Console بحد أقصى 8 لقطات لشاشة الهاتف؛ الترتيب المقترح للرفع في [`docs/STORE_ASSETS.md`](docs/STORE_ASSETS.md).
 
 <table>
   <tr>

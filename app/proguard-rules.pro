@@ -1,0 +1,15 @@
+# QIWAM release rules
+-keep class me.rn0x.qiwam.data.local.** { *; }
+-keep class me.rn0x.qiwam.domain.nutrition.MealTablesData { *; }
+-keep class me.rn0x.qiwam.domain.nutrition.MealGoal { *; }
+-keep class me.rn0x.qiwam.domain.nutrition.MealTableCell { *; }
+-keep class me.rn0x.qiwam.domain.nutrition.MealTarget { *; }
+-keep class me.rn0x.qiwam.domain.nutrition.MealTableVariation { *; }
+-keep class me.rn0x.qiwam.domain.nutrition.MealTableMeal { *; }
+-keep class me.rn0x.qiwam.domain.nutrition.MealTableIngredient { *; }
+-keep class me.rn0x.qiwam.domain.nutrition.MealNutrition { *; }
+-keep class me.rn0x.qiwam.ai.VlmBridge { *; }
+-keep class com.google.gson.** { *; }
+-keep class ai.onnxruntime.** { *; }
+-dontwarn ai.onnxruntime.**
+-keep class androidx.health.connect.client.** { *; }

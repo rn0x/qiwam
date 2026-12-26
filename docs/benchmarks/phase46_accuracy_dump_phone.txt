@@ -1,0 +1,14 @@
+﻿=== Phase 46 accuracy evidence (2026-12-25 14:30) ===
+--- logcat QiwamSteps ---
+12-25 14:29:24.206 11281 11281 I QiwamSteps: tracking started source=step_counter registered=true
+12-25 14:29:55.730 11719 11719 I QiwamSteps: tracking started source=step_counter registered=true
+12-25 14:30:05.664 12688 12688 I QiwamSteps: tracking started source=step_counter registered=true
+--- dumpsys activity services ---
+  * ServiceRecord{4b92a6 u0 me.rn0x.qiwam/.services.StepCounterService c:me.rn0x.qiwam}
+    intent={cmp=me.rn0x.qiwam/.services.StepCounterService}
+--- dumpsys notification ---
+                android.title=String (┘╪┤╪د╪╖ ╪د┘┘è┘ê┘à ظت ┘é┘┘ê╪د┘à)
+                android.text=String (2,062 ┘à┘ 8,000 ╪«╪╖┘ê╪ر ظت ╪ص╪▒┘é 128 ╪│╪╣╪▒╪ر ظت ╪د┘┘à╪ز╪ذ┘é┘è 5,938)
+--- today activity row (sensor+manual) ---
+2026-12-25: 2,062 steps, 1.45 km, 20 min, 128 kcal, source=sensor
+--- tests: 201/201 in 26 classes (StepPedometerTest 11) ; verify-model: VERIFY OK ---

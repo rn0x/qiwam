@@ -1,0 +1,22 @@
+﻿version=llama.cpp b13435 + mtmd / QIWAM Gemma 4 E2B bridge 2.2 (vision visible+hidden JSON + text meal ideation + sampled coach chat)
+bridgeAvailable=true
+gemmaReady=true llm=3349516256 mmproj=557368096
+question=وش يعني RPE وكيف أستخدمه؟
+deep=false
+userProfile=ريان المالكي goal=خسارة الوزن target=2207 meals=4 water=6750 exercises=177 plans=8
+source=GEMMA agent=WORKOUT elapsedMs=35823 replyLatencyMs=35786
+stages=أقرأ بياناتك وسجلك… | أصوغ الرد النهائي…
+suggestions=تمرين منزلي سريع | تمارين البطن | تمارين الإطالة
+thinking=
+answerChars=736
+answerStart
+مرحباً بك يا ريان! سأشرح لك مفهوم RPE وكيف يمكنك استخدامه بفعالية في رحلتك. هذا المقياس يساعدك على معرفة مدى صعوبة التمرين الذي تقوم به.
+• ما هو RPE؟ هو مقياس للجهد المدرك (Rate of Perceived Exertion)، وهو مقياس من 1 إلى 10 لتحديد مدى صعوبة التمرين بالنسبة لك.
+• كيف تستخدمه؟
+• RPE 10: يعني أنك وصلت إلى الفشل التام ولا تستطيع أداء أي تكرار إضافي.
+• RPE 8: يعني أنك كنت تستطيع أداء تكرارين إضافيين قبل أن تفشل.
+• الهدف: لبناء العضلات، نسعى عادةً لأن تكون معظم مجموعاتك بين RPE 7 و RPE 9 (أي أنك تترك تكرارين أو ثلاثة في الخزان).
+• نصيحة لك: ابدأ بمستويات أقل من 8 في التمارين الجديدة أو عندما تبدأ بتعلم حركة معينة. هذا يضمن أنك تتدرب بفعالية دون إرهاق مفرط.
+
+هل تود أن نخطط لبرنامج تدريبي معين ونحدد فيه مستويات RPE المناسبة لكل تمرين؟
+answerEnd

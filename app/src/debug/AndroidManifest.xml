@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- موجود فقط في بناء debug لاختبار النموذج الذكي آلياً على الأجهزة عبر adb دون لمس الواجهة -->
+    <application>
+        <activity
+            android:name=".debug.DebugVlmActivity"
+            android:exported="true"
+            android:showWhenLocked="true"
+            android:turnScreenOn="true" />
+        <activity
+            android:name=".debug.DebugUiPreviewActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugPlanPreviewActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugSplashActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugShareCardActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugMealHistoryActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugNutritionClearActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugTrainingActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugCoachActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugMealTablesActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugVoiceActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugAddMealActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugProgressPreviewActivity"
+            android:exported="true" />
+        <activity
+            android:name=".debug.DebugExitDialogActivity"
+            android:exported="true" />
+        <receiver
+            android:name=".debug.DebugVlmReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="me.rn0x.qiwam.DEBUG_VLM" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

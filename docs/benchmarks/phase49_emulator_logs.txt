@@ -1,0 +1,26 @@
+# Phase 49 — Emulator verification (emulator-5554, Android 15 / API 35, 1080x2400)
+# Final APK 256,083,345 bytes built 2026-12-26 05:31:47, installed on emulator 05:37
+# Fresh catalog copy tested: files/catalog removed, launch -> copied=true size=201,461,760 bytes in 2017ms
+# Search 'pepsi' in library UI -> 655 results, first page 89ms (screenshot phase49_search_pepsi_emulator.png)
+
+## Package
+versionName=1.0.0
+    lastUpdateTime=2026-12-26 05:37:46
+
+## Files
+total 196756
+-rw------- 1 u0_a160 u0_a160 201461760 2026-12-26 05:37 barcode_catalog.db
+-rw------- 1 u0_a160 u0_a160        12 2026-12-26 05:37 barcode_catalog.version
+
+## Logs (QiwamCatalog / QiwamNav)
+--------- beginning of main
+12-26 05:37:47.862  2712  2712 I QiwamNav: onCreate route=barcode
+12-26 05:37:49.864  2712  2736 I QiwamCatalog: ready copied=true size=201461760 in 2017ms
+12-26 05:37:49.877  2712  2736 I QiwamCatalog: search cat=null q='حليب' -> 3+ in 10ms
+12-26 05:37:49.878  2712  2736 I QiwamCatalog: lookup 6111242101180 -> 6111242101180 (حليب جودة uht لتر)
+12-26 05:37:50.795  2712  2736 I QiwamCatalog: selfcheck search(حليب)=15323 first=حليب جودة uht لتر lookupOk=true catsSum=518251 in 922ms
+12-26 05:37:51.451  2712  2712 I QiwamNav: handle route=barcode
+12-26 05:39:26.400  2712  2712 I QiwamNav: onCreate route=barcode
+12-26 05:39:29.444  2712  2712 I QiwamNav: handle route=barcode
+12-26 05:40:18.121  2712  2737 I QiwamCatalog: search cat=null q='' -> 60+ in 30ms
+12-26 05:40:37.466  2712  2737 I QiwamCatalog: search cat=null q='pepsi' -> 60+ in 89ms

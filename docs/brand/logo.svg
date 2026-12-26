@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>QIWAM — reference-matched Arabic-inspired mark</title>
+  <desc>Vector reconstruction of the right-hand QIWAM app icon concept: emerald rounded-square tile, white flowing open-loop glyph, two lime dots, and a lime leaf with a dark curved vein.</desc>
+  <defs>
+    <linearGradient id="tile" x1="0.08" y1="0.02" x2="0.94" y2="0.98">
+      <stop offset="0" stop-color="#12C987"/>
+      <stop offset="0.20" stop-color="#0AAB78"/>
+      <stop offset="0.48" stop-color="#087B60"/>
+      <stop offset="0.76" stop-color="#055B49"/>
+      <stop offset="1" stop-color="#003F34"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.10" cy="0.02" r="0.9">
+      <stop offset="0" stop-color="#39E6A7" stop-opacity="0.22"/>
+      <stop offset="0.55" stop-color="#1AC48F" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0E8F72" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lime" x1="0.16" y1="0.04" x2="0.86" y2="0.98">
+      <stop offset="0" stop-color="#E0FF87"/>
+      <stop offset="0.52" stop-color="#C7F36B"/>
+      <stop offset="1" stop-color="#A8EA3D"/>
+    </linearGradient>
+    <linearGradient id="white" x1="0.12" y1="0" x2="0.82" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F7F8F5"/>
+    </linearGradient>
+    <clipPath id="tileClip"><rect x="28" y="28" width="968" height="968" rx="211"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#tileClip)">
+    <rect x="28" y="28" width="968" height="968" fill="url(#tile)"/>
+    <rect x="28" y="28" width="968" height="968" fill="url(#glow)"/>
+    <path d="M28 620 C92 382 257 171 467 77 C604 16 790 19 996 64 L996 996 L28 996 Z" fill="#003F34" opacity="0.09"/>
+    <path d="M28 28 H996 V116 C807 91 628 125 470 205 C269 307 128 474 28 665 Z" fill="#28D79B" opacity="0.065"/>
+    <path d="M28 996 C190 846 350 773 522 745 C690 718 837 754 996 817 V996 Z" fill="#002F29" opacity="0.10"/>
+  </g>
+
+  <!-- Main white glyph faithfully traced from the supplied right-hand reference -->
+  <path d="M 774.8,410.8 Q 771.9,400.7 764.9,387.6 Q 757.8,374.5 747.8,363.8 Q 737.9,353.0 730.2,347.7 Q 722.6,342.3 715.6,338.8 Q 708.5,335.2 690.9,329.8 Q 673.3,324.5 656.9,322.7 Q 640.5,320.9 616.4,322.1 Q 592.4,323.3 571.8,326.9 Q 551.3,330.4 520.2,340.0 Q 489.1,349.5 473.9,356.0 Q 458.6,362.6 439.8,372.7 Q 421.1,382.8 408.7,391.1 Q 396.4,399.5 383.5,410.2 Q 370.6,420.9 360.1,431.6 Q 349.5,442.3 335.4,460.2 Q 321.3,478.1 311.4,494.1 Q 301.4,510.2 296.7,520.9 L 292.0,531.6 L 310.8,514.4 Q 329.5,497.1 342.5,487.0 Q 355.4,476.9 376.5,463.2 Q 397.6,449.5 427.5,434.6 Q 457.4,419.7 478.0,412.6 Q 498.5,405.4 519.0,400.7 Q 539.6,395.9 550.1,394.7 Q 560.7,393.5 575.4,393.5 Q 590.0,393.5 598.2,394.7 Q 606.5,395.9 620.5,401.3 Q 634.6,406.6 640.5,410.8 Q 646.3,415.0 652.2,420.9 Q 658.1,426.9 663.4,435.8 Q 668.6,444.7 671.6,457.2 Q 674.5,469.7 673.9,482.8 Q 673.3,495.9 668.1,513.2 Q 662.8,530.5 658.7,538.8 Q 654.6,547.1 647.5,557.8 Q 640.5,568.6 624.6,585.8 Q 608.8,603.1 597.1,612.6 Q 585.3,622.1 574.8,629.3 Q 564.2,636.4 539.0,649.5 Q 513.8,662.6 483.8,673.3 Q 453.9,684.0 428.1,690.0 Q 402.3,696.0 374.7,698.9 Q 347.1,701.9 327.8,701.9 Q 308.4,701.9 294.3,700.7 Q 280.3,699.5 262.7,696.6 Q 245.1,693.6 231.6,690.0 Q 218.1,686.4 200.5,679.9 Q 182.9,673.3 162.9,662.6 L 143.0,651.9 L 147.7,659.0 Q 152.4,666.2 160.0,675.1 Q 167.6,684.0 178.2,694.2 Q 188.7,704.3 199.3,712.6 Q 209.9,721.0 233.9,735.2 Q 258.0,749.5 284.4,759.7 Q 310.8,769.8 331.3,773.9 Q 351.8,778.1 374.7,779.3 Q 397.6,780.5 424.0,777.5 Q 450.4,774.5 475.0,767.4 Q 499.7,760.3 524.9,748.3 Q 550.1,736.4 562.5,728.7 Q 574.8,721.0 589.4,709.6 Q 604.1,698.3 622.3,681.1 Q 640.5,663.8 648.1,653.7 Q 655.7,643.6 667.5,630.5 Q 679.2,617.4 702.1,595.9 Q 725.0,574.5 734.9,563.8 Q 744.9,553.1 754.9,535.8 Q 764.9,518.5 768.4,509.6 Q 771.9,500.7 774.8,489.4 Q 777.8,478.1 778.9,469.7 Q 780.1,461.4 780.1,448.9 Q 780.1,436.4 778.9,428.7 Q 777.8,420.9 774.8,410.8 Z" fill="url(#white)"/>
+
+  <!-- Two circular lime dots, offset in the original diagonal arrangement -->
+  <circle cx="479.1" cy="280.4" r="51.1" fill="url(#lime)"/>
+  <circle cx="613.5" cy="247.1" r="51.4" fill="url(#lime)"/>
+
+  <!-- Broad, tapered lime leaf, following the reference silhouette -->
+  <path d="M 919,508
+           C 870,552 805,559 747,591
+           C 677,625 642,683 623,747
+           C 615,770 614,800 619,821
+           C 653,778 710,758 762,744
+           C 836,720 888,672 909,612
+           C 918,580 922,542 919,508 Z"
+        fill="url(#lime)"/>
+
+  <!-- The long curved dark vein is a deliberate open negative-space detail -->
+  <path d="M 619,769
+           C 665,691 747,635 839,614
+           C 761,651 670,715 619,769
+           C 631,744 650,723 673,701 Z"
+        fill="#064A3C"/>
+</svg>

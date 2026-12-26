@@ -1,0 +1,19 @@
+﻿model=/storage/emulated/0/Android/data/me.rn0x.qiwam/files/smart_models/whisper/ggml-small-q5_1.bin
+modelExists=true size=190085487
+whisperAvailable=true version=1.9.6 dotprod=true lib=qiwam_whisper_dotprod threads=4
+asset=voice_test_ar.wav wavBytes=152142 samples=76032 seconds=4.75
+sessionOpen=true
+transcribeMs=9833
+transcript=╪ث╪▒╪▓ 30 ╪ش╪▒╪د┘à╪î ╪»╪ش╪د╪ش ┘à╪┤┘ê┘è 100 ╪ش╪▒╪د┘à.
+parsedItems=2 unmatched=[] totalKcal=204.0
+ - curated_core_rice | ╪ث╪▒╪▓ ╪ث╪ذ┘è╪╢ ┘à╪╖╪ذ┘ê╪« | 30.0g | 39.0 kcal | P=0.8 C=8.5 F=0.1
+ - curated_core_chicken | ╪╡╪»╪▒ ╪»╪ش╪د╪ش ┘à╪┤┘ê┘è | 100.0g | 165.0 kcal | P=31.0 C=0.0 F=3.6
+gemmaText=╪ز╪║╪»┘è╪ز ╪╡╪ص┘ ┘â╪ذ╪│╪ر ╪»╪ش╪د╪ش ┘ê┘â┘ê╪ذ ┘╪ذ┘ ┘ê3 ╪ز┘à╪▒╪د╪ز
+gemmaVlmAvailable=true gemmaReady=true
+gemmaMs=9973 suggested=3 raw={"items":[["┘â╪ذ╪│╪ر ╪»╪ش╪د╪ش",1,"bowl"],["┘╪ذ┘",1,"cup"],["╪ز┘à╪▒",3,"piece"]]}
+gemmaVerified=3 of 3 kcal=760.1
+  * eg_22 | ┘â╪ذ╪│╪ر ╪»╪ش╪د╪ش | 300.0g | 486.0 kcal
+  * curated_core_milk | ╪ص┘┘è╪ذ ┘â╪د┘à┘ ╪د┘╪»╪│┘à | 245.0g | 149.5 kcal
+  * usda_168191 | ╪ز┘à╪▒ | 45.0g | 124.7 kcal
+totalMs=20633
+

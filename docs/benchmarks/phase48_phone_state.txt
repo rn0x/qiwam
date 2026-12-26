@@ -1,0 +1,46 @@
+# Phase 48 — Phone verification (HONOR 733a49a8, aurora_global, Android 16)
+# Final APK 253,061,979 bytes built 2026-12-26 04:01:09 — installed 04:50:23
+
+## Package
+versionName=1.0.0
+    lastUpdateTime=٢٠٢٦-١٢-٢٦ ٠٤:٥٠:٢٣
+
+## Catalog & navigation logs
+--------- beginning of main
+12-26 04:50:32.745 18834 18834 I QiwamNav: onCreate route=barcode
+12-26 04:50:33.733 18834 23686 I QiwamCatalog: ready copied=true size=193056768 in 966ms
+12-26 04:50:33.740 18834 23686 I QiwamCatalog: search cat=null q='حليب' -> 3+ in 6ms
+12-26 04:50:33.741 18834 23686 I QiwamCatalog: lookup 6111242101180 -> 6111242101180 (حليب جودة uht لتر)
+12-26 04:50:34.176 18834 23686 I QiwamCatalog: selfcheck search(حليب)=158 first=حليب جودة uht لتر lookupOk=true catsSum=506757 in 443ms
+12-26 04:50:35.215 18834 18834 I QiwamNav: handle route=barcode
+12-26 04:50:39.496 18834 23668 I QiwamCatalog: search cat=null q='' -> 60+ in 2ms
+
+## Steps logs
+--------- beginning of main
+12-26 04:50:33.093 18834 18834 I QiwamSteps: tracking started source=step_counter registered=true
+
+## Data integrity (read-only copy of qiwam.db)
+user_version=3
+meal_entries=27
+water_logs=19
+body_metrics=4
+workout_logs=2
+analyzed_meals=4
+products=0
+chat_messages=1
+products_custom=0 products_builtin=0
+activity_daily=[('2026-12-26', 1161, 0.8190855, 11, 72, 'sensor'), ('2026-12-25', 2126, 1.499893, 21, 132, 'sensor')]
+profile=('ريان المالكي', 138.0, 80.0, 'LOSE')
+
+## StepCounterService
+* ServiceRecord{6fb2a2d u0 me.rn0x.qiwam/.services.StepCounterService c:me.rn0x.qiwam}
+    intent={cmp=me.rn0x.qiwam/.services.StepCounterService}
+    infoAllowStartForeground=[callingPackage: me.rn0x.qiwam; callingUid: 10500; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=me.rn0x.qiwam/.services.StepCounterService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; allowWiu:12; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+    isForeground=true foregroundId=2001 types=0x00000100 foregroundNoti=Notification(channel=qiwam_activity shortcut=null contentView=me.rn0x.qiwam/0x7f0c0020 vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|ONLY_ALERT_ONCE|NO_CLEAR|FOREGROUND_SERVICE|LOCAL_ONLY|SILENT color=0xff0e8f72 actions=1 vis=PRIVATE focusType=null)
+
+## Notification
+NotificationRecord(0x035e9333: pkg=me.rn0x.qiwam user=UserHandle{0} id=٢٠٠١ tag=null importance=٢ key=0|me.rn0x.qiwam|2001|null|10500 bbbc=٠: Notification(channel=qiwam_activity shortcut=null contentView=me.rn0x.qiwam/0x7f0c0020 vibrate=null sound=null defaults=0 flags=ONGOING_EVENT|ONLY_ALERT_ONCE|NO_CLEAR|FOREGROUND_SERVICE|LOCAL_ONLY|SILENT color=0xff0e8f72 actions=1 vis=PRIVATE focusType=null))
+      icon=Icon(typ=RESOURCE pkg=me.rn0x.qiwam id=0x7f070079)
+                android.title=String (نشاط اليوم • قِوام)
+
+## FATAL count=0

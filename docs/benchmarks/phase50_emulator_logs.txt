@@ -1,0 +1,41 @@
+# Phase 50 — Emulator verification (emulator-5554, Android 15 / API 35, 1080x2400)
+# APK: 256,083,345 bytes built 2026-12-26 06:04:02, installed 06:11 (Success in 2.1s)
+# Real back-key flow on MainActivity (Home = root of nav stack):
+#   06:12  BACK #1 -> dialog «هل تريد الخروج؟» over Home; MainActivity still topResumed (phase50_back_dialog_emulator.png)
+#   06:12  BACK #2 -> dialog dismissed; Home visible; MainActivity still topResumed (phase50_back_dismissed_emulator.png)
+#   06:12  Launch route=settings -> BACK -> returns to Home without dialog (screenshot bytes equal home: 851,315)
+#   06:13  BACK -> dialog -> tap «تقييم التطبيق» -> market:// attempted (result -91, no Play Store on AVD)
+#          -> fallback https://play.google.com/store/apps/details?id=me.rn0x.qiwam opened in browser (phase50_rate_store_emulator.png)
+#   06:13  Bring app to front -> BACK -> dialog -> tap «خروج» -> Qiwam task CLOSED (type=CLOSE, numActivities=0)
+#          -> system reveals previous task (browser) (phase50_exited_emulator.png)
+#
+# Captured excerpts (logcat + dumpsys, verbatim):
+#
+## Launch / catalog self-check (06:11:35)
+12-26 06:11:35.154  2898  2920 I QiwamCatalog: ready copied=false size=201461760 in 4ms
+12-26 06:11:35.182  2898  2898 I QiwamNav: onCreate route=null
+12-26 06:11:35.345  2898  2920 I QiwamCatalog: search cat=null q='حليب' -> 3+ in 187ms
+12-26 06:11:35.347  2898  2920 I QiwamCatalog: lookup 6111242101180 -> 6111242101180 (حليب جودة uht لتر)
+12-26 06:11:36.254  2898  2920 I QiwamCatalog: selfcheck search(حليب)=15323 first=حليب جودة uht لتر lookupOk=true catsSum=518251 in 1099ms
+
+## Back #1 at root (06:12) — dialog shown, activity still resumed
+    topResumedActivity=ActivityRecord{19c46f u0 me.rn0x.qiwam/.MainActivity t1504}
+
+## Back #2 — dialog dismissed, activity still resumed (screenshot identical to Home, 851,315 bytes)
+    topResumedActivity=ActivityRecord{19c46f u0 me.rn0x.qiwam/.MainActivity t1504}
+
+## Back from sub-page (route=settings) — returns to Home without dialog
+    topResumedActivity=ActivityRecord{bd00a54 u0 me.rn0x.qiwam/.MainActivity t1504}
+
+## Rate button (06:13:03) — Play Store listing intent + https fallback
+12-26 06:13:03.737 I/ActivityTaskManager(  581): START u0 {act=android.intent.action.VIEW dat=market://details/... flg=0x10000000} with LAUNCH_MULTIPLE from uid 10160 result code=-91
+12-26 06:13:03.760 I/ActivityTaskManager(  581): START u0 {act=android.intent.action.VIEW dat=https://play.google.com/... flg=0x10000000 cmp=org.chromium.webview_shell/.WebViewBrowserActivity} with LAUNCH_MULTIPLE from uid 10160 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+    topResumedActivity=ActivityRecord{a8a8410 u0 org.chromium.webview_shell/.WebViewBrowserActivity t1508}
+    launchedFromUid=10160 launchedFromPackage=me.rn0x.qiwam
+    Intent { act=android.intent.action.VIEW dat=https://play.google.com/store/apps/details?id=me.rn0x.qiwam flg=0x10000000 cmp=org.chromium.webview_shell/.WebViewBrowserActivity }
+
+## Exit button (06:13:25) — Qiwam task closed
+12-26 06:13:25.989 V/WindowManagerShell(  822): Transition requested (#137): ... TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=1504 displayId=0 isRunning=false baseIntent=Intent { flg=0x10008000 cmp=me.rn0x.qiwam/.MainActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{me.rn0x.qiwam/me.rn0x.qiwam.MainActivity} numActivities=0 ... } }
+12-26 06:13:25.993 I/TopTaskTracker( 1228): onTaskMovedToFront: (moved taskInfo to front) taskId=1508, baseIntent=Intent { act=android.intent.action.VIEW dat=https://play.google.com/... flg=0x10000000 cmp=org.chromium.webview_shell/.WebViewBrowserActivity }
+12-26 06:13:25.999 D/CoreBackPreview(  581): Window{722efa3 u0 me.rn0x.qiwam/me.rn0x.qiwam.MainActivity}: Setting back callback null
+    topResumedActivity=ActivityRecord{a8a8410 u0 org.chromium.webview_shell/.WebViewBrowserActivity t1508}

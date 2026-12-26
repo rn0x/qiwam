@@ -1,0 +1,47 @@
+{
+  "generatedAt": "2026-12-22",
+  "db": {
+    "file": "app/src/main/assets/data/nutrition/nutrition_db.json",
+    "bytes": 4775687,
+    "sha256": "0d165901604fe6ecea9d6c23596da921d5ceab34f1569facab2abb12d3e58abe",
+    "foods": 9038,
+    "curatedCore": 22,
+    "planEligible": 2476,
+    "sources": {
+      "curated_core": 22,
+      "kaggle_egyptian": 754,
+      "openfoodfacts": 8,
+      "saudi_fct_2026": 93,
+      "usda_fdc": 2947,
+      "curated_common": 34,
+      "uk_cofid_2021": 2630,
+      "au_afcd_r3": 1538,
+      "fao_wafct_2019": 1012
+    },
+    "arabicField": "ar (translated locally at build time; model deleted after build)",
+    "nonArabicNames": 0,
+    "missingTranslations": 0
+  },
+  "manifest": {
+    "version": 2,
+    "modelVersion": "2026-12-22-r5",
+    "gemma": "Gemma 4 E2B QAT Q4_0 + mmproj Q8_0",
+    "segmentation": {
+      "name": "FoodSeg103 DeepLabV3+ ResNet50 int8",
+      "bytes": 27553815,
+      "sha256": "cfc6b19e50288f60743203729ac79cae63f9048f137d4b5a81496060f35ed4fb"
+    }
+  },
+  "licenses": {
+    "USDA FDC": "US public domain",
+    "UK CoFID": "OGL v3",
+    "AFCD": "CC BY 3.0 AU",
+    "WAFCT": "FAO attribution",
+    "Egyptian Kaggle": "CC0",
+    "SFDA extracted": "attribution",
+    "Open Food Facts": "ODbL",
+    "Gemma 4 E2B": "Apache-2.0",
+    "FoodSeg103 model": "MIT"
+  },
+  "translationModel": "Helsinki-NLP/opus-mt-tc-big-en-ar (CC-BY-4.0) — build-time only, removed from local cache after build"
+}

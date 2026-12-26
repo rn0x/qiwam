@@ -1,0 +1,19 @@
+# Phase 48 — Emulator verification (final APK built 2026-12-26 04:01:09, 253,061,979 bytes)
+# Device: emulator-5554 (saudi_api35, Android 15 / API 35, 1080x2400)
+# Fresh catalog copy tested: files/catalog removed then launch → copied=true in 1930ms, DB 193,056,768 bytes
+# Manual barcode lookup 6111242101180 → 'حليب جودة uht لتر' (Jaouda); search 'حليب' → 158 results (49ms first page)
+
+## Package
+versionName=1.0.0
+    lastUpdateTime=2026-12-26 04:02:42
+
+## Catalog & navigation logs (QiwamCatalog / QiwamNav)
+--------- beginning of main
+12-26 04:04:20.211  3024  3024 I QiwamNav: onCreate route=barcode
+12-26 04:04:22.064  3024  3048 I QiwamCatalog: ready copied=true size=193056768 in 1930ms
+12-26 04:04:22.118  3024  3048 I QiwamCatalog: search cat=null q='حليب' -> 3+ in 49ms
+12-26 04:04:22.121  3024  3048 I QiwamCatalog: lookup 6111242101180 -> 6111242101180 (حليب جودة uht لتر)
+12-26 04:04:22.938  3024  3048 I QiwamCatalog: selfcheck search(حليب)=158 first=حليب جودة uht لتر lookupOk=true catsSum=506757 in 871ms
+12-26 04:04:27.020  3024  3024 I QiwamNav: handle route=barcode
+12-26 04:04:40.974  3024  3048 I QiwamCatalog: search cat=null q='' -> 60+ in 3ms
+12-26 04:04:44.311  3024  3051 I QiwamCatalog: search cat=0 q='' -> 60+ in 10ms

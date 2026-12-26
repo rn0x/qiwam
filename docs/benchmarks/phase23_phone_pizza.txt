@@ -1,0 +1,15 @@
+start image=/sdcard/Android/data/me.rn0x.qiwam/files/test_pizza.jpg mode=vlm model=gemma4 family=Gemma 4 E2B
+bridgeAvailable=true version=llama.cpp b13435 + mtmd / QIWAM Gemma 4 E2B bridge 2.0 (visible+hidden JSON schema)
+llm=3349516256 mmproj=557368096 seg=27553815
+run1 ms=18742
+status=RECOGNIZED dish=بيتزا conf=0.9175
+action=accept reasons=[hidden_ingredients] model=gemma4 vlm=gemma4_e2b_qat latency=18742 seg_ms=445 layers={gemma_ms=18198, seg_ms=445, total_ms=18742}
+segmentation=FoodSeg103 DeepLabV3+ ResNet50 int8 (2 regions) seg_classes=[pie 97%, cherry 3%] dish_hint=pizza
+totals_g=259.0 kcal=736.8 protein=27.0 carb=95.2 fat=26.5
+range90=611.544..862.0559999999999
+question=null
+JSON={"dish_name":"بيتزا","dish_name_en":"pizza","items":[{"name_en":"pizza crust","name_ar":"عجينة بيتزا","ontology_id":"curated_pizza_crust","cooking_method":"baked","grams":190.0,"grams_source":"unit_estimate","kcal":513.0,"protein_g":16.3,"carb_g":93.1,"fat_g":7.2,"confidence":0.97,"status":"verified","source":"db_grounded"},{"name_en":"cheese","name_ar":"جبنة شيدر","ontology_id":"curated_core_cheese","cooking_method":"baked","grams":45.0,"grams_source":"unit_estimate","kcal":183.6,"protein_g":10.5,"carb_g":1.2,"fat_g":15.2,"confidence":0.92,"status":"verified","source":"db_grounded"},{"name_en":"tomato sauce","name_ar":"صلصة طماطم","ontology_id":"curated_core_tomato_sauce","cooking_method":"baked","grams":20.0,"grams_source":"unit_estimate","kcal":4.8,"protein_g":0.2,"carb_g":0.9,"fat_g":0.1,"confidence":0.86,"status":"verified","source":"db_grounded"}],"hidden_adjustments":[{"name":"زيت زيتون","grams":4.0,"kcal":35.4,"protein_g":0.0,"carb_g":0.0,"fat_g":4.0,"is_estimated":true}],"totals":{"grams":259.0,"kcal":736.8,"protein_g":27.0,"carb_g":95.2,"fat_g":26.5},"range_90":{"kcal":[611.5,862.1]},"uncertainty_reasons":["hidden_ingredients"],"action":"accept","question":null,"meta":{"tier":"gemma4","vlm":"gemma4_e2b_qat","latency_ms":18742,"db_sources":["curated_common","curated_core"],"json_valid":true,"vlm_attempts":1,"crops":0,"memory_correction":false,"segmentation":"FoodSeg103 DeepLabV3+ ResNet50 int8 (2 regions)","segment_classes":["pie 97%","cherry 3%"],"segmentation_ms":445,"dish_hint":"pizza","layers_ms":{"gemma_ms":18198,"seg_ms":445,"total_ms":18742}}}
+ing=عجينة بيتزا | 190.0g | 513.0 kcal | ont=curated_pizza_crust
+ing=جبنة شيدر | 45.0g | 183.6 kcal | ont=curated_core_cheese
+ing=صلصة طماطم | 20.0g | 4.8 kcal | ont=curated_core_tomato_sauce
+ing=زيت زيتون | 4.0g | 35.4 kcal | ont=hidden_-2111725438

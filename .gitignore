@@ -1,0 +1,42 @@
+# Android / Gradle
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+
+# أسرار التوقيع — ممنوع نشرها على GitHub أو أي مستودع/شات/نسخة احتياطية عامة
+build.json
+qiwam.keystore
+*.keystore
+*.jks
+*.p12
+*.pepk
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.log
+
+# حِزَم النماذج الكبيرة (تُنزَّل محلياً بأداة التحضير ولا تُرفع للمستودع) + مخزن التنزيل المؤقت
+tools/models/.cache/
+assetpacks/*/src/main/assets/*
+!assetpacks/*/src/main/assets/.keep
+
+# ملفات ضخمة تُولَّد محلياً (فوق حد GitHub أو غير لازمة للمستودع)
+app/src/main/assets/data/barcode_catalog.db
+tools/ai_models/work/
+tools/nutritiondb/work/
+tools/render/node_modules/
+
+# مخرجات الإصدار المرفوعة كأصول GitHub Releases فقط
+dist/
+
+# أرشيف أدلة التطوير الضخم (يبقى محلياً) — لقطات المتجر ومصادرها محفوظة في store/play/
+docs/benchmarks/*.png
+docs/benchmarks/*.jpg
+docs/screens/

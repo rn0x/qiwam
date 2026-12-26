@@ -1,0 +1,16 @@
+start image=/sdcard/Android/data/me.rn0x.qiwam/files/test_kabsa.jpg mode=vlm model=gemma4 family=Gemma 4 E2B
+bridgeAvailable=true version=llama.cpp b13435 + mtmd / QIWAM Gemma 4 E2B bridge 2.0 (visible+hidden JSON schema)
+llm=3349516256 mmproj=557368096 seg=27553815
+run1 ms=20926
+status=RECOGNIZED dish=كبسة دجاج conf=0.94166666
+action=accept reasons=[hidden_ingredients] model=gemma4 vlm=gemma4_e2b_qat latency=20925 seg_ms=398 layers={gemma_ms=20419, seg_ms=398, total_ms=20925}
+segmentation=FoodSeg103 DeepLabV3+ ResNet50 int8 (2 regions) seg_classes=[rice 87%, egg 13%] dish_hint=chicken kabsa
+totals_g=320.0 kcal=471.0 protein=42.3 carb=51.4 fat=8.8
+range90=390.93..551.0699999999999
+question=null
+JSON={"dish_name":"كبسة دجاج","dish_name_en":"chicken kabsa","items":[{"name_en":"white rice","name_ar":"أرز أبيض مطبوخ","ontology_id":"curated_core_rice","cooking_method":"cooked","grams":180.0,"grams_source":"unit_estimate","kcal":234.0,"protein_g":4.9,"carb_g":50.8,"fat_g":0.5,"confidence":0.99,"status":"verified","source":"db_grounded+seg","segment_share":0.872,"segment_class":"rice"},{"name_en":"chicken","name_ar":"صدر دجاج مشوي","ontology_id":"curated_core_chicken","cooking_method":"cooked","grams":120.0,"grams_source":"unit_estimate","kcal":198.0,"protein_g":37.2,"carb_g":0.0,"fat_g":4.3,"confidence":0.94,"status":"verified","source":"db_grounded"},{"name_en":"tomato sauce","name_ar":"صلصة طماطم","ontology_id":"curated_core_tomato_sauce","cooking_method":"cooked","grams":15.0,"grams_source":"unit_estimate","kcal":3.6,"protein_g":0.2,"carb_g":0.6,"fat_g":0.0,"confidence":0.89,"status":"verified","source":"db_grounded"}],"hidden_adjustments":[{"name":"زيت نباتي","grams":4.0,"kcal":35.4,"protein_g":0.0,"carb_g":0.0,"fat_g":4.0,"is_estimated":true},{"name":"ملح","grams":1.0,"kcal":0.0,"protein_g":0.0,"carb_g":0.0,"fat_g":0.0,"is_estimated":true}],"totals":{"grams":320.0,"kcal":471.0,"protein_g":42.3,"carb_g":51.4,"fat_g":8.8},"range_90":{"kcal":[390.9,551.1]},"uncertainty_reasons":["hidden_ingredients"],"action":"accept","question":null,"meta":{"tier":"gemma4","vlm":"gemma4_e2b_qat","latency_ms":20925,"db_sources":["curated_core"],"json_valid":true,"vlm_attempts":1,"crops":0,"memory_correction":false,"segmentation":"FoodSeg103 DeepLabV3+ ResNet50 int8 (2 regions)","segment_classes":["rice 87%","egg 13%"],"segmentation_ms":398,"dish_hint":"chicken kabsa","layers_ms":{"gemma_ms":20419,"seg_ms":398,"total_ms":20925}}}
+ing=أرز أبيض مطبوخ | 180.0g | 234.0 kcal | ont=curated_core_rice
+ing=صدر دجاج مشوي | 120.0g | 198.0 kcal | ont=curated_core_chicken
+ing=صلصة طماطم | 15.0g | 3.6 kcal | ont=curated_core_tomato_sauce
+ing=زيت نباتي | 4.0g | 35.4 kcal | ont=hidden_-2094271721
+ing=ملح | 1.0g | 0.0 kcal | ont=hidden_1593710

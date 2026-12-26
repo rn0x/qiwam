@@ -1,0 +1,35 @@
+{
+  "source": "mawiie/foodseg103-deeplabv3plus-resnet50 (MIT), FoodSeg103 104 classes",
+  "input": [
+    1,
+    3,
+    320,
+    320
+  ],
+  "output": [
+    1,
+    104,
+    160,
+    160
+  ],
+  "eval": {
+    "n": 40,
+    "metric": "mIoU over classes present in GT (per-pixel on 160x160 masks)"
+  },
+  "fp32": {
+    "bytes": 421766,
+    "miou": 0.2693,
+    "pixel_acc": 0.7341,
+    "classes": 53,
+    "ms_cpu": 559.0
+  },
+  "int8": {
+    "bytes": 27553815,
+    "miou": 0.2726,
+    "pixel_acc": 0.7398,
+    "classes": 53,
+    "ms_cpu": 449.3
+  },
+  "chosen": "int8",
+  "asset_bytes": 27553815
+}

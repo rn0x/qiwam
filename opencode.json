@@ -1,0 +1,39 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": ["AGENTS.md", "docs/PROJECT_RULES.md"],
+  "default_agent": "qiwam-lead",
+  "agents": {
+    "qiwam-lead": {
+      "description": "المنسّق الرئيسي لمشروع قِوام: يخطّط، يوزّع المهام على الوكلاء، يدمج النتائج، ويتحقق من معايير القبول.",
+      "mode": "primary"
+    }
+  },
+  "commands": {
+    "phase-check": {
+      "description": "التحقق من معايير قبول مرحلة محددة في Plan.md",
+      "template": "راجع المرحلة $ARGUMENTS في Plan.md وتحقق من كل معيار قبول عملياً (بناء، اختبارات، لقطات شاشة، فحص كود). أعد جدولاً بالمعايير وحالتها (ناجح/فاشل) والأدلة، وأصلح أي فشل قبل الاعتماد."
+    },
+    "handoff": {
+      "description": "إنشاء ملخص ضغط سياق موحّد قبل تسليم العمل لوكيل آخر",
+      "template": "أنشئ ملخص تسليم (Context Handoff) وفق قالب الضغط في docs/OPENCODE_SETUP.md: القرارات المتخذة، الملفات المتغيرة، الحالة الحالية، المخاطر، والخطوة التالية. احفظه في docs/handoffs/ إن كان مهماً."
+    },
+    "benchmark-models": {
+      "description": "تشغيل مقارنة النماذج المحلية وتحديث docs/AI_MODELS.md",
+      "template": "شغّل أدوات القياس المذكورة في docs/AI_MODELS.md أو tools/، قارن النماذج المرشحة (الحجم، السرعة، الدقة، دعم العربية، الموارد)، وحدّث docs/AI_MODELS.md بالنتائج الفعلية."
+    },
+    "review-app": {
+      "description": "مراجعة جودة شاملة للتطبيق (كود، تجربة، أداء، ذاكرة، صلاحيات)",
+      "template": "قم بمراجعة شاملة لمشروع قِوام وفق مهارة qa-android-release: صحة الكود، إدارة الذاكرة، الصلاحيات، RTL، تجربة المستخدم، الاختبارات، والأمان. رتّب الملاحظات حسب الخطورة مع الملف والسطر وإصلاحات مقترحة."
+    }
+  },
+  "compaction": {
+    "auto": true,
+    "keep": {
+      "tokens": 15000
+    },
+    "buffer": "15%"
+  },
+  "watcher": {
+    "ignore": ["**/build/**", "**/.gradle/**", "**/.idea/**", "docs/screenshots/**"]
+  }
+}

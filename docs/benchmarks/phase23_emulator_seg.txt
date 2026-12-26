@@ -1,0 +1,13 @@
+اختبار FoodSeg103 ONNX Runtime Android على المحاكي emulator-5554 (Android 15 x86_64، 2.5GB) — 22 ديسمبر 2026
+APK: app-debug.apk (158,057,131 بايت) — DebugVlmActivity --es mode seg --es image /sdcard/Android/data/me.rn0x.qiwam/files/test_kabsa.jpg
+logcat (QiwamDebugVlm):
+start image=/sdcard/Android/data/me.rn0x.qiwam/files/test_kabsa.jpg mode=seg model=gemma4 family=Gemma 4 E2B
+bridgeAvailable=true version=llama.cpp b13435 + mtmd / QIWAM Gemma 4 E2B bridge 2.0 (visible+hidden JSON schema)
+llm=0 mmproj=0 seg=27553815
+seg ms=4850 file=27553815
+seg_food_px=0.119296875 regions=2
+region id=66 label=rice ar=أرز share=0.8647675180091683 w=1.1 bbox=41,69,115,119
+region id=24 label=egg ar=بيض share=0.1352324819908317 w=1.0 bbox=80,59,114,83
+db_foods=9141
+
+ملاحظة: المحاكي 2.5GB دون حد Gemma 4 E2B (6GB) لذا لم يُشغَّل نموذج Gemma عليه؛ تم التحقق من تحميل النموذج والقواعد عبر سطح المكتب (Desktop GPU) انظر phase23_desktop_pipeline_summary.txt.

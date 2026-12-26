@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Qiwam" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/qiwam_cream</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+        <item name="android:fontFamily">@font/tajawal_regular</item>
+    </style>
+
+    <style name="Theme.Qiwam.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/qiwam_emerald_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="windowSplashScreenAnimationDuration">500</item>
+        <item name="postSplashScreenTheme">@style/Theme.Qiwam</item>
+    </style>
+</resources>

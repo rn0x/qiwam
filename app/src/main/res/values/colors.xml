@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="qiwam_cream">#F4F7F2</color>
+    <color name="qiwam_emerald">#0E8F72</color>
+    <color name="qiwam_emerald_dark">#075445</color>
+    <color name="qiwam_lime">#C7F36B</color>
+    <color name="qiwam_night">#071613</color>
+    <color name="ic_launcher_background">#0E8F72</color>
+</resources>

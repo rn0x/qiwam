@@ -1,0 +1,382 @@
+[
+ {
+  "title": "Pectoralis major.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "url": "https://commons.wikimedia.org/wiki/File:Pectoralis_major.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Pectoralis_major.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\chest.png",
+  "kind": "muscle",
+  "id": "chest"
+ },
+ {
+  "title": "Latissimus dorsi.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Nikai\" title=\"User:Nikai\">Nikai</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Latissimus_dorsi.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Latissimus_dorsi.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\back.png",
+  "kind": "muscle",
+  "id": "back"
+ },
+ {
+  "title": "Spinalis.png",
+  "license": "Public domain",
+  "artist": "Uwe Gille",
+  "url": "https://commons.wikimedia.org/wiki/File:Spinalis.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Spinalis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\lower_back.png",
+  "kind": "muscle",
+  "id": "lower_back"
+ },
+ {
+  "title": "Trapezius.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "url": "https://commons.wikimedia.org/wiki/File:Trapezius.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Trapezius.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\traps.png",
+  "kind": "muscle",
+  "id": "traps"
+ },
+ {
+  "title": "Deltoid muscle frontal.png",
+  "license": "CC BY-SA 2.1 jp",
+  "artist": "Anatomography",
+  "url": "https://commons.wikimedia.org/wiki/File:Deltoid_muscle_frontal.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Deltoid_muscle_frontal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\shoulders.png",
+  "kind": "muscle",
+  "id": "shoulders"
+ },
+ {
+  "title": "Biceps brachii.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "Bildbearbetning: <a href=\"https://sv.wikipedia.org/wiki/Anv%C3%A4ndare:Chrizz\" class=\"extiw\" title=\"sv:Användare:Chrizz\">sv:Användare:Chrizz</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Biceps_brachii.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Biceps_brachii.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\biceps.png",
+  "kind": "muscle",
+  "id": "biceps"
+ },
+ {
+  "title": "Triceps brachii.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "url": "https://commons.wikimedia.org/wiki/File:Triceps_brachii.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Triceps_brachii.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\triceps.png",
+  "kind": "muscle",
+  "id": "triceps"
+ },
+ {
+  "title": "Brachioradialis.png",
+  "license": "Public domain",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Henry_Vandyke_Carter\" class=\"extiw\" title=\"w:en:Henry Vandyke Carter\"><span title=\"English anatomist, illustrator of Gray's Anatomy (1831–1897)\">Henry Vandyke Carter</span></a></bdi>",
+  "url": "https://commons.wikimedia.org/wiki/File:Brachioradialis.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Brachioradialis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\forearms.png",
+  "kind": "muscle",
+  "id": "forearms"
+ },
+ {
+  "title": "Rectus abdominis.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "url": "https://commons.wikimedia.org/wiki/File:Rectus_abdominis.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Rectus_abdominis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\abs.png",
+  "kind": "muscle",
+  "id": "abs"
+ },
+ {
+  "title": "Gluteus maximus.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "url": "https://commons.wikimedia.org/wiki/File:Gluteus_maximus.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Gluteus_maximus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\glutes.png",
+  "kind": "muscle",
+  "id": "glutes"
+ },
+ {
+  "title": "Quadriceps he.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "The original uploader was <a href=\"https://en.wikipedia.org/wiki/he:User:%D7%99%D7%95%D7%A1%D7%99_%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%9F\" class=\"extiw\" title=\"w:he:User:יוסי הראשון\">יוסי הראשון</a> at <a href=\"https://en.wikipedia.org/wiki/he:\" class=\"extiw\" title=\"w:he:\">Hebrew Wikipedia</a>.",
+  "url": "https://commons.wikimedia.org/wiki/File:Quadriceps_he.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Quadriceps_he.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\quads.png",
+  "kind": "muscle",
+  "id": "quads"
+ },
+ {
+  "title": "Hamstrings.gif",
+  "license": "CC BY-SA 2.1 jp",
+  "artist": "BodyParts3D/Anatomography",
+  "url": "https://commons.wikimedia.org/wiki/File:Hamstrings.gif",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hamstrings.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\hamstrings.png",
+  "kind": "muscle",
+  "id": "hamstrings"
+ },
+ {
+  "title": "Gastrocnemius.png",
+  "license": "CC BY-SA 3.0",
+  "artist": "",
+  "url": "https://commons.wikimedia.org/wiki/File:Gastrocnemius.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Gastrocnemius.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\calves.png",
+  "kind": "muscle",
+  "id": "calves"
+ },
+ {
+  "title": "Adductor muscles of the thigh, anterior view, labeled.png",
+  "license": "CC BY-SA 4.0",
+  "artist": "O-mega Enterprise, Inc. (account <a href=\"//commons.wikimedia.org/wiki/User:Humanome\" title=\"User:Humanome\">Humanome</a>), after Z-Anatomy and BodyParts3D",
+  "url": "https://commons.wikimedia.org/wiki/File:Adductor_muscles_of_the_thigh,_anterior_view,_labeled.png",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Adductor_muscles_of_the_thigh%2C_anterior_view%2C_labeled.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\adductors.png",
+  "kind": "muscle",
+  "id": "adductors"
+ },
+ {
+  "title": "Gray1216.svg",
+  "license": "Public domain",
+  "artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Henry_Vandyke_Carter\" class=\"extiw\" title=\"w:en:Henry Vandyke Carter\"><span title=\"English anatomist, illustrator of Gray's Anatomy (1831–1897)\">Henry Vandyke Carter</span></a></bdi>",
+  "url": "https://commons.wikimedia.org/wiki/File:Gray1216.svg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Gray1216.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\neck.png",
+  "kind": "muscle",
+  "id": "neck"
+ },
+ {
+  "title": "Heart normal.svg",
+  "license": "CC BY-SA 2.5",
+  "artist": "",
+  "url": "https://commons.wikimedia.org/wiki/File:Heart_normal.svg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Heart_normal.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\muscles\\cardio.png",
+  "kind": "muscle",
+  "id": "cardio"
+ },
+ {
+  "title": "Liegestuetz02 ani fcm.gif",
+  "license": "CC BY-SA 4.0",
+  "artist": "Photograph:  <a href=\"//commons.wikimedia.org/wiki/User:Frank_C._M%C3%BCller\" title=\"User:Frank C. Müller\">Frank C. Müller</a>, Baden-Baden",
+  "url": "https://commons.wikimedia.org/wiki/File:Liegestuetz02_ani_fcm.gif",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Liegestuetz02_ani_fcm.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\bodyweight.jpg",
+  "kind": "equipment",
+  "id": "bodyweight"
+ },
+ {
+  "title": "Chrome dumbbells.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Ericdumbbell&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Ericdumbbell (page does not exist)\">Ericdumbbell</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Chrome_dumbbells.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Chrome_dumbbells.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\dumbbell.jpg",
+  "kind": "equipment",
+  "id": "dumbbell"
+ },
+ {
+  "title": "Olympic barbell.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Tom%C3%A1%C5%A1_Pil%C3%ADk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Tomáš Pilík (page does not exist)\">Tomáš Pilík</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Olympic_barbell.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Olympic_barbell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\barbell.jpg",
+  "kind": "equipment",
+  "id": "barbell"
+ },
+ {
+  "title": "Curl Bar weight.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:SAgbley\" title=\"User:SAgbley\">SAgbley</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Curl_Bar_weight.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Curl_Bar_weight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\ez_bar.jpg",
+  "kind": "equipment",
+  "id": "ez_bar"
+ },
+ {
+  "title": "Competition kettlebells 8-24 kilos.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Knuckles\" title=\"User:Knuckles\">Knuckles</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Competition_kettlebells_8-24_kilos.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Competition_kettlebells_8-24_kilos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\kettlebell.jpg",
+  "kind": "equipment",
+  "id": "kettlebell"
+ },
+ {
+  "title": "Székesfehérvár, Cutler Gym, Combined cable machine.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Teemeah\" class=\"mw-redirect\" title=\"User:Teemeah\">Teemeah</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9kesfeh%C3%A9rv%C3%A1r,_Cutler_Gym,_Combined_cable_machine.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Sz%C3%A9kesfeh%C3%A9rv%C3%A1r%2C_Cutler_Gym%2C_Combined_cable_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\cable.jpg",
+  "kind": "equipment",
+  "id": "cable"
+ },
+ {
+  "title": "Lat Pull down Machine.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:SAgbley\" title=\"User:SAgbley\">SAgbley</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Lat_Pull_down_Machine.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Lat_Pull_down_Machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\machine.jpg",
+  "kind": "equipment",
+  "id": "machine"
+ },
+ {
+  "title": "Red resistance tube.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Corn_cheese\" title=\"User:Corn cheese\">Corn cheese</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Red_resistance_tube.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Red_resistance_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\bands.jpg",
+  "kind": "equipment",
+  "id": "bands"
+ },
+ {
+  "title": "Pullups/0.jpg",
+  "license": "Unlicense",
+  "artist": "free-exercise-db",
+  "url": "https://github.com/yuhonas/free-exercise-db/blob/main/exercises/Pullups/0.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Power_Rack.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\pullup_bar.jpg",
+  "kind": "equipment",
+  "id": "pullup_bar"
+ },
+ {
+  "title": "Incline bench for bench pressing.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Teemeah\" class=\"mw-redirect\" title=\"User:Teemeah\">Teemeah</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Incline_bench_for_bench_pressing.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Incline_bench_for_bench_pressing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\bench.jpg",
+  "kind": "equipment",
+  "id": "bench"
+ },
+ {
+  "title": "Power Rack.JPG",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"https://en.wikipedia.org/wiki/User:Wissembourg\" class=\"extiw\" title=\"w:User:Wissembourg\">Wissembourg</a> (<a href=\"https://en.wikipedia.org/wiki/User_talk:Wissembourg\" class=\"extiw\" title=\"w:User talk:Wissembourg\">talk</a>)",
+  "url": "https://commons.wikimedia.org/wiki/File:Power_Rack.JPG",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Power_Rack.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\squat_rack.jpg",
+  "kind": "equipment",
+  "id": "squat_rack"
+ },
+ {
+  "title": "Smith machine.webp",
+  "license": "CC0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Wikideas1\" title=\"User:Wikideas1\">Wikideas1</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Smith_machine.webp",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Smith_machine.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\smith_machine.jpg",
+  "kind": "equipment",
+  "id": "smith_machine"
+ },
+ {
+  "title": "Leg Press Machine.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Paulmcdonald\" title=\"User:Paulmcdonald\">Paulmcdonald</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Leg_Press_Machine.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Leg_Press_Machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\leg_press.jpg",
+  "kind": "equipment",
+  "id": "leg_press"
+ },
+ {
+  "title": "Medicine ball.jpg",
+  "license": "Public domain",
+  "artist": "U.S. Navy photo by Mass Communication Specialist 3rd Class John Suits",
+  "url": "https://commons.wikimedia.org/wiki/File:Medicine_ball.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Medicine_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\medicine_ball.jpg",
+  "kind": "equipment",
+  "id": "medicine_ball"
+ },
+ {
+  "title": "Black exercise ball.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Corn_cheese\" title=\"User:Corn cheese\">Corn cheese</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Black_exercise_ball.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Black_exercise_ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\exercise_ball.jpg",
+  "kind": "equipment",
+  "id": "exercise_ball"
+ },
+ {
+  "title": "Wałek do masażu.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Aleksander_Durkiewicz&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Aleksander Durkiewicz (page does not exist)\">Aleksander Durkiewicz</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Wa%C5%82ek_do_masa%C5%BCu.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Wa%C5%82ek_do_masa%C5%BCu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\foam_roller.jpg",
+  "kind": "equipment",
+  "id": "foam_roller"
+ },
+ {
+  "title": "A woman is focused on starting her cardio workout on a treadmill at a gym.jpg",
+  "license": "CC BY 2.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Shixart1985\" title=\"User:Shixart1985\">Shixart1985</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:A_woman_is_focused_on_starting_her_cardio_workout_on_a_treadmill_at_a_gym.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/A_woman_is_focused_on_starting_her_cardio_workout_on_a_treadmill_at_a_gym.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\treadmill.jpg",
+  "kind": "equipment",
+  "id": "treadmill"
+ },
+ {
+  "title": "Cyclette JK 254.jpg",
+  "license": "CC0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Air_fans&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Air fans (page does not exist)\">Air fans</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Cyclette_JK_254.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Cyclette_JK_254.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\stationary_bike.jpg",
+  "kind": "equipment",
+  "id": "stationary_bike"
+ },
+ {
+  "title": "Rowing machine.jpg",
+  "license": "CC BY-SA 3.0",
+  "artist": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Rrafson&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Rrafson (page does not exist)\">rrafson</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Rowing_machine.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Rowing_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\rowing_machine.jpg",
+  "kind": "equipment",
+  "id": "rowing_machine"
+ },
+ {
+  "title": "Core Skipping ropeB.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "",
+  "url": "https://commons.wikimedia.org/wiki/File:Core_Skipping_ropeB.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Core_Skipping_ropeB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\jump_rope.jpg",
+  "kind": "equipment",
+  "id": "jump_rope"
+ },
+ {
+  "title": "Weight plates in gym 20180112.jpg",
+  "license": "CC BY-SA 4.0",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Zunter\" title=\"User:Zunter\">Santeri Viinamäki</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Weight_plates_in_gym_20180112.jpg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Weight_plates_in_gym_20180112.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\equipment\\other.jpg",
+  "kind": "equipment",
+  "id": "other"
+ },
+ {
+  "title": "Muscles front and back.svg",
+  "license": "CC BY-SA 4.0",
+  "artist": "OpenStax &amp; <a href=\"//commons.wikimedia.org/wiki/User:Nefronus\" title=\"User:Nefronus\">Tomáš Kebert</a> &amp; <a rel=\"nofollow\" class=\"external text\" href=\"https://www.umimeto.org\">umimeto.org</a>",
+  "url": "https://commons.wikimedia.org/wiki/File:Muscles_front_and_back.svg",
+  "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Muscles_front_and_back.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "file": "data\\training\\images\\hero_body.png",
+  "kind": "hero",
+  "id": "hero_body"
+ }
+]

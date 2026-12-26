@@ -1,0 +1,18 @@
+﻿model=/storage/emulated/0/Android/data/me.rn0x.qiwam/files/smart_models/whisper/ggml-small-q5_1.bin
+modelExists=true size=190085487
+whisperAvailable=true version=1.9.6 dotprod=true lib=qiwam_whisper_dotprod threads=4
+asset=voice_test_ar.wav wavBytes=152142 samples=76032 seconds=4.75
+sessionOpen=true
+transcribeMs=8893
+transcript=╪ث╪▒╪▓ 30 ╪ش╪▒╪د┘à╪î ╪»╪ش╪د╪ش ┘à╪┤┘ê┘è 100 ╪ش╪▒╪د┘à.
+parsedItems=2 unmatched=[] totalKcal=204.0
+ - curated_core_rice | ╪ث╪▒╪▓ ╪ث╪ذ┘è╪╢ ┘à╪╖╪ذ┘ê╪« | 30.0g | 39.0 kcal | P=0.8 C=8.5 F=0.1
+ - curated_core_chicken | ╪╡╪»╪▒ ╪»╪ش╪د╪ش ┘à╪┤┘ê┘è | 100.0g | 165.0 kcal | P=31.0 C=0.0 F=3.6
+gemmaText=╪ث╪▒╪▓ 30 ╪ش╪▒╪د┘à╪î ╪»╪ش╪د╪ش ┘à╪┤┘ê┘è 100 ╪ش╪▒╪د┘à.
+gemmaVlmAvailable=true gemmaReady=true
+gemmaMs=9005 suggested=2 raw={"items":[["╪ث╪▒╪▓ ╪ث╪ذ┘è╪╢",30,"g"],["╪»╪ش╪د╪ش ┘à╪┤┘ê┘è",100,"g"]]}
+gemmaVerified=2 of 2 kcal=204.0
+  * curated_core_rice | ╪ث╪▒╪▓ ╪ث╪ذ┘è╪╢ ┘à╪╖╪ذ┘ê╪« | 30.0g | 39.0 kcal
+  * curated_core_chicken | ╪╡╪»╪▒ ╪»╪ش╪د╪ش ┘à╪┤┘ê┘è | 100.0g | 165.0 kcal
+totalMs=18410
+

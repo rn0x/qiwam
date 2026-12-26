@@ -1,0 +1,29 @@
+# Handoff — Phase 24 (توحيد القاعدة الغذائية + مولّد الخطة + المدرب)
+
+- **التاريخ:** 22 ديسمبر 2026
+- **القرارات:**
+  - حُذف `app/src/main/assets/data/foods.json` نهائياً؛ `app/src/main/assets/data/nutrition/nutrition_db.json` (v3) هي القاعدة الغذائية الوحيدة.
+  - أُضيفت حقول مشتقة وقت البناء في `tools/nutritiondb/finalize_db.py`: `planGroup`, `mealTypes`, `allergens`, `healthTags`, `priceTier`, `servingName`, `planEligible`, `mealRole`, `dishStyle`, `sideRole` بقواعد محافظة (استبعاد لحم الخنزير/الكحول/المطاعم/المصنّع/النيء غير الآمن/غير المألوف).
+  - `DietPlanner` و`CoachSnapshot` يعملان على `List<NutritionFood>` + الأطعمة المخصصة (`IngredientLibrary.fromFood`)، وليس على `Food` من Room.
+  - **ترابط الوجبات:** أُضيف `mealRole` (دور الطعام: بيض/بقول/خبز/أرز/لبن/مكسرات…) و`dishStyle` (soup/salad/rice_dish/pasta_dish/stew/grill_dish/breakfast_dish/sandwich/other) و`sideRole` للخضار (salad/cooked/aromatic)، ويبني `DietPlanner` كل وجبة من قوالب مترابطة بدل الاختيار المستقل: بيض+خبز+خضار، فول/شاكشوكة+خبز+خضار، شوفان+حليب+فاكهة، لبنة+خبز+خضار، طبق أرز+سلطة+زبادي، بروتين+أرز+خضار+طحينة، خبز+طبق+سلطة، مكرونة+سلطة، شوربة+خبز+سلطة+لبن، مشوي+خضار، سناك فاكهة+مكسرات/زبادي+فاكهة. يمنع الحليب مع الغداء/العشاء، والفاكهة مع البيض، والنشويات/السلطات النشوية المكررة، والفلفل الرومي/الحار/الأعشاب كطبق جانبي.
+  - جدول Room `foods` مخصص فقط (`isCustom=1`)؛ `SeedLoader` يحذف `isCustom=0` عند الإقلاع، و`BackupManager` يُصدّر/يستورد المخصصة فقط.
+- **الملفات الرئيسية:**
+  - `tools/nutritiondb/finalize_db.py` (إثراء v3 + تنظيف الترجمات + حذف التكرار + التقرير)
+  - `app/src/main/java/me/rn0x/qiwam/domain/ai/NutritionDb.kt` (حقول v3 + `toFood`)
+  - `app/src/main/java/me/rn0x/qiwam/domain/nutrition/DietPlanner.kt` (مولّد الخطة الجديد: سقوف حصص + تعويض طاقة + تنويع)
+  - `app/src/main/java/me/rn0x/qiwam/ai/CoachEngine.kt`، `app/src/main/java/me/rn0x/qiwam/ui/QiwamViewModel.kt` (دمج المخصصة، التقارير)
+  - `app/src/main/java/me/rn0x/qiwam/data/local/{SeedLoader,QiwamDao}.kt`، `app/src/main/java/me/rn0x/qiwam/data/backup/BackupManager.kt`
+  - `app/src/debug/java/me/rn0x/qiwam/debug/DebugPlanPreviewActivity.kt` (معاينة QA للخطة، debug فقط)
+  - الاختبارات: `DietPlannerTest.kt`, `SeedDataTest.kt`, `TestData.kt`, `PortionAndCoachTest.kt`, `IngredientLibraryTest.kt`
+- **الأساس العلمي:** قواعد الترابط مبنية على مبادئ الإرشادات الغذائية العامة للطبق الصحي (نصف خضار/فاكهة، ربع بروتين، ربع حبوب كاملة، ألبان/دهون صحية باعتدال) وعلى بيانات المستخدم الفعلية (الحساسيات، الحالات الصحية، الميزانية، الهدف، السعرات، البروتين، عدد الوجبات، المفضلات)، مع تنبيه إرشادي وليس ادعاءً طبياً.
+- **الحالة:**
+  - القاعدة: **9,038 عنصراً**، **4,775,687 بايت**، SHA-256 `0d165901604fe6ecea9d6c23596da921d5ceab34f1569facab2abb12d3e58abe`، **2,476 عنصراً صالحاً للخطة** (فطور 799، غداء/عشاء 2,055، سناك 722).
+  - الاختبارات: **103/103 في 17 فئة، 0 فشل** (آخر تشغيل 22 ديسمبر 2026).
+  - `tools/verify-model.ps1`: **VERIFY OK** (يتحقق من الإصدار 3، الحقول، 2,476 عنصراً، وغياب `foods.json`).
+  - APK: **158,794,636 بايت** مثبت على الهاتف `733a49a8` (lastUpdateTime 17:24) والمحاكي `emulator-5554`.
+  - لقطة الخطة على الهاتف: `docs/benchmarks/phase24_plan_phone.png` (7 أيام، اليوم الأول 2,247 سعرة مقابل هدف 2,207، 4 وجبات).
+- **مخاطر/متبقي:**
+  - وسوم `healthTags` و`allergens` مشتقة آلياً من الاسم الإنجليزي/القيم بقواعد محافظة وليست تشخيصاً طبياً؛ تُراجع دورياً مع تنبيه المستخدم.
+  - بعض أسماء القاعدة كبيرة/مترجمة آلياً (مثل أسماء أطباق مصرية/أجنبية نادرة)؛ الخطة تستبعد غير المألوف عبر `_COMMON_CORE_RX` و`planEligible`، وتبقى المكتبة شاملة للبحث.
+  - النسخ الاحتياطية القديمة تحتوي عناصر `foods.json` مدمجة؛ الاستيراد يتجاهلها ويحتفظ فقط بالأطعمة المخصصة.
+- **الخطوة التالية:** مراجعة تجربة الخطة على أجهزة أخرى، إضافة اختبار UI/instrumentation إن رغب المالك، ومراجعة قوالب/أدوار الأطعمة دورياً مع أي أسماء غير مناسبة تظهر في التوليدات (تُضاف قواعد في `finalize_db.py` أو قوالب في `DietPlanner`).

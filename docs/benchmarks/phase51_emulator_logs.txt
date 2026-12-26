@@ -1,0 +1,22 @@
+# Phase 51 — Emulator verification (emulator-5554, Android 15 / API 35, 1080x2400, 2.5GB RAM, no Play Store)
+# APK size=264377297 bytes (no GGUF/whisper/ONNX packs bundled; only bundled ONNX FoodSeg remains)
+# Emulator is below 6GB RAM so Gemma is unsupported there; the Play Asset Delivery gate is checked and skips cleanly (installer != com.android.vending)
+
+## Package
+lastUpdateTime=2026-12-26 07:02:10
+    installerPackageName=null
+
+## Top activity
+topResumedActivity=ActivityRecord{f12e24a u0 me.rn0x.qiwam/.MainActivity t1693}
+
+## Catalog / models-gating / navigation logs
+--------- beginning of main
+12-26 07:02:12.134  2751  2751 I QiwamModels: play asset packs: enabled=false installer=null forceDebug=false packs=5
+12-26 07:02:12.158  2751  2751 I QiwamModels: play asset packs: enabled=false installer=null forceDebug=false packs=5
+12-26 07:02:12.366  2751  2751 I QiwamNav: onCreate route=null
+12-26 07:02:12.367  2751  2777 I QiwamCatalog: ready copied=false size=201461760 in 3ms
+12-26 07:02:12.613  2751  2777 I QiwamCatalog: search cat=null q='حليب' -> 3+ in 244ms
+12-26 07:02:12.614  2751  2777 I QiwamCatalog: lookup 6111242101180 -> 6111242101180 (حليب جودة uht لتر)
+12-26 07:02:13.396  2751  2777 I QiwamCatalog: selfcheck search(حليب)=15323 first=حليب جودة uht لتر lookupOk=true catsSum=518251 in 1029ms
+
+## FATAL count=0

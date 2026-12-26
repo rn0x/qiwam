@@ -1,0 +1,6 @@
+{
+  "storeFile": "qiwam.keystore",
+  "storePassword": "PUT_STRONG_PASSWORD_HERE",
+  "keyAlias": "qiwam",
+  "keyPassword": "PUT_SAME_PASSWORD_HERE"
+}

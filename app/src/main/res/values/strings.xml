@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">قِوام</string>
+    <string name="app_tagline">جسمك… في أفضل قِوام</string>
+    <string name="developer_name">ريان المالكي (rn0x)</string>
+    <string name="channel_reminders">تذكيرات قِوام</string>
+    <string name="channel_water">تذكير الماء</string>
+    <string name="channel_activity">تتبع النشاط</string>
+    <string name="channel_achievements">الإنجازات</string>
+</resources>

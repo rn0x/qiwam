@@ -1,0 +1,16 @@
+start image=/sdcard/Android/data/me.rn0x.qiwam/files/test_burger.jpg mode=vlm model=gemma4 family=Gemma 4 E2B
+bridgeAvailable=true version=llama.cpp b13435 + mtmd / QIWAM Gemma 4 E2B bridge 2.0 (visible+hidden JSON schema)
+llm=3349516256 mmproj=557368096 seg=27553815
+run1 ms=19734
+status=RECOGNIZED dish=برجر conf=0.936875
+action=accept reasons=[hidden_ingredients] model=gemma4 vlm=gemma4_e2b_qat latency=19733 seg_ms=453 layers={gemma_ms=19161, seg_ms=453, total_ms=19733}
+segmentation=FoodSeg103 DeepLabV3+ ResNet50 int8 (4 regions) seg_classes=[bread 95%, sauce 3%, cheese butter 2%, steak 1%] dish_hint=burger
+totals_g=219.0 kcal=576.4 protein=37.9 carb=38.8 fat=28.4
+range90=478.412..674.3879999999999
+question=null
+JSON={"dish_name":"برجر","dish_name_en":"burger","items":[{"name_en":"burger bun","name_ar":"خبز برجر","ontology_id":"curated_burger_bun","cooking_method":"toasted","grams":75.0,"grams_source":"unit_estimate","kcal":210.0,"protein_g":7.1,"carb_g":37.5,"fat_g":2.8,"confidence":0.97,"status":"verified","source":"db_grounded"},{"name_en":"beef patty","name_ar":"لحم بقري مشوي","ontology_id":"curated_beef_patty","cooking_method":"grilled","grams":100.0,"grams_source":"unit_estimate","kcal":254.0,"protein_g":25.9,"carb_g":0.0,"fat_g":15.8,"confidence":0.94,"status":"verified","source":"db_grounded"},{"name_en":"cheese","name_ar":"جبنة شيدر","ontology_id":"curated_core_cheese","cooking_method":"cooked","grams":20.0,"grams_source":"unit_estimate","kcal":81.6,"protein_g":4.7,"carb_g":0.5,"fat_g":6.8,"confidence":0.97,"status":"verified","source":"db_grounded+seg","segment_share":0.019,"segment_class":"cheese butter"},{"name_en":"tomato","name_ar":"طماط","ontology_id":"usda_170457","cooking_method":"cooked","grams":20.0,"grams_source":"unit_estimate","kcal":3.6,"protein_g":0.2,"carb_g":0.8,"fat_g":0.0,"confidence":0.86,"status":"verified","source":"db_grounded"}],"hidden_adjustments":[{"name":"مايونيز","grams":4.0,"kcal":27.2,"protein_g":0.0,"carb_g":0.0,"fat_g":3.0,"is_estimated":true}],"totals":{"grams":219.0,"kcal":576.4,"protein_g":37.9,"carb_g":38.8,"fat_g":28.4},"range_90":{"kcal":[478.4,674.4]},"uncertainty_reasons":["hidden_ingredients"],"action":"accept","question":null,"meta":{"tier":"gemma4","vlm":"gemma4_e2b_qat","latency_ms":19733,"db_sources":["curated_common","curated_core","usda_fdc"],"json_valid":true,"vlm_attempts":1,"crops":0,"memory_correction":false,"segmentation":"FoodSeg103 DeepLabV3+ ResNet50 int8 (4 regions)","segment_classes":["bread 95%","sauce 3%","cheese butter 2%","steak 1%"],"segmentation_ms":453,"dish_hint":"burger","layers_ms":{"gemma_ms":19161,"seg_ms":453,"total_ms":19733}}}
+ing=خبز برجر | 75.0g | 210.0 kcal | ont=curated_burger_bun
+ing=لحم بقري مشوي | 100.0g | 254.0 kcal | ont=curated_beef_patty
+ing=جبنة شيدر | 20.0g | 81.6 kcal | ont=curated_core_cheese
+ing=طماط | 20.0g | 3.6 kcal | ont=usda_170457
+ing=مايونيز | 4.0g | 27.2 kcal | ont=hidden_-2103094098

@@ -1,0 +1,8 @@
+# المرحلة 52 — التحقق على الهاتف 733a49a8 (26 ديسمبر 2026)
+
+- الجهاز: `733a49a8` — Xiaomi 24030PN60G (aurora)، Android 16 / API 36.
+- التثبيت: `adb -s 733a49a8 install -r app-debug.apk` (البناء النهائي 26 ديسمبر 2026 16:44:59، 264,377,297 بايت) → `Success`؛ `lastUpdateTime=2026-12-26 16:46:46`، `versionName=1.0.0`.
+- الإطلاق: `am start -n me.rn0x.qiwam/.MainActivity` → `ActivityTaskManager: Displayed me.rn0x.qiwam/.MainActivity +874ms`، `topResumedActivity=me.rn0x.qiwam/.MainActivity` (سبق اختبار أول تثبيت للبناء 16:29:50 في 16:35:48 بـ `Displayed +856ms`).
+- السجل: `QiwamModels: play asset packs: enabled=false installer=null forceDebug=false packs=5`، `QiwamCatalog: selfcheck search(حليب)=15323 first=حليب جودة uht لتر lookupOk=true catsSum=518251 in 393ms`، **0 FATAL EXCEPTION / 0 AndroidRuntime crash**.
+- الواجهة على الجهاز الحقيقي (الوضع الليلي الافتراضي للهاتف): شاشة الاستقبال الجديدة (المرحلة 52) ظهرت كاملة وبألوان الهوية: البطاقة الزمردية المتدرجة مع الشعار والهالة، الشريحة التفاعلية «خطة غذائية على مقاسك» مع شريحة `خطة 7 أيام • 9,038 عنصراً`، نقاط الشرائح الأربع، بطاقة «رحلة البداية» بالخطوات الخمس (الصلاحيات ← بياناتك ← هدفك ← نماذجك ← جاهز) مع تنبيه الإرشاد الطبي، وزر «ابدأ رحلتي» (لقطة `phase52_phone_welcome.png`).
+- ملاحظة: حالة بيانات التطبيق على الهاتف وقت الفحص كانت جديدة (شاشة الاستقبال)؛ لم يُجرَ أي مسح بيانات عبر الأوامر على هذا الهاتف (كل أوامر `pm clear` كانت على المحاكي فقط).

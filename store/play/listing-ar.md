@@ -14,8 +14,8 @@
 | اللغة الافتراضية | العربية (ar-SA) |
 | الحزمة | `me.rn0x.qiwam` |
 | البريد الإلكتروني | `rn0x.me@gmail.com` |
-| الموقع الإلكتروني | `https://github.com/rn0x/qiwam` (يصبح عاماً بعد اعتماد النشر) |
-| سياسة الخصوصية | انشر `docs/PRIVACY_POLICY.md` على رابط عام (GitHub Pages أو موقع المالك) ثم ضع الرابط هنا |
+| الموقع الإلكتروني | `https://rn0x.github.io/qiwam/` بعد نشر `site/` على GitHub Pages (وإلا `https://github.com/rn0x/qiwam` بعد تحويله إلى عام) |
+| سياسة الخصوصية | بعد نشر `site/`: `https://rn0x.github.io/qiwam/privacy.html` (العربية) و`privacy-en.html` (English) — المصدران `docs/PRIVACY_POLICY.md` و`docs/PRIVACY_POLICY_EN.md`، ودليل النشر في `site/README.md` |
 | الأصول البصرية | الأيقونة والرسم المميز واللقطات في `store/play/` (انظر `docs/STORE_ASSETS.md`) |
 
 ## 2) الوصف الكامل (الحد 4000 حرف)
@@ -90,7 +90,7 @@ Play Console يسمح بحد أقصى **8 لقطات لشاشة الهاتف** �
 
 ## 6) قبل الإرسال للمراجعة
 
-- [ ] نشر سياسة الخصوصية على رابط عام وإضافته في Play Console.
+- [ ] نشر الموقع الثابت `site/` على GitHub Pages أو Cloudflare Pages/Netlify (انظر `site/README.md`) ووضع رابط `privacy.html` في Play Console ورابط الموقع في حقل Website.
 - [ ] رفع `app/build/outputs/bundle/release/app-release.aab` (المحدَّث في 26 ديسمبر 2026) في Internal testing أولاً.
 - [ ] التأكد من أن `build.json` و`qiwam.keystore` غير مرفوعين لأي مكان عام.
 - [ ] إضافة بريد المالك كأول مختبِر داخلي، ثم التدرّج إلى الإنتاج بعد الاعتماد.

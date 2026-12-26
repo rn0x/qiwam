@@ -171,12 +171,15 @@ tools/                 أدوات البيانات والتحقق ومولّد �
 | [`docs/STORE_ASSETS.md`](docs/STORE_ASSETS.md) | أصول Google Play ومقاساتها وترتيب اللقطات المقترح |
 | [`store/play/listing-ar.md`](store/play/listing-ar.md) | نصوص صفحة المتجر: الاسم والوصف القصير والكامل وملاحظات الإصدار |
 | [`docs/PLAY_COMPLIANCE.md`](docs/PLAY_COMPLIANCE.md) | قائمة توافق Google Play وإجابات Data safety |
-| [`docs/PRIVACY_POLICY.md`](docs/PRIVACY_POLICY.md) | سياسة الخصوصية المرجعية للنشر العام |
+| [`docs/PRIVACY_POLICY.md`](docs/PRIVACY_POLICY.md) | سياسة الخصوصية المرجعية للنشر العام (العربية) |
+| [`docs/PRIVACY_POLICY_EN.md`](docs/PRIVACY_POLICY_EN.md) | Privacy Policy — English translation (النسخة الإنجليزية) |
+| [`site/`](site/) · [`site/README.md`](site/README.md) | الموقع التعريفي الثابت الجاهز للنشر: عربي RTL، معرض 20 لقطة، سياستا خصوصية، SEO كامل، ونشر GitHub Pages |
 | [`docs/BRAND.md`](docs/BRAND.md) | الهوية البصرية والألوان والشعار والخطوط |
 | [`docs/LICENSES.md`](docs/LICENSES.md) | تراخيص النماذج والبيانات والمكتبات |
 | [`docs/SIGNING_AND_PLAY_UPLOAD.md`](docs/SIGNING_AND_PLAY_UPLOAD.md) | التوقيع ورفع AAB إلى Play Console |
 | [`docs/handoffs/PHASE-52.md`](docs/handoffs/PHASE-52.md) | المرحلة 52: رحلة التهيئة الأولى من 6 خطوات والاستئناف التلقائي |
 | [`docs/handoffs/PHASE-53.md`](docs/handoffs/PHASE-53.md) | المرحلة 53: أصول المتجر والـREADME وإصدار GitHub 1.0.0 |
+| [`docs/handoffs/PHASE-54.md`](docs/handoffs/PHASE-54.md) | المرحلة 54: الموقع التعريفي الثابت وسياسة الخصوصية ثنائية اللغة |
 | [`Plan.md`](Plan.md) | خطة التطوير الكاملة وسجل المراحل |
 
 ## الخصوصية والصلاحيات

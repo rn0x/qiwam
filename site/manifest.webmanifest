@@ -1,0 +1,26 @@
+{
+  "name": "قِوام — QIWAM",
+  "short_name": "قِوام",
+  "description": "تطبيق أندرويد عربي للتغذية والتدريب والمدرب الذكي المحلي — يعمل دون إنترنت، وبياناتك على جهازك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03120e",
+  "theme_color": "#04140f",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

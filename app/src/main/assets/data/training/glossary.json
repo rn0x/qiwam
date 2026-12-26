@@ -1,0 +1,429 @@
+{
+ "version": 1,
+ "language": "ar",
+ "categories": [
+  {
+   "id": "basics",
+   "nameAr": "أساسيات التدريب",
+   "nameEn": "Training Basics"
+  },
+  {
+   "id": "programming",
+   "nameAr": "البرمجة والتخطيط",
+   "nameEn": "Programming"
+  },
+  {
+   "id": "technique",
+   "nameAr": "الأداء والتقنية",
+   "nameEn": "Technique"
+  },
+  {
+   "id": "nutrition",
+   "nameAr": "التغذية",
+   "nameEn": "Nutrition"
+  },
+  {
+   "id": "recovery",
+   "nameAr": "الاستشفاء",
+   "nameEn": "Recovery"
+  },
+  {
+   "id": "gym",
+   "nameAr": "مصطلحات الجيم",
+   "nameEn": "Gym Terms"
+  }
+ ],
+ "count": 39,
+ "terms": [
+  {
+   "id": "set",
+   "termAr": "المجموعة",
+   "termEn": "Set",
+   "category": "basics",
+   "definitionAr": "عدد متتالٍ من التكرارات تُؤدَّى دون راحة بينها. مثل: 3 مجموعات من 10 تكرارات.",
+   "definitionEn": "A consecutive group of repetitions performed without resting in between. E.g. 3 sets of 10 reps.",
+   "exampleAr": "3 مجموعات × 10 تكرارات لتمرين الضغط.",
+   "exampleEn": "3 sets × 10 reps of push-ups."
+  },
+  {
+   "id": "rep",
+   "termAr": "التكرار",
+   "termEn": "Rep",
+   "category": "basics",
+   "definitionAr": "أداء كامل لحركة واحدة من بدايتها إلى نهايتها (نزول ورفع).",
+   "definitionEn": "One complete execution of a movement from start to finish (lowering and lifting).",
+   "exampleAr": "10 تكرارات كاملة من تمرين البنش.",
+   "exampleEn": "10 full reps of the bench press."
+  },
+  {
+   "id": "1rm",
+   "termAr": "أقصى تكرار واحد",
+   "termEn": "1RM",
+   "category": "basics",
+   "definitionAr": "أقصى وزن يمكنك رفعه لتكرار واحد صحيح فقط. يُستخدم لقياس القوة القصوى وتحديد الأوزان التدريبية.",
+   "definitionEn": "The maximum weight you can lift for one single correct repetition; used to measure maximal strength and set training loads.",
+   "exampleAr": "إذا رفعت 60 كغ مرة واحدة فقط فالـ 1RM هو 60 كغ.",
+   "exampleEn": "If you lift 60 kg for one rep only, your 1RM is 60 kg."
+  },
+  {
+   "id": "progressive_overload",
+   "termAr": "الحمل التدريجي",
+   "termEn": "Progressive Overload",
+   "category": "programming",
+   "definitionAr": "زيادة تدريجية في صعوبة التدريب (الوزن، التكرارات، المجموعات، أو تقليل الراحة) لتحفيز العضلة على النمو.",
+   "definitionEn": "Gradually increasing training difficulty (weight, reps, sets or reducing rest) to keep stimulating muscle growth.",
+   "exampleAr": "رفعت الوزن من 20 إلى 22.5 كغ بعد إتمام 3 مجموعات × 12 بسهولة.",
+   "exampleEn": "You moved from 20 to 22.5 kg after completing 3×12 comfortably."
+  },
+  {
+   "id": "volume",
+   "termAr": "حجم التدريب",
+   "termEn": "Volume",
+   "category": "programming",
+   "definitionAr": "إجمالي عدد المجموعات أو التكرارات أو الوزن الذي تؤديه لعضلة أو جلسة. من أهم محركات التضخيم.",
+   "definitionEn": "The total number of sets, reps or weight performed for a muscle or session; a key driver of hypertrophy.",
+   "exampleAr": "صدر: 12 مجموعة أسبوعياً.",
+   "exampleEn": "Chest: 12 sets per week."
+  },
+  {
+   "id": "intensity",
+   "termAr": "الشدة",
+   "termEn": "Intensity",
+   "category": "programming",
+   "definitionAr": "مدى قرب الوزن المستخدم من أقصى ما تستطيع رفعه، وتُعبَّر عنها غالباً بنسبة من 1RM أو بمقياس RPE.",
+   "definitionEn": "How close the load is to your maximum; usually expressed as a percentage of 1RM or on the RPE scale.",
+   "exampleAr": "التمرين بشدة 80% من 1RM.",
+   "exampleEn": "Training at 80% of 1RM."
+  },
+  {
+   "id": "rpe",
+   "termAr": "مقياس الجهد المدرك",
+   "termEn": "RPE",
+   "category": "programming",
+   "definitionAr": "مقياس من 1 إلى 10 لتقييم مدى صعوبة المجموعة؛ RPE 8 يعني أنك كنت تستطيع أداء تكرارين إضافيين.",
+   "definitionEn": "A 1–10 scale for how hard a set feels; RPE 8 means you could have done about two more reps.",
+   "exampleAr": "3 مجموعات بنش عند RPE 8.",
+   "exampleEn": "3 bench sets at RPE 8."
+  },
+  {
+   "id": "warm_up_sets",
+   "termAr": "مجموعات الإحماء",
+   "termEn": "Warm-up Sets",
+   "category": "technique",
+   "definitionAr": "مجموعات خفيفة من نفس التمرين قبل المجموعات الأساسية لتنشيط العضلة وتعلّم الحركة.",
+   "definitionEn": "Light sets of the same exercise before working sets to activate the muscle and groove the movement.",
+   "exampleAr": "مجموعة فارغة ثم 50% ثم 70% قبل أول مجموعة عمل.",
+   "exampleEn": "An empty-bar set, then 50%, then 70% before the first working set."
+  },
+  {
+   "id": "warm_up",
+   "termAr": "الإحماء",
+   "termEn": "Warm-up",
+   "category": "basics",
+   "definitionAr": "فترة تحضيرية قصيرة (5–10 دقائق) من حركة خفيفة وتمارين ديناميكية ترفع حرارة الجسم وتجهّز العضلات والمفاصل.",
+   "definitionEn": "A short preparatory period (5–10 min) of light movement and dynamic drills that raises body temperature and prepares muscles and joints.",
+   "exampleAr": "5 دقائق إحماء شامل قبل أول تمرين.",
+   "exampleEn": "A 5-minute general warm-up before the first exercise."
+  },
+  {
+   "id": "cool_down",
+   "termAr": "التهدئة",
+   "termEn": "Cool-down",
+   "category": "recovery",
+   "definitionAr": "دقائق أخيرة هادئة من المشي الخفيف والإطالة بعد التمرين للعودة التدريجية لمعدل ضربات القلب الطبيعي.",
+   "definitionEn": "Easy final minutes of light walking and stretching after training to gradually return heart rate to baseline.",
+   "exampleAr": "5 دقائق مشي + إطالات بعد الجلسة.",
+   "exampleEn": "5 minutes walking plus stretches after the session."
+  },
+  {
+   "id": "rest_interval",
+   "termAr": "الراحة بين المجموعات",
+   "termEn": "Rest Interval",
+   "category": "programming",
+   "definitionAr": "الوقت المستقطع بين المجموعات لاستعادة جزء من الطاقة والجاهزية للمجموعة التالية.",
+   "definitionEn": "The time taken between sets to recover energy and readiness for the next set.",
+   "exampleAr": "90 ثانية راحة بين مجموعات السكوات.",
+   "exampleEn": "90 seconds rest between squat sets."
+  },
+  {
+   "id": "failure",
+   "termAr": "الإجهاد التام",
+   "termEn": "Failure",
+   "category": "programming",
+   "definitionAr": "النقطة التي لا تستطيع فيها أداء تكرار إضافي صحيح. التدريب قريباً من الإجهاد (1–3 تكرارات احتياطية) مفيد، لكن الإجهاد التام في كل مجموعة قد يزيد التعب.",
+   "definitionEn": "The point where you cannot complete another correct rep. Training close to failure (1–3 reps in reserve) is useful, but going to failure on every set can add fatigue.",
+   "exampleAr": "توقّف عن التكرار عند RPE 9 وليس بالضرورة عند الإجهاد التام.",
+   "exampleEn": "Stop at RPE 9 rather than always going to failure."
+  },
+  {
+   "id": "compound_exercise",
+   "termAr": "تمرين مركّب",
+   "termEn": "Compound Exercise",
+   "category": "basics",
+   "definitionAr": "تمرين يشغّل أكثر من مفصل وأكثر من عضلة في آن واحد مثل السكوات والبنش والعقلة.",
+   "definitionEn": "An exercise that moves more than one joint and works several muscles at once, such as squats, bench press and pull-ups.",
+   "exampleAr": "الرفعة الميتة تمرين مركّب يشغّل الظهر والأرداف والأرجل.",
+   "exampleEn": "The deadlift is a compound lift working back, glutes and legs."
+  },
+  {
+   "id": "isolation_exercise",
+   "termAr": "تمرين معزول",
+   "termEn": "Isolation Exercise",
+   "category": "basics",
+   "definitionAr": "تمرين يستهدف مفصل واحداً وعضلة واحدة بشكل أساسي مثل تمديد الساقين أو رفع البايسبس.",
+   "definitionEn": "An exercise that targets a single joint and mainly one muscle, such as leg extensions or biceps curls.",
+   "exampleAr": "الرفع الجانبي تمرين معزول للكتف.",
+   "exampleEn": "The lateral raise is an isolation exercise for the shoulder."
+  },
+  {
+   "id": "hypertrophy",
+   "termAr": "تضخيم العضلات",
+   "termEn": "Hypertrophy",
+   "category": "basics",
+   "definitionAr": "زيادة حجم العضلة الناتجة عن تكرار التدريب المقاوم والغذاء الكافي والراحة. يُنصح غالباً بـ 6–20 تكراراً و10–20 مجموعة أسبوعية لكل عضلة.",
+   "definitionEn": "An increase in muscle size resulting from repeated resistance training, adequate nutrition and rest. Typically 6–20 reps and 10–20 weekly sets per muscle.",
+   "exampleAr": "برنامج 4 أيام أسبوعياً لزيادة الحجم العضلي.",
+   "exampleEn": "A 4-day weekly program for muscle growth."
+  },
+  {
+   "id": "strength",
+   "termAr": "القوة العضلية",
+   "termEn": "Strength",
+   "category": "basics",
+   "definitionAr": "قدرة العضلة على إنتاج أقصى قوة ضد مقاومة، وتُطوَّر بأوزان ثقيلة وتكرارات قليلة (1–6).",
+   "definitionEn": "The ability to produce maximal force against resistance; developed with heavy loads and low reps (1–6).",
+   "exampleAr": "5 تكرارات من السكوات بوزن ثقيل.",
+   "exampleEn": "5 reps of heavy squats."
+  },
+  {
+   "id": "muscular_endurance",
+   "termAr": "التحمل العضلي",
+   "termEn": "Muscular Endurance",
+   "category": "basics",
+   "definitionAr": "قدرة العضلة على أداء تكرارات كثيرة أو ثبات لفترة طويلة دون تعب سريع.",
+   "definitionEn": "The ability of a muscle to perform many reps or hold a position for a long time before fatiguing.",
+   "exampleAr": "20 تكراراً بوزن متوسط أو بلانك دقيقة.",
+   "exampleEn": "20 reps with moderate weight or a 1-minute plank."
+  },
+  {
+   "id": "doms",
+   "termAr": "آلام العضلات المتأخرة",
+   "termEn": "DOMS",
+   "category": "recovery",
+   "definitionAr": "ألم أو شدّ عضلي يظهر بعد 24–72 ساعة من التدريب غير المعتاد؛ ليس مقياساً لنجاح التمرين.",
+   "definitionEn": "Muscle soreness appearing 24–72 hours after unaccustomed training; it is not a measure of workout success.",
+   "exampleAr": "شدّ في الفخذين بعد أول جلسة سكوات.",
+   "exampleEn": "Sore thighs after your first squat session."
+  },
+  {
+   "id": "superset",
+   "termAr": "المجموعة المدمجة",
+   "termEn": "Superset",
+   "category": "technique",
+   "definitionAr": "أداء تمرينين مختلفين متتاليين دون راحة بينهما لتوفير الوقت وزيادة كثافة التدريب.",
+   "definitionEn": "Performing two different exercises back-to-back with no rest in between to save time and raise density.",
+   "exampleAr": "بايسبس ثم ترايسبس مباشرة كمجموعة مدمجة.",
+   "exampleEn": "Biceps then triceps back-to-back as a superset."
+  },
+  {
+   "id": "drop_set",
+   "termAr": "المجموعة النازلة",
+   "termEn": "Drop Set",
+   "category": "technique",
+   "definitionAr": "أداء المجموعة حتى قرب الإجهاد ثم تخفيف الوزن فوراً والاستمرار بتكرارات إضافية.",
+   "definitionEn": "Doing a set close to failure, then immediately lightening the weight and continuing with more reps.",
+   "exampleAr": "10 تكرارات ثم إنقاص الوزن 20% و8 تكرارات إضافية.",
+   "exampleEn": "10 reps, then drop 20% of the weight for 8 more reps."
+  },
+  {
+   "id": "amrap",
+   "termAr": "أقصى تكرار ممكن",
+   "termEn": "AMRAP",
+   "category": "programming",
+   "definitionAr": "اختصار «أكبر عدد ممكن من التكرارات» في مجموعة أو فترة زمنية محددة.",
+   "definitionEn": "Short for “as many reps as possible” within a set or a fixed time window.",
+   "exampleAr": "آخر مجموعة: AMRAP بوزن 30 كغ.",
+   "exampleEn": "Final set: AMRAP with 30 kg."
+  },
+  {
+   "id": "rom_(range_of_motion)",
+   "termAr": "مدى الحركة",
+   "termEn": "ROM (Range of Motion)",
+   "category": "technique",
+   "definitionAr": "المسافة الكاملة التي يتحركها المفصل خلال التمرين من النزول الكامل إلى الرفع الكامل.",
+   "definitionEn": "The full distance a joint travels during an exercise from full lowering to full lifting.",
+   "exampleAr": "نزول السكوات حتى يوازي الفخذ الأرض.",
+   "exampleEn": "Squatting down until the thigh is parallel to the floor."
+  },
+  {
+   "id": "time_under_tension",
+   "termAr": "زمن تحت الشد",
+   "termEn": "Time Under Tension",
+   "category": "technique",
+   "definitionAr": "المدة التي تكون فيها العضلة تحت مقاومة خلال المجموعة. إبطاء النزول (2–3 ثوانٍ) يزيد التحدي.",
+   "definitionEn": "The time a muscle spends under load during a set. Slowing the lowering phase (2–3 seconds) increases the challenge.",
+   "exampleAr": "نزول 3 ثوانٍ ورفع ثانية واحدة.",
+   "exampleEn": "3-second lowering, 1-second lifting."
+  },
+  {
+   "id": "mind_muscle_connection",
+   "termAr": "الاتصال العصبي العضلي",
+   "termEn": "Mind-Muscle Connection",
+   "category": "technique",
+   "definitionAr": "تركيزك الذهني على العضلة المستهدفة أثناء أداء التمرين لتحسين تفعيلها وجودة الحركة.",
+   "definitionEn": "Your mental focus on the target muscle during an exercise to improve activation and movement quality.",
+   "exampleAr": "ركّز على عصر الصدر أثناء التفتيح.",
+   "exampleEn": "Focus on squeezing the chest during flyes."
+  },
+  {
+   "id": "form",
+   "termAr": "الأداء الصحيح",
+   "termEn": "Form",
+   "category": "technique",
+   "definitionAr": "تنفيذ التمرين بوضعية صحيحة وآمنة ومدى كامل؛ إتقانه أهم من زيادة الوزن.",
+   "definitionEn": "Performing the exercise with safe, correct posture and full range; mastering it matters more than adding weight.",
+   "exampleAr": "تعلّم الأداء الصحيح للسكوات قبل زيادة الوزن.",
+   "exampleEn": "Learn proper squat form before adding weight."
+  },
+  {
+   "id": "spotter",
+   "termAr": "المساعد",
+   "termEn": "Spotter",
+   "category": "gym",
+   "definitionAr": "شخص يقف بجانبك أثناء التمارين الثقيلة (خاصة البنش) لمساعدتك على رفع الوزن بأمان عند الحاجة.",
+   "definitionEn": "A person who stands by during heavy lifts (especially bench press) to help you safely rack the weight if needed.",
+   "exampleAr": "اطلب من صديق أن يكون مساعداً في البنش.",
+   "exampleEn": "Ask a friend to spot you on the bench."
+  },
+  {
+   "id": "circuit",
+   "termAr": "الدائرة التدريبية",
+   "termEn": "Circuit",
+   "category": "programming",
+   "definitionAr": "سلسلة من التمارين تُؤدَّى واحدة تلو الأخرى بفاصل راحة قصير جداً ثم تُكرَّر لعدد من الدورات.",
+   "definitionEn": "A series of exercises performed one after another with minimal rest, then repeated for several rounds.",
+   "exampleAr": "5 تمارين × 3 دورات لحرق الدهون.",
+   "exampleEn": "5 exercises × 3 rounds for fat loss."
+  },
+  {
+   "id": "split",
+   "termAr": "تقسيم التدريب",
+   "termEn": "Split",
+   "category": "programming",
+   "definitionAr": "توزيع تمارين الأسبوع على أيام بحيث تستهدف كل جلسة عضلات مختلفة (دفع/سحب/أرجل، علوي/سفلي...).",
+   "definitionEn": "Dividing the weekly training into days that target different muscles (push/pull/legs, upper/lower…).",
+   "exampleAr": "تقسيم 3 أيام: دفع، سحب، أرجل.",
+   "exampleEn": "A 3-day split: push, pull, legs."
+  },
+  {
+   "id": "push___pull",
+   "termAr": "الدفع والسحب",
+   "termEn": "Push / Pull",
+   "category": "gym",
+   "definitionAr": "تصنيف شائع للتمارين: الدفع (صدر، أكتاف، ترايسبس) والسحب (ظهر، بايسبس) والأرجل.",
+   "definitionEn": "A common exercise classification: push (chest, shoulders, triceps), pull (back, biceps) and legs.",
+   "exampleAr": "يوم دفع: بنش + كتف + ترايسبس.",
+   "exampleEn": "Push day: bench + shoulders + triceps."
+  },
+  {
+   "id": "deload",
+   "termAr": "أسبوع التخفيف",
+   "termEn": "Deload",
+   "category": "recovery",
+   "definitionAr": "أسبوع أخف (وزن أقل أو مجموعات أقل) كل 6–8 أسابيع للسماح للجسم بالاستشفاء وتجديد التقدم.",
+   "definitionEn": "A lighter week (less weight or fewer sets) every 6–8 weeks to allow recovery and restore progress.",
+   "exampleAr": "خفّض الأوزان 40% لمدة أسبوع.",
+   "exampleEn": "Reduce weights by 40% for one week."
+  },
+  {
+   "id": "plateau",
+   "termAr": "ثبات النتائج",
+   "termEn": "Plateau",
+   "category": "programming",
+   "definitionAr": "فترة يتوقف فيها التقدم رغم استمرار التدريب؛ تُكسر بتغيير المتغيرات أو زيادة الطعام والراحة.",
+   "definitionEn": "A period when progress stalls despite continued training; break it by changing variables or improving food and rest.",
+   "exampleAr": "ثبات في الوزن لثلاثة أسابيع.",
+   "exampleEn": "A weight plateau lasting three weeks."
+  },
+  {
+   "id": "mobility",
+   "termAr": "المرونة الحركية",
+   "termEn": "Mobility",
+   "category": "recovery",
+   "definitionAr": "قدرة المفصل على الحركة الكاملة بأمان مع التحكم العضلي (أوسع من الإطالة الثابتة).",
+   "definitionEn": "A joint’s ability to move through its full range safely with muscular control (broader than static stretching).",
+   "exampleAr": "تمارين الورك لتحسين عمق السكوات.",
+   "exampleEn": "Hip drills to improve squat depth."
+  },
+  {
+   "id": "core",
+   "termAr": "الجذع",
+   "termEn": "Core",
+   "category": "basics",
+   "definitionAr": "مجموعة عضلات البطن والجانبين وأسفل الظهر والحوض التي تثبّت جسمك وتحمي العمود الفقري.",
+   "definitionEn": "The abdominal, oblique, lower-back and hip muscles that stabilize your trunk and protect the spine.",
+   "exampleAr": "البلانك يقوّي عضلات الجذع.",
+   "exampleEn": "The plank strengthens the core."
+  },
+  {
+   "id": "grip",
+   "termAr": "القبضة",
+   "termEn": "Grip",
+   "category": "gym",
+   "definitionAr": "طريقة إمساكك بالبار أو المقبض (عادية، سفلية، محايدة، واسعة) وقوة إمساكك بالوزن.",
+   "definitionEn": "How you hold the bar or handle (overhand, underhand, neutral, wide) and how strongly you hold the load.",
+   "exampleAr": "استخدم قبضة سفلية في العقلة.",
+   "exampleEn": "Use an underhand grip on chin-ups."
+  },
+  {
+   "id": "calorie_surplus",
+   "termAr": "فائض السعرات",
+   "termEn": "Calorie Surplus",
+   "category": "nutrition",
+   "definitionAr": "تناول سعرات أكثر مما يحرقه جسمك بهدف زيادة الوزن أو بناء العضلات؛ يُفضّل أن يكون بسيطاً (200–400 سعرة).",
+   "definitionEn": "Eating more calories than your body burns to gain weight or build muscle; a small surplus (200–400 kcal) is usually best.",
+   "exampleAr": "أضف 300 سعرة يومياً في مرحلة التضخيم.",
+   "exampleEn": "Add 300 kcal per day during a bulking phase."
+  },
+  {
+   "id": "calorie_deficit",
+   "termAr": "عجز السعرات",
+   "termEn": "Calorie Deficit",
+   "category": "nutrition",
+   "definitionAr": "تناول سعرات أقل مما يحرقه جسمك لخسارة الدهون مع الحفاظ على أكبر قدر من العضلات.",
+   "definitionEn": "Eating fewer calories than your body burns to lose fat while preserving as much muscle as possible.",
+   "exampleAr": "قلّل 400 سعرة عن احتياجك اليومي.",
+   "exampleEn": "Eat 400 kcal below your daily needs."
+  },
+  {
+   "id": "tdee",
+   "termAr": "إجمالي الحرق اليومي",
+   "termEn": "TDEE",
+   "category": "nutrition",
+   "definitionAr": "مجموع السعرات التي يحرقها جسمك يومياً = معدل الأيض الأساسي × معامل النشاط.",
+   "definitionEn": "Total calories burned per day = basal metabolic rate × activity factor.",
+   "exampleAr": "TDEE 2300 سعرة عند نشاط متوسط.",
+   "exampleEn": "TDEE of 2,300 kcal with moderate activity."
+  },
+  {
+   "id": "protein",
+   "termAr": "البروتين",
+   "termEn": "Protein",
+   "category": "nutrition",
+   "definitionAr": "العنصر الغذائي الأساسي لبناء وإصلاح العضلات؛ يُنصح غالباً بـ 1.6–2.2 غ لكل كغ من وزن الجسم يومياً.",
+   "definitionEn": "The key nutrient for building and repairing muscle; commonly recommended at 1.6–2.2 g per kg of body weight daily.",
+   "exampleAr": "لوزن 80 كغ: 130–175 غ بروتين يومياً.",
+   "exampleEn": "For an 80 kg person: 130–175 g protein daily."
+  },
+  {
+   "id": "creatine",
+   "termAr": "الكرياتين",
+   "termEn": "Creatine",
+   "category": "nutrition",
+   "definitionAr": "مكمّل مدروس يزيد مخزون الطاقة في العضلة ويحسن القوة والأداء في التمارين القصيرة عالية الشدة.",
+   "definitionEn": "A well-studied supplement that increases muscle energy stores and improves strength in short high-intensity efforts.",
+   "exampleAr": "5 غ كرياتين مونوهيدرات يومياً.",
+   "exampleEn": "5 g creatine monohydrate daily."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "note": "Play Asset Delivery packs (fast-follow / on-demand) — hosted by Google Play, nothing is bundled inside the APK. gemma4_llm is split into 3 raw byte chunks (<= 1.4 GB each, under Play's 1.5 GB per-pack limit) that the app concatenates and verifies against the manifest SHA-256. Prepared by tools/models/prepare_asset_packs.py.",
+  "packs": [
+    {
+      "packName": "whisper_small",
+      "target": "whisper",
+      "delivery": "fast-follow",
+      "fileName": "ggml-small-q5_1.bin",
+      "sizeBytes": 190085487,
+      "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb",
+      "titleAr": "Whisper Small — تحويل الصوت إلى نص"
+    },
+    {
+      "packName": "gemma_mmproj",
+      "target": "gemma4_mmproj",
+      "delivery": "on-demand",
+      "fileName": "mmproj-gemma-4-E2B-it-Q8_0.gguf",
+      "sizeBytes": 557368096,
+      "sha256": "042cc2561806cd3b5cb5efb25cab76911e3100c43cc09d854904f921924b1429",
+      "titleAr": "Gemma 4 E2B — الإسقاط البصري"
+    },
+    {
+      "packName": "gemma_llm_1",
+      "target": "gemma4_llm",
+      "delivery": "on-demand",
+      "fileName": "gemma-4-E2B_q4_0-it.gguf.part1",
+      "partIndex": 1,
+      "sizeBytes": 1400000000,
+      "sha256": "",
+      "titleAr": "Gemma 4 E2B — النموذج (الجزء 1 من 3)"
+    },
+    {
+      "packName": "gemma_llm_2",
+      "target": "gemma4_llm",
+      "delivery": "on-demand",
+      "fileName": "gemma-4-E2B_q4_0-it.gguf.part2",
+      "partIndex": 2,
+      "sizeBytes": 1400000000,
+      "sha256": "",
+      "titleAr": "Gemma 4 E2B — النموذج (الجزء 2 من 3)"
+    },
+    {
+      "packName": "gemma_llm_3",
+      "target": "gemma4_llm",
+      "delivery": "on-demand",
+      "fileName": "gemma-4-E2B_q4_0-it.gguf.part3",
+      "partIndex": 3,
+      "sizeBytes": 549516256,
+      "sha256": "",
+      "titleAr": "Gemma 4 E2B — النموذج (الجزء 3 من 3)"
+    }
+  ]
+}

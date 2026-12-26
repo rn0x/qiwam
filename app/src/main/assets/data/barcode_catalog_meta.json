@@ -1,0 +1,603 @@
+{
+ "version": "2026-12-26.2",
+ "builtAt": "2026-12-26",
+ "total": 518251,
+ "categories": [
+  {
+   "id": 0,
+   "label": "ألبان وأجبان",
+   "count": 50636
+  },
+  {
+   "id": 1,
+   "label": "بيض",
+   "count": 985
+  },
+  {
+   "id": 2,
+   "label": "مياه",
+   "count": 6126
+  },
+  {
+   "id": 3,
+   "label": "مشروبات غازية وطاقة",
+   "count": 12698
+  },
+  {
+   "id": 4,
+   "label": "عصائر ومشروبات",
+   "count": 21481
+  },
+  {
+   "id": 5,
+   "label": "قهوة وشاي",
+   "count": 6973
+  },
+  {
+   "id": 6,
+   "label": "مخبوزات",
+   "count": 25360
+  },
+  {
+   "id": 7,
+   "label": "حلويات وشوكولاتة",
+   "count": 42656
+  },
+  {
+   "id": 8,
+   "label": "بسكويت وكيك",
+   "count": 43683
+  },
+  {
+   "id": 9,
+   "label": "مثلجات",
+   "count": 14720
+  },
+  {
+   "id": 10,
+   "label": "وجبات خفيفة ومقرمشات",
+   "count": 58130
+  },
+  {
+   "id": 11,
+   "label": "مكسرات وبذور",
+   "count": 9933
+  },
+  {
+   "id": 12,
+   "label": "حبوب وإفطار",
+   "count": 13050
+  },
+  {
+   "id": 13,
+   "label": "أرز ومكرونة وحبوب",
+   "count": 14995
+  },
+  {
+   "id": 14,
+   "label": "زيوت وسمن",
+   "count": 7712
+  },
+  {
+   "id": 15,
+   "label": "صلصات وتوابل",
+   "count": 43908
+  },
+  {
+   "id": 16,
+   "label": "معلبات ومحفوظات",
+   "count": 26336
+  },
+  {
+   "id": 17,
+   "label": "لحوم ودواجن",
+   "count": 28129
+  },
+  {
+   "id": 18,
+   "label": "أسماك ومأكولات بحرية",
+   "count": 10950
+  },
+  {
+   "id": 19,
+   "label": "فواكه وخضروات",
+   "count": 21487
+  },
+  {
+   "id": 20,
+   "label": "تمور وعسل",
+   "count": 2555
+  },
+  {
+   "id": 21,
+   "label": "وجبات جاهزة ومجمدة",
+   "count": 32634
+  },
+  {
+   "id": 22,
+   "label": "أغذية الأطفال",
+   "count": 793
+  },
+  {
+   "id": 23,
+   "label": "مكملات غذائية وبروتين",
+   "count": 2312
+  },
+  {
+   "id": 24,
+   "label": "بدائل نباتية",
+   "count": 4657
+  },
+  {
+   "id": 25,
+   "label": "منتجات أخرى",
+   "count": 15352
+  }
+ ],
+ "sources": "Open Food Facts (ODbL) + USDA FoodData Central Branded Foods (CC0)",
+ "sourceCounts": {
+  "openFoodFacts": 142529,
+  "usda": 375722
+ },
+ "arabicNames": 3198,
+ "arabProducts": 32974,
+ "arabCountryTagged": 31556,
+ "gs1PrefixCounts": {
+  "528": 2750,
+  "608": 216,
+  "611": 3104,
+  "613": 3219,
+  "619": 2762,
+  "621": 508,
+  "622": 2823,
+  "624": 127,
+  "625": 1133,
+  "627": 924,
+  "628": 3899,
+  "629": 3623
+ },
+ "samples": [
+  {
+   "barcode": "7622210449283",
+   "name": "برنس",
+   "brand": "LU, Prince",
+   "category": "بسكويت وكيك",
+   "kcal": 467.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3760049798609",
+   "name": "Pain de mie grandes tranches Seigle & Graines 500g",
+   "brand": "La Boulangere, La Boulangère",
+   "category": "مخبوزات",
+   "kcal": 297.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3760049790214",
+   "name": "Pain De Mie Bio",
+   "brand": "La Boulangère, La Boulangère Bio",
+   "category": "مخبوزات",
+   "kcal": 268.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3329770077003",
+   "name": "Skyr nature 0%",
+   "brand": "Yoplait",
+   "category": "ألبان وأجبان",
+   "kcal": 57.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3168930163480",
+   "name": "Alvalle Gazpacho l'original",
+   "brand": "ALVALLé",
+   "category": "وجبات جاهزة ومجمدة",
+   "kcal": 40.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "6111246721261",
+   "name": "Fromage Blanc Nature",
+   "brand": "Milky Food Professional, SODIPOL",
+   "category": "ألبان وأجبان",
+   "kcal": 80.6,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3175681308190",
+   "name": "Sésame",
+   "brand": "Gerblé",
+   "category": "بسكويت وكيك",
+   "kcal": 423.3,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3327272107969",
+   "name": "Menguy's Peanut 100%",
+   "brand": "Menguy's",
+   "category": "مكسرات وبذور",
+   "kcal": 610.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3017620422003",
+   "name": "نوتيلا",
+   "brand": "Ferrero, Nutella",
+   "category": "حلويات وشوكولاتة",
+   "kcal": 539.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "6111242100985",
+   "name": "بيرلي جبن طازج سادة",
+   "brand": "Jaouda",
+   "category": "ألبان وأجبان",
+   "kcal": 101.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "5449000000996",
+   "name": "كوكاكولا",
+   "brand": "COCA-COLA SERVICES SA/NV",
+   "category": "مشروبات غازية وطاقة",
+   "kcal": 44.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "6111242101180",
+   "name": "حليب جودة uht لتر",
+   "brand": "Jaouda",
+   "category": "ألبان وأجبان",
+   "kcal": 58.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "5449000147417",
+   "name": "كابي بالبي برتقال",
+   "brand": "Cappy",
+   "category": "عصائر ومشروبات",
+   "kcal": 21.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "5449000000439",
+   "name": "كوكا كولا",
+   "brand": "Coca-Cola",
+   "category": "مشروبات غازية وطاقة",
+   "kcal": 45.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "80052760",
+   "name": "كيندر بوينو كاكو بالحليب",
+   "brand": "Kinder",
+   "category": "حلويات وشوكولاتة",
+   "kcal": 572.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "6111032006619",
+   "name": "Jamila رايبي",
+   "brand": "Danone",
+   "category": "ألبان وأجبان",
+   "kcal": 72.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "0729927750910",
+   "name": "مشروب غازي ابو جنه",
+   "brand": "مشروب غازي ابو جنه",
+   "category": "عصائر ومشروبات",
+   "kcal": 46.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "6111184004129",
+   "name": "المايونيز الوصفة الأصلية",
+   "brand": "Star",
+   "category": "صلصات وتوابل",
+   "kcal": 592.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "7622210204424",
+   "name": "برانس",
+   "brand": "Mondelez Schweiz GmbH",
+   "category": "بسكويت وكيك",
+   "kcal": 468.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "8000500310397",
+   "name": "بسكويت نيوتيلا مصورة علبه",
+   "brand": "Nutella, Ferrero",
+   "category": "بسكويت وكيك",
+   "kcal": 515.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "5410126006049",
+   "name": "بیسکویت 125g موختار",
+   "brand": "Biscoff, Lotus",
+   "category": "بسكويت وكيك",
+   "kcal": 484.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3760020507350",
+   "name": "Pur beurre de cacahuète",
+   "brand": "Jardin Bio étic",
+   "category": "مكسرات وبذور",
+   "kcal": 628.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "80177173",
+   "name": "Nutella",
+   "brand": "Ferrero",
+   "category": "حلويات وشوكولاتة",
+   "kcal": 539.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "6111242100992",
+   "name": "Perly",
+   "brand": "Jaouda, Perly",
+   "category": "ألبان وأجبان",
+   "kcal": 97.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3046920029759",
+   "name": "Extra fine dark chocolate",
+   "brand": "Lindt",
+   "category": "حلويات وشوكولاتة",
+   "kcal": 592.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3046920022606",
+   "name": "Excellence 85% cacao",
+   "brand": "Lindt",
+   "category": "حلويات وشوكولاتة",
+   "kcal": 584.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3017620425035",
+   "name": "Nutella",
+   "brand": "Nutella, FERRERO FRANCE COMMERCIALE",
+   "category": "حلويات وشوكولاتة",
+   "kcal": 539.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3046920022651",
+   "name": "Noir Intense",
+   "brand": "Lindt",
+   "category": "حلويات وشوكولاتة",
+   "kcal": 566.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "5411188112709",
+   "name": "Geröstete Mandel Ohne Zucker",
+   "brand": "alpro",
+   "category": "بدائل نباتية",
+   "kcal": 15.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "24102568",
+   "name": "Maionese vegetale senza uova",
+   "brand": "Eurospin",
+   "category": "بيض",
+   "kcal": 562.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "8002270014901",
+   "name": "S. Pellegrino Water",
+   "brand": "San Pellegrino",
+   "category": "مياه",
+   "kcal": 0.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "5449000214799",
+   "name": "Coca-Cola sans sucres",
+   "brand": "Coca-Cola",
+   "category": "مشروبات غازية وطاقة",
+   "kcal": 1.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3033710084913",
+   "name": "Arome MAGGI - Bouteille 250g",
+   "brand": "Maggi, Nestlé",
+   "category": "قهوة وشاي",
+   "kcal": 69.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "8711327373105",
+   "name": "Cookie Dough Vanilla Ice Cream with Chunks of Chocolate Chip Cookie Dough",
+   "brand": "Magnum ICC Global Services B.V",
+   "category": "مثلجات",
+   "kcal": 273.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "8410076601131",
+   "name": "Crunchy avoine et miel",
+   "brand": "Nature ValleyGeneral Mills",
+   "category": "وجبات خفيفة ومقرمشات",
+   "kcal": 466.7,
+   "source": "OFF"
+  },
+  {
+   "barcode": "5010029000023",
+   "name": "Original",
+   "brand": "Weetabix",
+   "category": "حبوب وإفطار",
+   "kcal": 362.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3240931548111",
+   "name": "Gnocchi à poêler",
+   "brand": "Lustucru, Lustucru selection",
+   "category": "أرز ومكرونة وحبوب",
+   "kcal": 190.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3155251205296",
+   "name": "primevère",
+   "brand": "Primevère",
+   "category": "زيوت وسمن",
+   "kcal": 495.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "8076809513753",
+   "name": "Barilla PESTO alla GENOVESE",
+   "brand": "Barilla",
+   "category": "صلصات وتوابل",
+   "kcal": 492.0,
+   "source": "OFF"
+  },
+  {
+   "barcode": "3083681095296",
+   "name": "Ratatouille Cuisinée à la Provençale",
+   "brand": "Cassegrain",
+   "category": "معلبات ومحفوظات",
+   "kcal": 72.0,
+   "source": "OFF"
+  }
+ ],
+ "topBrands": [
+  {
+   "brand": "Meijer",
+   "count": 5530
+  },
+  {
+   "brand": "Great Value",
+   "count": 4290
+  },
+  {
+   "brand": "Shoprite",
+   "count": 3241
+  },
+  {
+   "brand": "Signature Select",
+   "count": 3010
+  },
+  {
+   "brand": "Kroger",
+   "count": 2882
+  },
+  {
+   "brand": "Ahold",
+   "count": 2663
+  },
+  {
+   "brand": "Hy-Vee",
+   "count": 2609
+  },
+  {
+   "brand": "Good & Gather",
+   "count": 2530
+  },
+  {
+   "brand": "Not A Branded Item",
+   "count": 2511
+  },
+  {
+   "brand": "Food Club",
+   "count": 2402
+  },
+  {
+   "brand": "Market Pantry",
+   "count": 2343
+  },
+  {
+   "brand": "Wegmans",
+   "count": 2173
+  },
+  {
+   "brand": "Essential Everyday",
+   "count": 2085
+  },
+  {
+   "brand": "Schnucks",
+   "count": 1940
+  },
+  {
+   "brand": "Hannaford",
+   "count": 1903
+  },
+  {
+   "brand": "First Street",
+   "count": 1893
+  },
+  {
+   "brand": "Food Lion",
+   "count": 1880
+  },
+  {
+   "brand": "Carrefour",
+   "count": 1816
+  },
+  {
+   "brand": "Best Choice",
+   "count": 1745
+  },
+  {
+   "brand": "Giant Eagle",
+   "count": 1706
+  },
+  {
+   "brand": "Archer Farms",
+   "count": 1683
+  },
+  {
+   "brand": "Shurfine",
+   "count": 1629
+  },
+  {
+   "brand": "Whole Foods Market",
+   "count": 1554
+  },
+  {
+   "brand": "Raley'S",
+   "count": 1411
+  },
+  {
+   "brand": "Lidl",
+   "count": 1338
+  },
+  {
+   "brand": "Favorite Day",
+   "count": 1323
+  },
+  {
+   "brand": "Big Y",
+   "count": 1321
+  },
+  {
+   "brand": "Weis Quality",
+   "count": 1286
+  },
+  {
+   "brand": "Roundy'S",
+   "count": 1275
+  },
+  {
+   "brand": "365 Whole Foods Market",
+   "count": 1261
+  }
+ ]
+}

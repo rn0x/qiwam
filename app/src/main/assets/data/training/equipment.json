@@ -1,0 +1,527 @@
+{
+ "version": 1,
+ "language": "ar",
+ "count": 21,
+ "equipment": [
+  {
+   "id": "bodyweight",
+   "nameAr": "وزن الجسم",
+   "nameEn": "Bodyweight",
+   "summaryAr": "أقوى وأبسط أداة يمكن أن تملكها؛ جسمك نفسه. تمارين كاملة تعمل في المنزل أو النادي دون أي معدّات.",
+   "summaryEn": "The simplest and most accessible tool you own: your own body. Full-body training anywhere without equipment.",
+   "image": "data/training/images/equipment/bodyweight.jpg",
+   "usesAr": [
+    "الضغط، العقلة، القرفصاء والطعن بوزن الجسم",
+    "مناسبة تماماً للمنزل والسفر",
+    "يمكن زيادتها تدريجياً بتغيير الزاوية والسرعة"
+   ],
+   "tipsAr": [
+    "أتقن أداء التمارين بوزن الجسم قبل إضافة أوزان خارجية.",
+    "غيّر زاوية الجسم لزيادة الصعوبة بدلاً من تكرار نفس الحركة."
+   ],
+   "aliases": [
+    "bodyweight",
+    "body only",
+    "وزن الجسم"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "dumbbell",
+   "nameAr": "الدمبل",
+   "nameEn": "Dumbbell",
+   "summaryAr": "قطعة حديد قصيرة بمقبض واحد لكل يد تمنح حرية حركة كبيرة وهي الأنسب للمبتدئين والمنزل والنادي.",
+   "summaryEn": "A short weight held in one hand that allows a large range of motion and is suitable for beginners, home and gym.",
+   "image": "data/training/images/equipment/dumbbell.jpg",
+   "usesAr": [
+    "ضغط الصدر والكتف بالدمبل",
+    "تمارين الذراعين: بايسبس، ترايسبس، ساعد",
+    "الطعن والقرفصاء والرفع الروماني"
+   ],
+   "tipsAr": [
+    "اختر وزناً تستطيع التحكم به بمدى كامل.",
+    "نظّف الدمبل جيداً بالمنشفة عند الاستخدام وخاصة في النادي."
+   ],
+   "aliases": [
+    "dumbbell",
+    "dumbbells",
+    "دمبل"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "barbell",
+   "nameAr": "البار",
+   "nameEn": "Barbell",
+   "summaryAr": "قضيب حديد طويل تُركّب عليه الأوزان من الجانبين، وهو أساس التمارين المركبة الثقيلة مثل السكوات والبنش والديدليفت.",
+   "summaryEn": "A long steel bar loaded with plates on both sides; the foundation of heavy compound lifts such as squats, bench press and deadlifts.",
+   "image": "data/training/images/equipment/barbell.jpg",
+   "usesAr": [
+    "الضغط على البنش",
+    "القرفصاء والرفعة الميتة",
+    "التجديف بالبار والضغط العسكري"
+   ],
+   "tipsAr": [
+    "استخدم قفل للبار (Collar) لتثبيت الأوزان.",
+    "ابدأ بقضيب فارغ ثم أضف الأوزان تدريجياً.",
+    "استعن بمساعد (Spotter) عند رفع أوزان ثقيلة."
+   ],
+   "aliases": [
+    "barbell",
+    "bar",
+    "بار"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "ez_bar",
+   "nameAr": "البار المتعرج",
+   "nameEn": "EZ Curl Bar",
+   "summaryAr": "بار منحني بزوايا مريحة للرسغين، يُستخدم غالباً لتمارين البايسبس والترايسبس.",
+   "summaryEn": "A wavy bar with angled grips that puts less strain on the wrists; commonly used for biceps and triceps.",
+   "image": "data/training/images/equipment/ez_bar.jpg",
+   "usesAr": [
+    "بايسبس بالبار المتعرج",
+    "سكول كراشر للترايسبس",
+    "الضغط بقبضة ضيقة"
+   ],
+   "tipsAr": [
+    "القبضة على الجزء المائل تقلل الضغط عن الرسغين.",
+    "ثبّت الوزن بقفل مناسب قبل الأداء."
+   ],
+   "aliases": [
+    "ez bar",
+    "e-z curl bar",
+    "ez curl bar",
+    "بار متعرج"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "kettlebell",
+   "nameAr": "الكيتل بل",
+   "nameEn": "Kettlebell",
+   "summaryAr": "وزن حديدي بمقبض علوي، مثالي لتمارين القوة الوظيفية والمرجحات والتمارين المركبة.",
+   "summaryEn": "A cast-iron weight with a top handle, ideal for functional strength, swings and compound movements.",
+   "image": "data/training/images/equipment/kettlebell.jpg",
+   "usesAr": [
+    "المرجحة (Swing) للخلفية والأرداف",
+    "القرفصاء الجوبلت",
+    "الضغط ورفع الكتف"
+   ],
+   "tipsAr": [
+    "أمسك المقبض بإحكام مع رسغين محايدين.",
+    "ابدأ بوزن خفيف لإتقان المرجحة من الوركين."
+   ],
+   "aliases": [
+    "kettlebell",
+    "kettlebells",
+    "كيتل بل",
+    "كيرتلبل"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "cable",
+   "nameAr": "جهاز الكابل",
+   "nameEn": "Cable Machine",
+   "summaryAr": "جهاز بكرات وكوابل يوفّر مقاومة ثابتة في جميع الزوايا، مثالي لعزل العضلات والحفاظ على الشد المستمر.",
+   "summaryEn": "A pulley-and-cable machine that provides constant tension at every angle, ideal for isolation and continuous tension.",
+   "image": "data/training/images/equipment/cable.jpg",
+   "usesAr": [
+    "تقاطعات الصدر (Crossover)",
+    "السحب العالي والتجديف",
+    "دفع الترايسبس وكرنش الكابل"
+   ],
+   "tipsAr": [
+    "تأكد من تثبيت المقبض المناسب قبل كل تمرين.",
+    "لا تدع الأوزان ترتطم في نهاية المجموعة."
+   ],
+   "aliases": [
+    "cable",
+    "cables",
+    "كابل"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "machine",
+   "nameAr": "الأجهزة",
+   "nameEn": "Gym Machines",
+   "summaryAr": "أجهزة ثابتة مصممة لتوجيه الحركة وتثبيت الجسم، وهي خيار آمن للمبتدئين لبناء أساس عضلي.",
+   "summaryEn": "Fixed-path machines designed to guide movement and stabilize the body; a safe choice for beginners building a base.",
+   "image": "data/training/images/equipment/machine.jpg",
+   "usesAr": [
+    "الضغط على جهاز الصدر والكتف",
+    "تمديد وثني الأرجل",
+    "تمارين الأرداف والسمانة"
+   ],
+   "tipsAr": [
+    "اضبط المقعد والوسائد حسب طولك قبل البدء.",
+    "ابدأ بأوزان خفيفة للتعرف على مسار الحركة."
+   ],
+   "aliases": [
+    "machine",
+    "machines",
+    "جهاز",
+    "أجهزة"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "bands",
+   "nameAr": "أشرطة المقاومة",
+   "nameEn": "Resistance Bands",
+   "summaryAr": "أشرطة مطاطية مرنة بمقاومات مختلفة، خفيفة ومحمولة ومثالية لتقوية العضلات الصغيرة والإحماء.",
+   "summaryEn": "Elastic bands of varying resistance; light, portable and great for warm-ups and small-muscle strengthening.",
+   "image": "data/training/images/equipment/bands.jpg",
+   "usesAr": [
+    "فتح الشريط للكتفين الخلفيين",
+    "تمارين الإحماء والتصحيح",
+    "تمارين الأرداف والأرجل"
+   ],
+   "tipsAr": [
+    "افحص الشريط قبل الاستخدام وتجنّب أي تمزق.",
+    "ثبّت الشريط جيداً بقدميك أو عمود ثابت."
+   ],
+   "aliases": [
+    "bands",
+    "resistance band",
+    "شريط مقاومة",
+    "مطاط"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "pullup_bar",
+   "nameAr": "بار العقلة",
+   "nameEn": "Pull-up Bar",
+   "summaryAr": "بار أفقي ثابت يُعلّق عليه لسحب الجسم لأعلى (العقلة) ورفع الأرجل للبطن.",
+   "summaryEn": "A fixed horizontal bar used for pulling the body up (pull-ups) and hanging leg raises.",
+   "image": "data/training/images/equipment/pullup_bar.jpg",
+   "usesAr": [
+    "العقلة والقبضة السفلية",
+    "رفع الأرجل معلقاً للبطن",
+    "تمارين الظهر والذراعين"
+   ],
+   "tipsAr": [
+    "تأكد من ثبات البار وقوة تثبيته قبل التعليق.",
+    "استخدم شريط مقاومة للمساعدة إذا لم تستطع العقلة الكاملة."
+   ],
+   "aliases": [
+    "pull-up bar",
+    "pullup bar",
+    "bar",
+    "عقلة"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "bench",
+   "nameAr": "البنش",
+   "nameEn": "Weight Bench",
+   "summaryAr": "مقعد تدريب ثابت أو قابل للتعديل، ضروري لتمارين الصدر والكتف والذراعين والجذع.",
+   "summaryEn": "A flat or adjustable bench essential for chest, shoulder, arm and core exercises.",
+   "image": "data/training/images/equipment/bench.jpg",
+   "usesAr": [
+    "الضغط المستوي والمائل",
+    "تفتيح الدمبل (Fly)",
+    "دعم تمارين الجذع والذراع"
+   ],
+   "tipsAr": [
+    "ثبّت البنش على سطح مستوٍ.",
+    "اضبط زاوية الظهر قبل الشروع في التمرين."
+   ],
+   "aliases": [
+    "bench",
+    "weight bench",
+    "بنش",
+    "مقعد"
+   ],
+   "highlight": [
+    "barbell_bench_press",
+    "dumbbell_bench_press",
+    "dumbbell_fly",
+    "incline_dumbbell_press",
+    "dumbbell_pullover",
+    "preacher_curl"
+   ]
+  },
+  {
+   "id": "squat_rack",
+   "nameAr": "حامل القرفصاء",
+   "nameEn": "Squat Rack",
+   "summaryAr": "هيكل معدني يحمل البار على ارتفاع مناسب ويحتوي قضبان أمان لتمارين القرفصاء والضغط.",
+   "summaryEn": "A steel frame that holds the barbell at a safe height with safety bars for squats and presses.",
+   "image": "data/training/images/equipment/squat_rack.jpg",
+   "usesAr": [
+    "القرفصاء الخلفية والأمامية",
+    "الضغط العسكري والبنش",
+    "تمارين آمنة دون مساعد"
+   ],
+   "tipsAr": [
+    "اضبط قضبان الأمان على ارتفاع مناسب قبل البدء.",
+    "تأكد من إغلاق قضبان التثبيت جيداً."
+   ],
+   "aliases": [
+    "squat rack",
+    "power rack",
+    "حامل قرفصاء",
+    "حامل"
+   ],
+   "highlight": [
+    "barbell_squat",
+    "front_squat",
+    "military_press",
+    "good_morning"
+   ]
+  },
+  {
+   "id": "smith_machine",
+   "nameAr": "جهاز سميث",
+   "nameEn": "Smith Machine",
+   "summaryAr": "بار موجه على مسار ثابت داخل إطار معدني، يسهّل الأداء ويزيد الثبات والأمان.",
+   "summaryEn": "A barbell guided on a fixed track inside a steel frame, making lifts more stable and safer.",
+   "image": "data/training/images/equipment/smith_machine.jpg",
+   "usesAr": [
+    "القرفصاء على سميث",
+    "ضغط البنش والكتف",
+    "رفع السمانة"
+   ],
+   "tipsAr": [
+    "تأكد من فتح خطاف الأمان قبل النزول.",
+    "لا تعتمد على الجهاز لإهمال الأداء الصحيح."
+   ],
+   "aliases": [
+    "smith machine",
+    "smith",
+    "سميث"
+   ],
+   "highlight": [
+    "smith_squat"
+   ]
+  },
+  {
+   "id": "leg_press",
+   "nameAr": "جهاز دفع الأرجل",
+   "nameEn": "Leg Press Machine",
+   "summaryAr": "جهاز يجلس فيه المتدرب ويدفع منصة الأوزان بقدميه لتمرين الأرجل والأرداف بأمان.",
+   "summaryEn": "A seated machine where the trainee pushes a weighted platform with the feet to train legs and glutes safely.",
+   "image": "data/training/images/equipment/leg_press.jpg",
+   "usesAr": [
+    "دفع الأرجل (ليج برس)",
+    "رفع السمانة على المنصة",
+    "بديل آمن للقرفصاء الثقيلة"
+   ],
+   "tipsAr": [
+    "لا ترفع حوضك عن المقعد.",
+    "تجنّب قفل الركبتين في نهاية الدفع."
+   ],
+   "aliases": [
+    "leg press",
+    "leg press machine",
+    "دفع الأرجل",
+    "ليج برس"
+   ],
+   "highlight": [
+    "leg_press",
+    "calf_press_leg_press",
+    "hack_squat"
+   ]
+  },
+  {
+   "id": "medicine_ball",
+   "nameAr": "الكرة الطبية",
+   "nameEn": "Medicine Ball",
+   "summaryAr": "كرة ثقيلة تُستخدم في تمارين القوة الانفجارية والرمي والجذع.",
+   "summaryEn": "A weighted ball used for explosive power, throwing and core exercises.",
+   "image": "data/training/images/equipment/medicine_ball.jpg",
+   "usesAr": [
+    "تمارين الجذع الدورانية",
+    "رمي الكرة للقوة الانفجارية",
+    "الملاكمة والرمي التفاعلي"
+   ],
+   "tipsAr": [
+    "ابدأ بوزن خفيف لتعلّم الرمي.",
+    "تأكد من خلو المكان حولك وارتدِ حذاءً ثابتاً."
+   ],
+   "aliases": [
+    "medicine ball",
+    "med ball",
+    "كرة طبية"
+   ],
+   "highlight": [
+    "russian_twist"
+   ]
+  },
+  {
+   "id": "exercise_ball",
+   "nameAr": "الكرة السويسرية",
+   "nameEn": "Exercise Ball",
+   "summaryAr": "كرة هوائية كبيرة تستخدم لتقوية الجذع وتحسين التوازن وأداء تمارين بمدى أكبر.",
+   "summaryEn": "A large inflatable ball used to strengthen the core, improve balance and add range to exercises.",
+   "image": "data/training/images/equipment/exercise_ball.jpg",
+   "usesAr": [
+    "ثني الأرجل على الكرة",
+    "تمارين الجذع والتوازن",
+    "بديل عن المقعد في بعض التمارين"
+   ],
+   "tipsAr": [
+    "اختر مقاس الكرة بحيث تكون ركبتاك بزاوية 90 درجة عند الجلوس.",
+    "أبعد الكرة عن الأغراض الحادة."
+   ],
+   "aliases": [
+    "exercise ball",
+    "stability ball",
+    "swiss ball",
+    "كرة سويسرية"
+   ],
+   "highlight": [
+    "ball_leg_curl"
+   ]
+  },
+  {
+   "id": "foam_roller",
+   "nameAr": "أسطوانة الفوم",
+   "nameEn": "Foam Roller",
+   "summaryAr": "أسطوانة صلبة تُستخدم لتدليك العضلات وتخفيف الشد وتقليل آلام ما بعد التمرين.",
+   "summaryEn": "A firm cylinder used for self-myofascial release to reduce tightness and post-workout soreness.",
+   "image": "data/training/images/equipment/foam_roller.jpg",
+   "usesAr": [
+    "تدليك العضلات المشدودة قبل/بعد التمرين",
+    "تحسين مرونة الأنسجة",
+    "الإحماء والتسخين"
+   ],
+   "tipsAr": [
+    "تجنّب التدحرج مباشرة على المفصل أو العمود الفقري.",
+    "توقف إذا زاد الألم بشكل حاد."
+   ],
+   "aliases": [
+    "foam roller",
+    "foam roll",
+    "أسطوانة فوم",
+    "رولر"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "treadmill",
+   "nameAr": "المشاية",
+   "nameEn": "Treadmill",
+   "summaryAr": "جهاز جري ومشي ثابت يسمح بالتحكم في السرعة والانحدار لممارسة الكارديو في أي طقس.",
+   "summaryEn": "A motorized running and walking machine with adjustable speed and incline for cardio in any weather.",
+   "image": "data/training/images/equipment/treadmill.jpg",
+   "usesAr": [
+    "المشي السريع والجري",
+    "الإحماء قبل تمارين الأوزان",
+    "المشي المنحدر لحرق إضافي"
+   ],
+   "tipsAr": [
+    "ابدأ وانتهِ بسرعة خفيفة.",
+    "لا تتمسّك بالمقابض أثناء المشي السريع إن أمكن.",
+    "ارتدِ حذاءً مناسباً للجري."
+   ],
+   "aliases": [
+    "treadmill",
+    "مشاية",
+    "تريدميل"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "stationary_bike",
+   "nameAr": "الدراجة الثابتة",
+   "nameEn": "Stationary Bike",
+   "summaryAr": "دراجة تمرين ثابتة بكرسي ومقاومات متغيرة، منخفضة التأثير على المفاصل ومناسبة للجميع.",
+   "summaryEn": "A fixed exercise bike with adjustable resistance and a low-impact, joint-friendly workout.",
+   "image": "data/training/images/equipment/stationary_bike.jpg",
+   "usesAr": [
+    "كارديو منخفض التأثير",
+    "الإحماء والتهدئة",
+    "تحسين لياقة القلب والتحمل"
+   ],
+   "tipsAr": [
+    "اضبط المقعد والمقابض قبل البدء.",
+    "حافظ على ظهر مستقيم وكتفين مرخيين."
+   ],
+   "aliases": [
+    "stationary bike",
+    "exercise bike",
+    "spin bike",
+    "دراجة ثابتة"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "rowing_machine",
+   "nameAr": "جهاز التجديف",
+   "nameEn": "Rowing Machine",
+   "summaryAr": "جهاز محاكي للتجديف يشغّل الساقين والظهر والذراعين معاً ويمنح كارديو وقوة في تمرين واحد.",
+   "summaryEn": "A rowing simulator that engages legs, back and arms for a full-body cardio and strength workout.",
+   "image": "data/training/images/equipment/rowing_machine.jpg",
+   "usesAr": [
+    "كارديو كامل الجسم",
+    "تقوية الظهر والساقين",
+    "بديل ممتاز للمشاية"
+   ],
+   "tipsAr": [
+    "التسلسل: ساقان ثم جذع ثم ذراعان.",
+    "لا تسحب بالذراعين فقط؛ ادفع بالساقين أولاً."
+   ],
+   "aliases": [
+    "rowing machine",
+    "rower",
+    "erg",
+    "جهاز تجديف"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "jump_rope",
+   "nameAr": "حبل القفز",
+   "nameEn": "Jump Rope",
+   "summaryAr": "حبل رخيص ومحمول لتمرين كارديو عالي الكثافة وتحسين الرشاقة والتوازن وتنسيق الحركة.",
+   "summaryEn": "A cheap, portable rope for high-intensity cardio, agility, balance and coordination.",
+   "image": "data/training/images/equipment/jump_rope.jpg",
+   "usesAr": [
+    "الإحماء السريع",
+    "كارديو عالي الشدة",
+    "تحسين الرشاقة والتناسق"
+   ],
+   "tipsAr": [
+    "اضبط طول الحبل بحيث يصل المقبضان إلى الإبطين.",
+    "اقفز بهدوء على مشط القدمين وثبّت مرفقيك."
+   ],
+   "aliases": [
+    "jump rope",
+    "skipping rope",
+    "حبل قفز",
+    "نط الحبل"
+   ],
+   "highlight": []
+  },
+  {
+   "id": "other",
+   "nameAr": "أدوات أخرى",
+   "nameEn": "Other Equipment",
+   "summaryAr": "أدوات متنوعة مثل المتوازيين، بار T، بكرة الرسغ، عجلة البطن، صناديق القفز وأحزمة المقاومة.",
+   "summaryEn": "Miscellaneous gear such as parallel bars, T-bar, wrist roller, ab wheel, plyo boxes and harnesses.",
+   "image": "data/training/images/equipment/other.jpg",
+   "usesAr": [
+    "المتوازي لتمارين الصدر والترايسبس",
+    "عجلة البطن لتقوية الجذع",
+    "أدوات مساعدة متنوعة"
+   ],
+   "tipsAr": [
+    "تأكد من سلامة أي أداة قبل الاستخدام.",
+    "استشر مدرب النادي إذا لم تعرف طريقة استخدام الجهاز."
+   ],
+   "aliases": [
+    "other",
+    "أخرى",
+    "أدوات"
+   ],
+   "highlight": []
+  }
+ ]
+}

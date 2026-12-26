@@ -1,0 +1,366 @@
+{
+ "version": 1,
+ "language": "ar",
+ "count": 16,
+ "muscles": [
+  {
+   "id": "chest",
+   "nameAr": "الصدر",
+   "nameEn": "Chest",
+   "scientificName": "Pectoralis Major",
+   "summaryAr": "عضلة الصدر الكبيرة تغطي الجزء الأمامي من القفص الصدري وتنقسم إلى جزء علوي (الترقوة) وجزء أوسط وجزء سفلي.",
+   "summaryEn": "The pectoralis major covers the front of the chest and is divided into clavicular (upper), sternal (middle) and costal (lower) heads.",
+   "functionAr": "تقوم بضم الذراع نحو الجسم وتدويره للداخل، وتساهم في دفع الأشياء أمامك ورفع الذراع للأمام.",
+   "functionEn": "It adducts and internally rotates the arm, and contributes to pushing movements and raising the arm forward.",
+   "image": "data/training/images/muscles/chest.png",
+   "accent": "#E85D75",
+   "aliases": [
+    "chest",
+    "pectorals",
+    "pectoralis",
+    "صدر"
+   ],
+   "tipsAr": [
+    "نوّع بين الضغط المستوي والمائل لاستهداف الجزء الأوسط والعلوي من الصدر.",
+    "حافظ على ثبات لوحي الكتف على البنش ولا تدع الكتفين يتقدمان للأمام.",
+    "أضف تمارين التفتيح في نهاية الجلسة بعد التمارين المركبة."
+   ]
+  },
+  {
+   "id": "back",
+   "nameAr": "الظهر",
+   "nameEn": "Back (Lats & Mid-Back)",
+   "scientificName": "Latissimus Dorsi & Rhomboids",
+   "summaryAr": "يشمل الظهر العضلة العريضة (اللاتس) التي تعطي شكل حرف V، وعضلات منتصف الظهر المسؤولة عن سحب الكتفين للخلف.",
+   "summaryEn": "The back includes the latissimus dorsi, which gives the V-taper, and the mid-back muscles that retract the shoulder blades.",
+   "functionAr": "تسحب الذراع للأسفل وللخلف وتساهم في التجديف والعقلة، وتثبّت الكتفين أثناء دفع الأشياء.",
+   "functionEn": "The back extends, adducts and internally rotates the arm, and stabilizes the shoulder blades during pushing movements.",
+   "image": "data/training/images/muscles/back.png",
+   "accent": "#3D8BFF",
+   "aliases": [
+    "back",
+    "lats",
+    "latissimus",
+    "middle back",
+    "ظهر",
+    "لاتس"
+   ],
+   "tipsAr": [
+    "ابدأ كل تكرار بسحب الكتفين للأسفل ثم اسحب المرفقين نحو الجسم.",
+    "لا تسحب البار خلف الرقبة في تمارين السحب العالي.",
+    "نوّع بين السحب الرأسي (العقلة/السحب العالي) والسحب الأفقي (التجديف)."
+   ]
+  },
+  {
+   "id": "lower_back",
+   "nameAr": "أسفل الظهر",
+   "nameEn": "Lower Back",
+   "scientificName": "Erector Spinae",
+   "summaryAr": "عضلات منتظمة على جانبي العمود الفقري تحافظ على استقامة الظهر وتحمي الفقرات أثناء الرفع والانحناء.",
+   "summaryEn": "The erector spinae run along both sides of the spine and keep the back upright while protecting the vertebrae during lifting and bending.",
+   "functionAr": "تمدّ العمود الفقري للخلف وتثبّته أثناء القرفصاء والرفعة الميتة وحمل الأوزان.",
+   "functionEn": "They extend and stabilize the spine during squats, deadlifts and carries.",
+   "image": "data/training/images/muscles/lower_back.png",
+   "accent": "#F2994A",
+   "aliases": [
+    "lower back",
+    "erector spinae",
+    "أسفل الظهر"
+   ],
+   "tipsAr": [
+    "حافظ على ظهر محايد وبطن مشدود في كل التمارين التي تحمل فيها وزناً.",
+    "قوِّ أسفل الظهر بتمارين مثل التمدد الخلفي والسوبرمان بمدى مريح.",
+    "ألم حاد أو ممتد إلى الساق يستدعي التوقف ومراجعة مختص."
+   ]
+  },
+  {
+   "id": "traps",
+   "nameAr": "الترابيس",
+   "nameEn": "Traps",
+   "scientificName": "Trapezius",
+   "summaryAr": "عضلة كبيرة على شكل معيّن تغطي أعلى الظهر والرقبة وتربط الكتف بالعمود الفقري.",
+   "summaryEn": "A large diamond-shaped muscle covering the upper back and neck that connects the shoulder girdle to the spine.",
+   "functionAr": "ترفع الكتفين وتضمّهما للخلف وتساعد في دوران لوح الكتف وثبات الرقبة.",
+   "functionEn": "It elevates and retracts the scapula, rotates it during overhead movement and stabilizes the neck.",
+   "image": "data/training/images/muscles/traps.png",
+   "accent": "#9B6BFF",
+   "aliases": [
+    "traps",
+    "trapezius",
+    "ترابيس"
+   ],
+   "tipsAr": [
+    "في تمارين الشراغ ارفع كتفيك لأعلى مباشرة دون لفّهما.",
+    "لا تبالغ في وزن الشراغ؛ التحكم أهم من الوزن الثقيل.",
+    "قوِّ الترابيس السفلية بتمارين مثل الفيس بول والسحب من الكتف."
+   ]
+  },
+  {
+   "id": "shoulders",
+   "nameAr": "الأكتاف",
+   "nameEn": "Shoulders",
+   "scientificName": "Deltoids",
+   "summaryAr": "عضلة الدالية تغطي مفصل الكتف ولها ثلاثة أجزاء: أمامي وجانبي وخلفي، وكل جزء يتحرك في اتجاه مختلف.",
+   "summaryEn": "The deltoid covers the shoulder joint and has three heads (front, side and rear), each moving the arm in a different direction.",
+   "functionAr": "ترفع الذراع للأمام والجانب، والجزء الأمامي يدفع للأعلى، والجزء الخلفي يسحب للخلف.",
+   "functionEn": "It raises the arm forward and sideways; the front head assists pressing and the rear head pulls the arm back.",
+   "image": "data/training/images/muscles/shoulders.png",
+   "accent": "#F5A623",
+   "aliases": [
+    "shoulders",
+    "deltoids",
+    "delts",
+    "أكتاف"
+   ],
+   "tipsAr": [
+    "وزّع تدريبك على الأجزاء الثلاثة: ضغط للأمام، رفع جانبي للجانب، رفع خلفي للخلف.",
+    "التمارين الجانبية تحتاج وزناً خفيفاً وتحكماً عالياً.",
+    "إذا شعرت بضغط في مفصل الكتف أو طقطقة مؤلمة فتوقف وراجع الأداء."
+   ]
+  },
+  {
+   "id": "biceps",
+   "nameAr": "البايسبس",
+   "nameEn": "Biceps",
+   "scientificName": "Biceps Brachii",
+   "summaryAr": "عضلة ذات رأسين في مقدمة الذراع، مسؤولة عن ثني المرفق وإظهار شكل الذراع الأمامي.",
+   "summaryEn": "A two-headed muscle at the front of the arm responsible for bending the elbow and giving the upper arm its front shape.",
+   "functionAr": "تثني المرفق وتدير الساعد للخارج، وتساعد في سحب الأشياء نحو الجسم.",
+   "functionEn": "It flexes the elbow, supinates the forearm and assists pulling movements.",
+   "image": "data/training/images/muscles/biceps.png",
+   "accent": "#2FB6A8",
+   "aliases": [
+    "biceps",
+    "بايسبس"
+   ],
+   "tipsAr": [
+    "ثبّت مرفقيك بجانب جسمك ولا تؤرجح وزنك لرفع الدمبل.",
+    "زد الوزن تدريجياً فقط بعد إتقان الحركة بمدى كامل.",
+    "بايسبس ينمو جيداً مع تمارين الظهر المركبة مثل العقلة والتجديف."
+   ]
+  },
+  {
+   "id": "triceps",
+   "nameAr": "الترايسبس",
+   "nameEn": "Triceps",
+   "scientificName": "Triceps Brachii",
+   "summaryAr": "عضلة بثلاثة رؤوس تشغل الجزء الخلفي من الذراع، وتشكّل نحو ثلثي كتلة العضلة في الذراع.",
+   "summaryEn": "A three-headed muscle at the back of the arm that makes up roughly two-thirds of the upper-arm mass.",
+   "functionAr": "تمدّ المرفق لدفع الأشياء بعيداً عن الجسم، وتساهم في دفع الكتف للأمام.",
+   "functionEn": "It extends the elbow to push objects away and assists shoulder pressing.",
+   "image": "data/training/images/muscles/triceps.png",
+   "accent": "#FF8A5B",
+   "aliases": [
+    "triceps",
+    "ترايسبس"
+   ],
+   "tipsAr": [
+    "درّب الرؤوس الثلاثة بتنويع زوايا الذراع: دفع للأسفل، تمديد فوق الرأس، وضغط ضيق.",
+    "ثبّت العضد بجانب الجسم في تمارين الدفع للأسفل.",
+    "لا تقفل المرفق بعنف في نهاية المدّ."
+   ]
+  },
+  {
+   "id": "forearms",
+   "nameAr": "الساعد",
+   "nameEn": "Forearms",
+   "scientificName": "Forearm Flexors & Extensors",
+   "summaryAr": "مجموعة عضلات الساعد والرسغ المسؤولة عن قوة القبضة وتحريك المعصم والأصابع.",
+   "summaryEn": "The forearm and wrist muscles responsible for grip strength and wrist/finger movement.",
+   "functionAr": "تثني وتمدّ الرسغ وتقبض بقوة، وتدعم كل تمارين السحب والحمل.",
+   "functionEn": "They flex and extend the wrist and generate grip strength that supports every pull and carry.",
+   "image": "data/training/images/muscles/forearms.png",
+   "accent": "#7C8CFF",
+   "aliases": [
+    "forearms",
+    "grip",
+    "ساعد"
+   ],
+   "tipsAr": [
+    "قوة القبضة تتحسن بتمارين مثل مشي المزارع والمطرقة العكسية.",
+    "في التمارين الظهرية استخدم شريط مقاومة للرسغ إذا شعرت بعدم ثبات.",
+    "أضف تمارين الرسغ مرة أو مرتين أسبوعياً في نهاية الجلسة."
+   ]
+  },
+  {
+   "id": "abs",
+   "nameAr": "البطن",
+   "nameEn": "Abs & Core",
+   "scientificName": "Rectus Abdominis & Obliques",
+   "summaryAr": "عضلات الجذع وتشمل المستقيمة البطنية (عضلات البطن الستة) والعضلات الجانبية والعميقة التي تثبّت الجسم.",
+   "summaryEn": "The core includes the rectus abdominis (six-pack), obliques and deep stabilizers that brace the trunk.",
+   "functionAr": "تثبّت الجذع وتحافظ على وضعية الجسم، وتثنيه للأمام وللجانب، وتحمي أسفل الظهر.",
+   "functionEn": "The core stabilizes the trunk, flexes and rotates it, and protects the lower back.",
+   "image": "data/training/images/muscles/abs.png",
+   "accent": "#F7C544",
+   "aliases": [
+    "abs",
+    "abdominals",
+    "core",
+    "بطن"
+   ],
+   "tipsAr": [
+    "درّب البطن مثل أي عضلة: 2–3 مرات أسبوعياً بتمارين متنوعة.",
+    "لا تعتمد على تمارين البطن لحرق دهون البطن؛ النظام الغذائي هو الأساس.",
+    "شدّ البطن وحافظ على تنفس منتظم أثناء كل تمرين."
+   ]
+  },
+  {
+   "id": "glutes",
+   "nameAr": "الأرداف",
+   "nameEn": "Glutes",
+   "scientificName": "Gluteus Maximus & Medius",
+   "summaryAr": "عضلات الأرداف هي أكبر عضلات الجسم وتشمل الألوية الكبرى والوسطى والصغرى.",
+   "summaryEn": "The glutes are the largest muscles in the body and include the gluteus maximus, medius and minimus.",
+   "functionAr": "تمدّ الورك وتدوّره للخارج وتثبّت الحوض، وهي أساس القفز والجري والوقوف من الجلوس.",
+   "functionEn": "They extend and externally rotate the hip, stabilize the pelvis and power jumping, running and standing up.",
+   "image": "data/training/images/muscles/glutes.png",
+   "accent": "#FF6FA5",
+   "aliases": [
+    "glutes",
+    "gluteus",
+    "أرداف",
+    "جلوتس"
+   ],
+   "tipsAr": [
+    "ركّز على عصر الأرداف في أعلى الحركة في الهيب ثرست والجسر.",
+    "أضف تمارين فردية مثل جسر الرجل الواحدة لتصحيح الفروق بين الجانبين.",
+    "الطعن والقرفصاء العميق ينشّطان الأرداف بقوة."
+   ]
+  },
+  {
+   "id": "quads",
+   "nameAr": "أمامية الفخذ",
+   "nameEn": "Quadriceps",
+   "scientificName": "Quadriceps Femoris",
+   "summaryAr": "أربع عضلات في مقدمة الفخذ تعمل معاً على مدّ الركبة وتثبيتها.",
+   "summaryEn": "Four muscles at the front of the thigh that extend and stabilize the knee.",
+   "functionAr": "تمدّ الركبة وتساعد في ثني الورك، وتتحكم في النزول والجلوس والقفز.",
+   "functionEn": "They extend the knee, assist hip flexion and control lowering, sitting and jumping.",
+   "image": "data/training/images/muscles/quads.png",
+   "accent": "#F26B5B",
+   "aliases": [
+    "quads",
+    "quadriceps",
+    "أمامية الفخذ",
+    "أرجل"
+   ],
+   "tipsAr": [
+    "ابدأ بالقرفصاء ودفع الأرجل ثم أضف تمديد الساقين كتمرين مكمّل.",
+    "حافظ على الركبتين متتبعتين لاتجاه القدمين أثناء النزول.",
+    "لا تقفل الركبتين بقوة في نهاية دفع الأرجل."
+   ]
+  },
+  {
+   "id": "hamstrings",
+   "nameAr": "خلفية الفخذ",
+   "nameEn": "Hamstrings",
+   "scientificName": "Biceps Femoris, Semitendinosus & Semimembranosus",
+   "summaryAr": "ثلاث عضلات في الجزء الخلفي من الفخذ تعمل على ثني الركبة ومدّ الورك.",
+   "summaryEn": "Three muscles at the back of the thigh that bend the knee and extend the hip.",
+   "functionAr": "تثني الركبة وتمدّ الورك، وهي أساس الحركة في الرفعة الرومانية والجري.",
+   "functionEn": "They flex the knee, extend the hip and drive hip-hinge movements such as Romanian deadlifts and sprinting.",
+   "image": "data/training/images/muscles/hamstrings.png",
+   "accent": "#53C08A",
+   "aliases": [
+    "hamstrings",
+    "خلفية الفخذ",
+    "أوتار الركبة"
+   ],
+   "tipsAr": [
+    "وازن بين تمرين ثني الركبة (Leg Curl) وتمرين مدّ الورك (RDL).",
+    "أبقِ ظهرك محايداً في الرفعة الرومانية ولا تنزل أبعد من مدى مرونتك.",
+    "الإطالة الخفيفة بعد التمرين تساعد على الاستشفاء."
+   ]
+  },
+  {
+   "id": "calves",
+   "nameAr": "السمانة",
+   "nameEn": "Calves",
+   "scientificName": "Gastrocnemius & Soleus",
+   "summaryAr": "عضلتان رئيسيتان في الجزء الخلفي من أسفل الساق: التوأمية (الجاستروكنيميوس) والنعلية (السوليوس).",
+   "summaryEn": "Two main muscles at the back of the lower leg: the gastrocnemius and the soleus.",
+   "functionAr": "ترفعان الكعب (الوقوف على أطراف القدمين) وتساعدان في المشي والجري والقفز.",
+   "functionEn": "They raise the heel (plantarflexion) and power walking, running and jumping.",
+   "image": "data/training/images/muscles/calves.png",
+   "accent": "#4DB6E8",
+   "aliases": [
+    "calves",
+    "gastrocnemius",
+    "soleus",
+    "سمانة"
+   ],
+   "tipsAr": [
+    "نوّع بين رفع السمانة واقفاً (الركبة مستقيمة) وجالساً (الركبة مثنية).",
+    "استخدم مدى كامل: تمدد عميق في الأسفل وثبات قصير في الأعلى.",
+    "أضف رفع السمانة مرتين إلى ثلاث مرات أسبوعياً."
+   ]
+  },
+  {
+   "id": "adductors",
+   "nameAr": "عضلات الفخذ الداخلية",
+   "nameEn": "Adductors",
+   "scientificName": "Adductor Group",
+   "summaryAr": "مجموعة عضلات على الجانب الداخلي للفخذ تقرّب الساقين وتثبّت الحوض.",
+   "summaryEn": "A group of muscles on the inner thigh that bring the legs together and stabilize the pelvis.",
+   "functionAr": "تقرّب الفخذ للداخل وتساهم في ثبات الحوض أثناء المشي والقرفصاء.",
+   "functionEn": "They adduct the thigh and contribute to pelvic stability during walking and squatting.",
+   "image": "data/training/images/muscles/adductors.png",
+   "accent": "#B58BFF",
+   "aliases": [
+    "adductors",
+    "inner thigh",
+    "عضلات الفخذ الداخلية"
+   ],
+   "tipsAr": [
+    "قوِّ العضلات الداخلية بتمارين جهاز التقريب والشريط المطاطي.",
+    "لا تهملها: ضعفها قد يزيد خطر إصابات الفخذ الداخلي.",
+    "ابدأ بمدى صغير وزد تدريجياً."
+   ]
+  },
+  {
+   "id": "neck",
+   "nameAr": "الرقبة",
+   "nameEn": "Neck",
+   "scientificName": "Sternocleidomastoid & Neck Extensors",
+   "summaryAr": "عضلات الرقبة تثبّت الرأس وتحركه للأمام والخلف والجانبين.",
+   "summaryEn": "Neck muscles stabilize and move the head forward, backward and sideways.",
+   "functionAr": "تحافظ على وضعية الرأس وتحميه أثناء التدريب والحركة اليومية.",
+   "functionEn": "They maintain head posture and protect the cervical spine during training and daily activities.",
+   "image": "data/training/images/muscles/neck.png",
+   "accent": "#8DA2B5",
+   "aliases": [
+    "neck",
+    "رقبة"
+   ],
+   "tipsAr": [
+    "ابدأ بضغط خفيف جداً في التمارين الأيزومترية دون تحريك الرقبة.",
+    "تجنّب تمارين الرقبة الثقيلة إذا كان لديك أي مشكلة في الفقرات العنقية.",
+    "حسّن وضعية الرأس أمام الجوال والشاشة."
+   ]
+  },
+  {
+   "id": "cardio",
+   "nameAr": "الكارديو والقلب",
+   "nameEn": "Cardio & Heart",
+   "scientificName": "Cardiovascular System",
+   "summaryAr": "تدريبات الكارديو ترفع معدل ضربات القلب وتنشّط الدورة الدموية والرئتين لتحسين اللياقة والتحمل.",
+   "summaryEn": "Cardio training raises heart rate and challenges the circulatory and respiratory systems to improve endurance and health.",
+   "functionAr": "تحسّن صحة القلب والأوعية الدموية، وتزيد القدرة على التحمل، وتساعد في حرق السعرات.",
+   "functionEn": "It improves cardiovascular health, builds endurance and increases calorie expenditure.",
+   "image": "data/training/images/muscles/cardio.png",
+   "accent": "#FF5D73",
+   "aliases": [
+    "cardio",
+    "heart",
+    "كارديو",
+    "قلب"
+   ],
+   "tipsAr": [
+    "ابدأ بشدة منخفضة إلى متوسطة وتدرّج في المدة.",
+    "يمكنك ممارسة الكارديو في نهاية تمرين الأوزان أو في يوم منفصل.",
+    "توقف إذا شعرت بألم صدر أو دوخة غير معتادة وراجع طبيباً."
+   ]
+  }
+ ]
+}

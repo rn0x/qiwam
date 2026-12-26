@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "modelVersion": "2026-12-22-r5",
+  "shared": [
+    {
+      "id": "foodseg_model",
+      "fileName": "foodseg_deeplab_r50_int8.onnx",
+      "kind": "segmentation",
+      "sizeBytes": 27553815,
+      "sha256": "cfc6b19e50288f60743203729ac79cae63f9048f137d4b5a81496060f35ed4fb",
+      "titleAr": "تقسيم مكونات الطعام — FoodSeg103",
+      "subtitleAr": "DeepLabV3+ ResNet50 بمعايرة int8 (MIT) — 104 أصناف، يعمل محلياً",
+      "licenseAr": "MIT",
+      "required": true,
+      "autoDownload": true,
+      "urls": []
+    }
+  ],
+  "model": [
+    {
+      "id": "gemma4_llm",
+      "fileName": "gemma-4-E2B_q4_0-it.gguf",
+      "kind": "vlm_llm",
+      "sizeBytes": 3349516256,
+      "sha256": "fa401b55b07ee70a54c6dae3903c783a6e65064312529ea57175cb5f8dec6634",
+      "titleAr": "Gemma 4 E2B — النموذج",
+      "subtitleAr": "نموذج فهم صور الطعام — Google QAT Q4_0 (Apache-2.0)",
+      "licenseAr": "Apache-2.0",
+      "required": true,
+      "autoDownload": true,
+      "urls": [
+        "https://huggingface.co/google/gemma-4-E2B-it-qat-q4_0-gguf/resolve/main/gemma-4-E2B_q4_0-it.gguf",
+        "https://hf-mirror.com/google/gemma-4-E2B-it-qat-q4_0-gguf/resolve/main/gemma-4-E2B_q4_0-it.gguf"
+      ]
+    },
+    {
+      "id": "gemma4_mmproj",
+      "fileName": "mmproj-gemma-4-E2B-it-Q8_0.gguf",
+      "kind": "vlm_mmproj",
+      "sizeBytes": 557368096,
+      "sha256": "042cc2561806cd3b5cb5efb25cab76911e3100c43cc09d854904f921924b1429",
+      "titleAr": "Gemma 4 E2B — الإسقاط البصري",
+      "subtitleAr": "مشفّر الرؤية mmproj Q8_0 (ggml-org، Apache-2.0)",
+      "licenseAr": "Apache-2.0",
+      "required": true,
+      "autoDownload": true,
+      "urls": [
+        "https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/resolve/main/mmproj-gemma-4-E2B-it-Q8_0.gguf",
+        "https://hf-mirror.com/ggml-org/gemma-4-E2B-it-GGUF/resolve/main/mmproj-gemma-4-E2B-it-Q8_0.gguf"
+      ]
+    }
+  ],
+  "mirrorNote": "Every model file lists its primary Hugging Face URL followed by an HTTPS mirror (hf-mirror.com); the downloader tries URLs in order with HTTP Range resume, retries and SHA-256 verification. On Google Play builds the same files are first requested through Play Asset Delivery (fast-follow / on-demand packs hosted by Google Play), and HTTP mirrors are the fallback. The segmentation model is bundled inside the APK and copied locally on first run. No GGUF/whisper model is bundled inside the APK; no old tiers (VisionPsy2/Qwen3-VL/Qwen3.5/e5/Food-101/CalorieK) remain."
+}

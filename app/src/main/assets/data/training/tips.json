@@ -1,0 +1,218 @@
+{
+ "version": 1,
+ "language": "ar",
+ "categories": [
+  {
+   "id": "training",
+   "nameAr": "التدريب",
+   "nameEn": "Training"
+  },
+  {
+   "id": "nutrition",
+   "nameAr": "التغذية",
+   "nameEn": "Nutrition"
+  },
+  {
+   "id": "recovery",
+   "nameAr": "الاستشفاء",
+   "nameEn": "Recovery"
+  },
+  {
+   "id": "mindset",
+   "nameAr": "الاستمرارية",
+   "nameEn": "Consistency"
+  }
+ ],
+ "count": 21,
+ "tips": [
+  {
+   "id": "warmup",
+   "category": "training",
+   "titleAr": "الإحماء قبل كل تمرين",
+   "titleEn": "Always Warm Up",
+   "bodyAr": "قبل أي تمرين رياضي — مهما كان بسيطاً — يجب أن تبدأ بالإحماء. فالإحماء يهيّئ العظام والعضلات والمفاصل للحركة القادمة، ويهدف إلى تقليل التشنجات والشدّ العضلي وتقليل خطر الإصابة. ابدأ 5–10 دقائق بحركة خفيفة ترفع النبض ثم حركات ديناميكية للمفاصل التي ستستخدمها، وخصص 1–2 مجموعة خفيفة من نفس التمرين قبل مجموعاتك الأساسية.",
+   "bodyEn": "Before any workout — however easy — start with a warm-up. It prepares bones, muscles and joints for the upcoming movement and helps reduce cramps, strains and injury risk. Spend 5–10 minutes raising your heart rate with light movement, then do dynamic drills for the joints you will use, plus 1–2 light sets of the first exercise.",
+   "icon": "wb_twilight"
+  },
+  {
+   "id": "overload",
+   "category": "training",
+   "titleAr": "الحمل التدريجي هو مفتاح النمو",
+   "titleEn": "Progressive Overload Builds Muscle",
+   "bodyAr": "العضلة لا تنمو إذا ظل التدريب كما هو. زد متغيراً واحداً كل أسبوع أو أسبوعين: أضف 2.5 كغ للبار، أو تكراراً واحداً لكل مجموعة، أو مجموعة إضافية. سجّل أوزانك وتكراراتك حتى تعرف متى تتقدم.",
+   "bodyEn": "Muscle does not grow if training stays the same. Increase one variable every week or two: add 2.5 kg to the bar, one rep per set, or an extra set. Log your weights and reps so you know when to progress.",
+   "icon": "trending_up"
+  },
+  {
+   "id": "form-first",
+   "category": "training",
+   "titleAr": "أتقن الأداء قبل الوزن",
+   "titleEn": "Master Form First",
+   "bodyAr": "الوزن الثقيل بأداء خاطئ يزيد خطر الإصابة ولا يبني عضلة أفضل. تعلّم الحركة الصحيحة بوزن خفيف وبمدى كامل أولاً، ثم أضف الوزن تدريجياً. صور نفسك من الجانب للمراجعة.",
+   "bodyEn": "Heavy weight with poor form raises injury risk without building more muscle. Learn the movement first with light weight and full range, then add load gradually. Film yourself from the side to review.",
+   "icon": "wb_twilight"
+  },
+  {
+   "id": "compound-first",
+   "category": "training",
+   "titleAr": "ابدأ بالتمارين المركبة",
+   "titleEn": "Start with Compound Lifts",
+   "bodyAr": "في كل جلسة ابدأ بالتمارين المركبة التي تشغّل أكثر من عضلة ومفصل (سكوات، بنش، تجديف، ضغط كتف) وأنت ما زلت نشيطاً، ثم انتقل للتمارين المعزولة في النهاية.",
+   "bodyEn": "Start each session with compound exercises that use multiple muscles and joints (squat, bench, row, shoulder press) while you are fresh, then move to isolation exercises at the end.",
+   "icon": "fitness_center"
+  },
+  {
+   "id": "rep-range",
+   "category": "training",
+   "titleAr": "نطاق التكرارات المناسب لهدفك",
+   "titleEn": "Pick the Right Rep Range",
+   "bodyAr": "للقوة: 3–6 تكرارات بأوزان ثقيلة. لزيادة الحجم: 6–12 تكراراً. للتحمل: 12–20 تكراراً. المهم أن تصل قرب الإجهاد (تبقى لديك 1–3 تكرارات في الاحتياط) مع أداء صحيح.",
+   "bodyEn": "For strength: 3–6 reps with heavy loads. For size: 6–12 reps. For endurance: 12–20 reps. What matters is finishing close to failure (1–3 reps in reserve) with good form.",
+   "icon": "repeat"
+  },
+  {
+   "id": "rest",
+   "category": "training",
+   "titleAr": "الراحة بين المجموعات جزء من التمرين",
+   "titleEn": "Rest Is Part of the Workout",
+   "bodyAr": "العضلات القوية تحتاج 2–3 دقائق راحة بين المجموعات الثقيلة، والعضلات الصغيرة والتمارين المعزولة 45–90 ثانية. لا تستعجل ولا تطيل أكثر من اللازم حتى لا يبرد الجسم.",
+   "bodyEn": "Heavy compound lifts need 2–3 minutes rest; smaller muscles and isolation exercises need 45–90 seconds. Do not rush, but do not rest so long that you cool down.",
+   "icon": "timer"
+  },
+  {
+   "id": "log",
+   "category": "training",
+   "titleAr": "سجّل تدريبك",
+   "titleEn": "Track Your Workouts",
+   "bodyAr": "لا تعتمد على الذاكرة. سجّل التمرين والوزن والتكرارات وعدد المجموعات بعد كل جلسة؛ هذا يجعلك تعرف أنك تتقدم فعلاً ويحفّزك على الاستمرار.",
+   "bodyEn": "Don't rely on memory. Record exercise, weight, reps and sets after each session; it shows real progress and keeps you motivated.",
+   "icon": "edit_note"
+  },
+  {
+   "id": "warmup-sets",
+   "category": "training",
+   "titleAr": "مجموعات الإحماء بالوزن الخفيف",
+   "titleEn": "Use Warm-up Sets",
+   "bodyAr": "قبل أول مجموعة عمل ثقيلة نفّذ مجموعتين أو ثلاثاً خفيفة من نفس التمرين: قضيب فارغ، ثم 50%، ثم 70% من وزن العمل. هذا يجهّز الجهاز العصبي والحركة دون إرهاق العضلة.",
+   "bodyEn": "Before your first heavy working set, do 2–3 light sets of the same lift: empty bar, then 50%, then 70% of your working weight. It primes the nervous system without fatiguing the muscle.",
+   "icon": "fitness_center"
+  },
+  {
+   "id": "pain",
+   "category": "training",
+   "titleAr": "الوجع الحاد إشارة توقف",
+   "titleEn": "Sharp Pain Means Stop",
+   "bodyAr": "الشدّ العضلي الخفيف بعد التمرين طبيعي، أما الألم الحاد أثناء الحركة أو طقطقة مؤلمة في المفصل أو تنميل فهو علامة توقف. لا تتجاهله ولا تكمل التمرين عبر الألم، واستشر مختصاً إذا استمر.",
+   "bodyEn": "Mild post-workout muscle soreness is normal, but sharp pain during a movement, painful joint clicking or numbness are stop signs. Do not push through pain, and consult a professional if it persists.",
+   "icon": "warning_amber"
+  },
+  {
+   "id": "sleep",
+   "category": "recovery",
+   "titleAr": "النوم أفضل مكمّل للعضلات",
+   "titleEn": "Sleep Is Your Best Supplement",
+   "bodyAr": "معظم إصلاح العضلات وهرمون النمو يحدثان أثناء النوم. استهدف 7–9 ساعات يومياً، ونم في وقت ثابت، وقلّل الشاشات قبل النوم.",
+   "bodyEn": "Most muscle repair and growth hormone release happen during sleep. Aim for 7–9 hours nightly, keep a consistent bedtime and reduce screens before bed.",
+   "icon": "bedtime"
+  },
+  {
+   "id": "protein",
+   "category": "nutrition",
+   "titleAr": "البروتين موزّعاً على اليوم",
+   "titleEn": "Protein Spread Through the Day",
+   "bodyAr": "استهدف 1.6–2.2 غ بروتين لكل كغ من وزن الجسم يومياً، موزّعة على 3–5 وجبات (مثل 25–40 غ لكل وجبة). مصادر جيدة: الدجاج، البيض، السمك، اللحوم الخالية من الدهن، الزبادي، العدس والبقوليات.",
+   "bodyEn": "Aim for 1.6–2.2 g of protein per kg of body weight daily, spread across 3–5 meals (about 25–40 g each). Good sources: chicken, eggs, fish, lean meats, yogurt, lentils and legumes.",
+   "icon": "egg_alt"
+  },
+  {
+   "id": "surplus",
+   "category": "nutrition",
+   "titleAr": "فائض بسيط لبناء العضلات",
+   "titleEn": "A Small Surplus Builds Muscle",
+   "bodyAr": "لبناء العضلات تحتاج سعرات أكثر بقليل من احتياجك (200–400 سعرة يومياً فوق الحرق). الفائض الكبير يزيد الدهون أكثر مما يزيد العضلات. راقب الوزن أسبوعياً وعدّل الكمية.",
+   "bodyEn": "Building muscle needs slightly more calories than you burn (200–400 kcal above maintenance). A huge surplus adds more fat than muscle. Watch your weekly weight and adjust.",
+   "icon": "restaurant"
+  },
+  {
+   "id": "carbs",
+   "category": "nutrition",
+   "titleAr": "الكربوهيدرات قبل التمرين",
+   "titleEn": "Carbs Before Training",
+   "bodyAr": "تناول وجبة خفيفة غنية بالكربوهيدرات قبل التمرين بساعة إلى ساعتين (موز، تمر، شوفان، خبز) يمنح عضلاتك طاقة أفضل ويحسّن أداءك وتركيزك.",
+   "bodyEn": "Eating a light carb-rich snack 1–2 hours before training (banana, dates, oats, bread) fuels your muscles and improves performance and focus.",
+   "icon": "bakery_dining"
+  },
+  {
+   "id": "hydration",
+   "category": "nutrition",
+   "titleAr": "اشرب الماء قبل أن تعطش",
+   "titleEn": "Hydrate Before You Thirst",
+   "bodyAr": "العضلات تحتاج للماء لتعمل بكفاءة. اشرب 2–3 لتر يومياً، وأضف كوباً إلى كوبين حول التمرين. قلّل المشروبات السكرية.",
+   "bodyEn": "Muscles need water to work well. Drink 2–3 litres daily and add a glass or two around workouts. Cut back on sugary drinks.",
+   "icon": "water_drop"
+  },
+  {
+   "id": "rest-days",
+   "category": "recovery",
+   "titleAr": "أيام الراحة تنمو فيها العضلات",
+   "titleEn": "Muscles Grow on Rest Days",
+   "bodyAr": "التدريب يحرّض النمو لكنه يحدث أثناء الراحة. اترك 48 ساعة على الأقل قبل تدريب نفس العضلة بقوة، وخصّص يومين إلى ثلاثة أيام راحة أسبوعياً حسب برنامجك.",
+   "bodyEn": "Training stimulates growth, but growth happens during rest. Leave at least 48 hours before training the same muscle hard again, and schedule 2–3 rest days weekly depending on your program.",
+   "icon": "self_improvement"
+  },
+  {
+   "id": "doms",
+   "category": "recovery",
+   "titleAr": "آلام العضلات ليست مقياس النجاح",
+   "titleEn": "Soreness Is Not the Goal",
+   "bodyAr": "الشعور بالشدّ بعد التمرين أمر شائع وخاصة بعد تمرين جديد، لكن عدم الشعور به لا يعني أن التمرين لم يفد. التقدم في الأوزان والتكرارات والقياسات هو المقياس الحقيقي.",
+   "bodyEn": "Soreness after a workout — especially a new one — is common, but not feeling it does not mean the workout failed. Progress in weights, reps and measurements is the real signal.",
+   "icon": "insights"
+  },
+  {
+   "id": "deload",
+   "category": "recovery",
+   "titleAr": "أسبوع تخفيف كل فترة",
+   "titleEn": "Deload Every Few Weeks",
+   "bodyAr": "إذا شعرت بإرهاق مستمر أو توقف التقدم، قد يكون الوقت مناسباً لأسبوع تخفيف: خفّض الأوزان 40% أو قلّل المجموعات للنصف لمدة أسبوع، ثم عد أقوى.",
+   "bodyEn": "If you feel constantly fatigued or progress stalls, try a deload week: reduce weights by 40% or cut sets in half for one week, then return stronger.",
+   "icon": "battery_charging_full"
+  },
+  {
+   "id": "supplements",
+   "category": "nutrition",
+   "titleAr": "المكمّلات ليست سحراً",
+   "titleEn": "Supplements Are Not Magic",
+   "bodyAr": "الغذاء الأساسي أولاً: بروتين كافٍ، كربوهيدرات، دهون صحية وسعرات مناسبة. بعد ذلك يمكن التفكير بمكمّلات مدروسة مثل الكرياتين (5 غ يومياً) وبروتين مصل اللبن لتسهيل الوصول للبروتين. استشر مختصاً قبل أي مكمّل.",
+   "bodyEn": "Food comes first: enough protein, carbs, healthy fats and calories. Then consider evidence-backed supplements such as creatine (5 g daily) and whey protein to help hit protein targets. Ask a professional before any supplement.",
+   "icon": "medication"
+  },
+  {
+   "id": "consistency",
+   "category": "mindset",
+   "titleAr": "الانتظام أهم من الشدة",
+   "titleEn": "Consistency Beats Intensity",
+   "bodyAr": "الالتزام ببرنامج 3–4 أيام أسبوعياً لمدة أشهر أفضل بكثير من جلسات متقطعة شديدة. حدّد أياماً ثابتة في الأسبوع يسهل الالتزام بها، واجعل الجلسة القصيرة أفضل من تخطّيها.",
+   "bodyEn": "Sticking to a 3–4 day weekly program for months beats sporadic brutal sessions. Pick fixed days that fit your life, and choose a short session over skipping.",
+   "icon": "event_repeat"
+  },
+  {
+   "id": "progress-photos",
+   "category": "mindset",
+   "titleAr": "قِس تقدمك بالصور والقياسات",
+   "titleEn": "Measure Progress with Photos & Tape",
+   "bodyAr": "الميزان لا يخبر القصة كاملة. التقط صورة شهرياً بنفس الإضاءة والوضعية، وقِس محيط الخصر والذراع والصدر. العضلة أثقل من الدهن، فقد يثبت الوزن ويتحسن شكل الجسم.",
+   "bodyEn": "The scale doesn't tell the whole story. Take a monthly photo under the same lighting and pose, and measure waist, arm and chest. Muscle is denser than fat, so weight may stay flat while your body changes.",
+   "icon": "photo_camera"
+  },
+  {
+   "id": "patience",
+   "category": "mindset",
+   "titleAr": "بناء العضلات يحتاج صبراً",
+   "titleEn": "Muscle Takes Time",
+   "bodyAr": "المبتدئ قد يكتسب 0.5–1 كغ عضلات شهرياً في أفضل الأحوال، وأحياناً أقل. التقدم الحقيقي يتراكم خلال أشهر وسنوات. ركّز على العادات اليومية الصغيرة وثق بالعملية.",
+   "bodyEn": "A beginner may gain 0.5–1 kg of muscle per month at best, sometimes less. Real progress accumulates over months and years. Focus on small daily habits and trust the process.",
+   "icon": "hourglass_bottom"
+  }
+ ]
+}

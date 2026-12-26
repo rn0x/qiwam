@@ -1,0 +1,281 @@
+{
+ "version": 1,
+ "language": "ar",
+ "count": 4,
+ "routines": [
+  {
+   "id": "general_warmup",
+   "nameAr": "إحماء شامل قبل التمرين",
+   "nameEn": "General Full-Body Warm-up",
+   "minutes": 8,
+   "summaryAr": "روتين سريع قبل أي جلسة تدريب: يرفع حرارة الجسم ونبض القلب ثم يحرّك المفاصل بحركات ديناميكية.",
+   "items": [
+    {
+     "exerciseId": "jumping_jacks",
+     "phase": "رفع النبض",
+     "durationSec": 45,
+     "reps": "",
+     "noteAr": "بإيقاع مريح وبدون توقف."
+    },
+    {
+     "exerciseId": "high_knees",
+     "phase": "رفع النبض",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "ارفع الركبتين إلى منتصف الارتفاع أو أعلى حسب مستواك."
+    },
+    {
+     "exerciseId": "butt_kicks",
+     "phase": "رفع النبض",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "حركة خفيفة وسريعة."
+    },
+    {
+     "exerciseId": "arm_circles",
+     "phase": "تحريك المفاصل",
+     "durationSec": 20,
+     "reps": "10 لكل اتجاه",
+     "noteAr": "ابدأ بدوائر صغيرة ثم وسّعها."
+    },
+    {
+     "exerciseId": "shoulder_circles",
+     "phase": "تحريك المفاصل",
+     "durationSec": 20,
+     "reps": "10 لكل اتجاه",
+     "noteAr": "حرّك الكتفين بهدوء."
+    },
+    {
+     "exerciseId": "torso_rotation",
+     "phase": "تحريك المفاصل",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "لفّ الجذع من اليمين إلى اليسار ببطء."
+    },
+    {
+     "exerciseId": "hip_circles",
+     "phase": "تحريك المفاصل",
+     "durationSec": 30,
+     "reps": "8 لكل اتجاه",
+     "noteAr": "دوائر واسعة ومريحة."
+    },
+    {
+     "exerciseId": "leg_swings_front",
+     "phase": "تحريك المفاصل",
+     "durationSec": 30,
+     "reps": "10 لكل رجل",
+     "noteAr": "مرجحة خفيفة أماماً وخلفاً."
+    },
+    {
+     "exerciseId": "leg_swings_side",
+     "phase": "تحريك المفاصل",
+     "durationSec": 30,
+     "reps": "10 لكل رجل",
+     "noteAr": "من الجانب إلى الجانب."
+    },
+    {
+     "exerciseId": "bodyweight_squat",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "12 تكرار",
+     "noteAr": "بمدى كامل وببطء."
+    },
+    {
+     "exerciseId": "inchworm",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "6–8 تكرار",
+     "noteAr": "امشِ بيديك للأمام وعد."
+    },
+    {
+     "exerciseId": "cat_cow",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "8 تكرار",
+     "noteAr": "تنفس مع كل حركة."
+    }
+   ]
+  },
+  {
+   "id": "upper_warmup",
+   "nameAr": "إحماء الجزء العلوي",
+   "nameEn": "Upper Body Warm-up",
+   "minutes": 5,
+   "summaryAr": "قبل تمارين الصدر أو الظهر أو الكتف أو الذراعين.",
+   "items": [
+    {
+     "exerciseId": "arm_circles",
+     "phase": "تحريك المفاصل",
+     "durationSec": 25,
+     "reps": "10 لكل اتجاه",
+     "noteAr": "دوائر خفيفة."
+    },
+    {
+     "exerciseId": "shoulder_circles",
+     "phase": "تحريك المفاصل",
+     "durationSec": 25,
+     "reps": "10 لكل اتجاه",
+     "noteAr": "بدون شدّ."
+    },
+    {
+     "exerciseId": "band_pull_apart",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "15 تكرار",
+     "noteAr": "بشريط مقاومة خفيف وضمّ لوحي الكتف."
+    },
+    {
+     "exerciseId": "scapular_pullup",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "8 تكرار",
+     "noteAr": "إن توفر بار عقلة، أو استبدله بتمرين السحب بشريط."
+    },
+    {
+     "exerciseId": "chest_stretch",
+     "phase": "إطالة خفيفة",
+     "durationSec": 20,
+     "reps": "",
+     "noteAr": "لكل جهة."
+    },
+    {
+     "exerciseId": "torso_rotation",
+     "phase": "تحريك المفاصل",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "لفّ لطيف."
+    },
+    {
+     "exerciseId": "pushup",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "8–10 تكرار",
+     "noteAr": "بوزن الجسم أو على الركبتين."
+    }
+   ]
+  },
+  {
+   "id": "lower_warmup",
+   "nameAr": "إحماء الجزء السفلي",
+   "nameEn": "Lower Body Warm-up",
+   "minutes": 6,
+   "summaryAr": "قبل تمارين الأرجل والأرداف أو الجري والقفز.",
+   "items": [
+    {
+     "exerciseId": "jumping_jacks",
+     "phase": "رفع النبض",
+     "durationSec": 40,
+     "reps": "",
+     "noteAr": "بإيقاع مريح."
+    },
+    {
+     "exerciseId": "hip_circles",
+     "phase": "تحريك المفاصل",
+     "durationSec": 30,
+     "reps": "8 لكل اتجاه",
+     "noteAr": "دوائر واسعة."
+    },
+    {
+     "exerciseId": "leg_swings_front",
+     "phase": "تحريك المفاصل",
+     "durationSec": 30,
+     "reps": "10 لكل رجل",
+     "noteAr": "مرجحة خفيفة."
+    },
+    {
+     "exerciseId": "leg_swings_side",
+     "phase": "تحريك المفاصل",
+     "durationSec": 30,
+     "reps": "10 لكل رجل",
+     "noteAr": "من الجانب للجانب."
+    },
+    {
+     "exerciseId": "ankle_circles",
+     "phase": "تحريك المفاصل",
+     "durationSec": 20,
+     "reps": "10 لكل اتجاه",
+     "noteAr": "لكل قدم."
+    },
+    {
+     "exerciseId": "bodyweight_squat",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "15 تكرار",
+     "noteAr": "بمدى كامل."
+    },
+    {
+     "exerciseId": "walking_lunge",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "8 لكل رجل",
+     "noteAr": "خطوات قصيرة ومتحكم بها."
+    },
+    {
+     "exerciseId": "glute_bridge",
+     "phase": "تنشيط العضلات",
+     "durationSec": 0,
+     "reps": "12 تكرار",
+     "noteAr": "مع عصر الأرداف."
+    }
+   ]
+  },
+  {
+   "id": "cool_down",
+   "nameAr": "تهدئة وإطالة بعد التمرين",
+   "nameEn": "Post-Workout Cool-down",
+   "minutes": 5,
+   "summaryAr": "إطالات ثابتة هادئة بعد الجلسة تساعد على الاسترخاء والعودة التدريجية لمعدل النبض الطبيعي.",
+   "items": [
+    {
+     "exerciseId": "hamstring_stretch",
+     "phase": "إطالة",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "لكل ساق."
+    },
+    {
+     "exerciseId": "quad_stretch",
+     "phase": "إطالة",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "لكل ساق."
+    },
+    {
+     "exerciseId": "calf_stretch",
+     "phase": "إطالة",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "لكل ساق."
+    },
+    {
+     "exerciseId": "chest_stretch",
+     "phase": "إطالة",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "لكل جهة."
+    },
+    {
+     "exerciseId": "childs_pose",
+     "phase": "إطالة",
+     "durationSec": 40,
+     "reps": "",
+     "noteAr": "استرخِ وتنفس بعمق."
+    },
+    {
+     "exerciseId": "neck_stretch",
+     "phase": "إطالة",
+     "durationSec": 20,
+     "reps": "",
+     "noteAr": "لكل جهة بلطف."
+    },
+    {
+     "exerciseId": "torso_rotation",
+     "phase": "إطالة",
+     "durationSec": 30,
+     "reps": "",
+     "noteAr": "حركة هادئة."
+    }
+   ]
+  }
+ ]
+}

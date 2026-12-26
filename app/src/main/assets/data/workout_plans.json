@@ -1,0 +1,2067 @@
+{
+ "version": 2,
+ "language": "ar",
+ "count": 8,
+ "plans": [
+  {
+   "id": "gym_first_day",
+   "name": "أول يوم في النادي — جلسة التعريف الكامل",
+   "nameEn": "Gym First Day — Full-Body Introduction",
+   "description": "جدول مثالي لأول يوم لك في النادي: جلسة كاملة على الأجهزة الأساسية بوزن خفيف لتتعلم الحركة على كل جهاز وتعرّف جسمك على التدريب بأمان.",
+   "place": "gym",
+   "level": "مبتدئ",
+   "goal": "تعلّم الأجهزة وبناء أساس صحيح",
+   "daysPerWeek": 1,
+   "durationMin": 50,
+   "caloriesEst": 280,
+   "category": "first_day",
+   "categoryAr": "أول يوم في النادي",
+   "tagline": "جلسة واحدة • كامل الجسم",
+   "equipmentAr": "أجهزة الجيم الأساسية",
+   "schedule": [
+    {
+     "dayAr": "أي يوم مناسب",
+     "focusAr": "كامل الجسم — تعريف بالأجهزة"
+    }
+   ],
+   "tipsAr": [
+    "ابدأ بـ 5–10 دقائق إحماء على المشاية أو الدراجة قبل أول تمرين.",
+    "اختر وزناً خفيفاً يمكنك أداء 12 تكراراً به بسهولة؛ الهدف اليوم تعلّم الحركة لا التحدي.",
+    "خذ راحة 60–90 ثانية بين المجموعات، واشرب الماء بانتظام.",
+    "لا تتردد في سؤال مدرب النادي عن ضبط المقعد والوسائد قبل البدء.",
+    "إذا شعرت بألم حاد في أي مفصل فتوقف فوراً."
+   ],
+   "days": [
+    {
+     "day": 1,
+     "title": "جلسة التعريف الكامل — كامل الجسم",
+     "focus": "كامل الجسم",
+     "weekday": "أي يوم",
+     "exerciseIds": [
+      "leg_press",
+      "machine_chest_press",
+      "lat_pulldown",
+      "machine_shoulder_press",
+      "lying_leg_curl",
+      "seated_cable_row",
+      "machine_bicep_curl",
+      "triceps_rope_pushdown",
+      "plank",
+      "stationary_bike"
+     ],
+     "items": [
+      {
+       "exerciseId": "leg_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 90,
+       "note": "ابدأ بوزن خفيف لتتعلم مسار الحركة."
+      },
+      {
+       "exerciseId": "machine_chest_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 90,
+       "note": "اضبط المقعد بحيث تكون المقابض أمام منتصف الصدر."
+      },
+      {
+       "exerciseId": "lat_pulldown",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 90,
+       "note": "اسحب البار إلى أعلى الصدر دون سحبه خلف الرقبة."
+      },
+      {
+       "exerciseId": "machine_shoulder_press",
+       "sets": 2,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": "أبقِ ظهرك ملتصقاً بالمسند."
+      },
+      {
+       "exerciseId": "lying_leg_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": "أنزل ببطء دون ترك الوزن يرتطم."
+      },
+      {
+       "exerciseId": "seated_cable_row",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": "اضغط بكتفيك للخلف ولا تمل بجذعك."
+      },
+      {
+       "exerciseId": "machine_bicep_curl",
+       "sets": 2,
+       "reps": "12 تكرار",
+       "restSec": 60,
+       "note": "ثبّت مرفقيك على الوسادة."
+      },
+      {
+       "exerciseId": "triceps_rope_pushdown",
+       "sets": 2,
+       "reps": "12 تكرار",
+       "restSec": 60,
+       "note": "أبقِ المرفقين بجانب جسمك."
+      },
+      {
+       "exerciseId": "plank",
+       "sets": 3,
+       "reps": "30–45 ثانية",
+       "restSec": 45,
+       "note": "شدّ البطن وحافظ على استقامة الجسم."
+      },
+      {
+       "exerciseId": "stationary_bike",
+       "sets": 1,
+       "reps": "10 دقائق",
+       "restSec": 0,
+       "note": "تهدئة خفيفة في نهاية الجلسة."
+      }
+     ],
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "id": "split_3days_ppl",
+   "name": "برنامج 3 أيام — دفع / سحب / أرجل",
+   "nameEn": "3-Day Push / Pull / Legs Split",
+   "description": "التقسيم الكلاسيكي الأكثر فعالية للمبتدئين والمتوسطين: يوم دفع للصدر والأكتاف والترايسبس، يوم سحب للظهر والبايسبس، ويوم أرجل وبطن.",
+   "place": "gym",
+   "level": "مبتدئ",
+   "goal": "بناء عضلي متكامل بثلاث جلسات",
+   "daysPerWeek": 3,
+   "durationMin": 55,
+   "caloriesEst": 320,
+   "category": "split_3",
+   "categoryAr": "تقسيم 3 أيام",
+   "tagline": "دفع • سحب • أرجل",
+   "equipmentAr": "أجهزة الجيم والبار والدمبل",
+   "schedule": [
+    {
+     "dayAr": "السبت",
+     "focusAr": "دفع: صدر + أكتاف + ترايسبس"
+    },
+    {
+     "dayAr": "الاثنين",
+     "focusAr": "سحب: ظهر + بايسبس"
+    },
+    {
+     "dayAr": "الخميس",
+     "focusAr": "أرجل + أرداف + بطن"
+    }
+   ],
+   "tipsAr": [
+    "ابدأ كل جلسة بـ 5–8 دقائق إحماء شامل ثم مجموعتين خفيفتين من أول تمرين.",
+    "زد وزناً أو تكراراً كل أسبوع عندما تستطيع إتمام كل المجموعات بأداء صحيح.",
+    "لا تدرّب نفس العضلة بقوة في يومين متتاليين.",
+    "أيام الراحة بين الجلسات ضرورية لنمو العضلة."
+   ],
+   "days": [
+    {
+     "day": 1,
+     "title": "دفع: صدر + أكتاف + ترايسبس",
+     "focus": "دفع",
+     "weekday": "السبت",
+     "exerciseIds": [
+      "barbell_bench_press",
+      "incline_dumbbell_press",
+      "pec_deck",
+      "dumbbell_shoulder_press",
+      "lateral_raise",
+      "triceps_rope_pushdown",
+      "overhead_triceps_extension"
+     ],
+     "items": [
+      {
+       "exerciseId": "barbell_bench_press",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 120,
+       "note": "ثبّت لوحي الكتف واستخدم مساعداً عند الأوزان الثقيلة."
+      },
+      {
+       "exerciseId": "incline_dumbbell_press",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "pec_deck",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_shoulder_press",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "lateral_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "triceps_rope_pushdown",
+       "sets": 3,
+       "reps": "10–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "overhead_triceps_extension",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 2,
+     "title": "سحب: ظهر + بايسبس",
+     "focus": "سحب",
+     "weekday": "الاثنين",
+     "exerciseIds": [
+      "lat_pulldown",
+      "barbell_row",
+      "seated_cable_row",
+      "face_pull",
+      "dumbbell_bicep_curl",
+      "hammer_curl",
+      "plank"
+     ],
+     "items": [
+      {
+       "exerciseId": "lat_pulldown",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": "أو العقلة إن كنت تستطيع 6–10 تكرارات."
+      },
+      {
+       "exerciseId": "barbell_row",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_cable_row",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "face_pull",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_bicep_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "hammer_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "plank",
+       "sets": 3,
+       "reps": "30–45 ثانية",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 3,
+     "title": "أرجل + أرداف + بطن",
+     "focus": "أرجل",
+     "weekday": "الخميس",
+     "exerciseIds": [
+      "barbell_squat",
+      "romanian_deadlift",
+      "leg_press",
+      "lying_leg_curl",
+      "standing_calf_raise",
+      "hanging_leg_raise",
+      "crunch"
+     ],
+     "items": [
+      {
+       "exerciseId": "barbell_squat",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 120,
+       "note": "ابدأ بوزن خفيف وتعلّم العمق المريح."
+      },
+      {
+       "exerciseId": "romanian_deadlift",
+       "sets": 4,
+       "reps": "8–10 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "leg_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "lying_leg_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "standing_calf_raise",
+       "sets": 4,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "hanging_leg_raise",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "crunch",
+       "sets": 3,
+       "reps": "15–20 تكرار",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "id": "split_4days_upper_lower",
+   "name": "برنامج 4 أيام — علوي / سفلي",
+   "nameEn": "4-Day Upper / Lower Split",
+   "description": "تقسيم متوازن لأربع جلسات أسبوعياً: علوي A، سفلي A، علوي B، سفلي B؛ يمنح كل عضلة تكراراً أسبوعياً كافياً مع وقت راحة مناسب.",
+   "place": "gym",
+   "level": "متوسط",
+   "goal": "قوة وزيادة حجم عضلي",
+   "daysPerWeek": 4,
+   "durationMin": 60,
+   "caloriesEst": 360,
+   "category": "split_4",
+   "categoryAr": "تقسيم 4 أيام",
+   "tagline": "علوي • سفلي • علوي • سفلي",
+   "equipmentAr": "أجهزة الجيم والبار والدمبل",
+   "schedule": [
+    {
+     "dayAr": "السبت",
+     "focusAr": "علوي A: صدر + ظهر + كتف + ذراع"
+    },
+    {
+     "dayAr": "الأحد",
+     "focusAr": "سفلي A: أرجل + أرداف + بطن"
+    },
+    {
+     "dayAr": "الثلاثاء",
+     "focusAr": "علوي B: صدر مائل + ظهر + كتف + ذراع"
+    },
+    {
+     "dayAr": "الخميس",
+     "focusAr": "سفلي B: أرجل + أرداف + بطن"
+    }
+   ],
+   "tipsAr": [
+    "ثبّت الأوزان في الجلسات الأولى ثم زد تدريجياً كل أسبوع.",
+    "بدّل بين التمارين المركبة في أول الجلسة والتمارين المعزولة في نهايتها.",
+    "خذ يوم راحة كامل بين الجلستين المتتاليتين إن أمكن.",
+    "راجع أداءك بالفيديو مرة كل أسبوعين على الأقل للتمارين الأساسية."
+   ],
+   "days": [
+    {
+     "day": 1,
+     "title": "علوي A — صدر وظهر وكتف وذراع",
+     "focus": "علوي",
+     "weekday": "السبت",
+     "exerciseIds": [
+      "barbell_bench_press",
+      "lat_pulldown",
+      "dumbbell_shoulder_press",
+      "seated_cable_row",
+      "lateral_raise",
+      "triceps_rope_pushdown",
+      "barbell_curl"
+     ],
+     "items": [
+      {
+       "exerciseId": "barbell_bench_press",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 120,
+       "note": ""
+      },
+      {
+       "exerciseId": "lat_pulldown",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_shoulder_press",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_cable_row",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "lateral_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "triceps_rope_pushdown",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "barbell_curl",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 2,
+     "title": "سفلي A — أرجل وأرداف وبطن",
+     "focus": "سفلي",
+     "weekday": "الأحد",
+     "exerciseIds": [
+      "barbell_squat",
+      "romanian_deadlift",
+      "leg_press",
+      "lying_leg_curl",
+      "standing_calf_raise",
+      "plank"
+     ],
+     "items": [
+      {
+       "exerciseId": "barbell_squat",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 120,
+       "note": ""
+      },
+      {
+       "exerciseId": "romanian_deadlift",
+       "sets": 4,
+       "reps": "8–10 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "leg_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "lying_leg_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "standing_calf_raise",
+       "sets": 4,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "plank",
+       "sets": 3,
+       "reps": "30–60 ثانية",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 3,
+     "title": "علوي B — صدر مائل وظهر وكتف وذراع",
+     "focus": "علوي",
+     "weekday": "الثلاثاء",
+     "exerciseIds": [
+      "incline_dumbbell_press",
+      "one_arm_dumbbell_row",
+      "machine_shoulder_press",
+      "chest_dips",
+      "face_pull",
+      "hammer_curl",
+      "skullcrusher"
+     ],
+     "items": [
+      {
+       "exerciseId": "incline_dumbbell_press",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "one_arm_dumbbell_row",
+       "sets": 4,
+       "reps": "8–12 تكرار لكل ذراع",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "machine_shoulder_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "chest_dips",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": "استخدم جهاز مساعد إن لم تستطع الأداء الكامل."
+      },
+      {
+       "exerciseId": "face_pull",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "hammer_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "skullcrusher",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 4,
+     "title": "سفلي B — أرجل وأرداف وبطن",
+     "focus": "سفلي",
+     "weekday": "الخميس",
+     "exerciseIds": [
+      "hack_squat",
+      "bulgarian_split_squat",
+      "barbell_hip_thrust",
+      "seated_leg_curl",
+      "seated_calf_raise",
+      "hanging_leg_raise"
+     ],
+     "items": [
+      {
+       "exerciseId": "hack_squat",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "bulgarian_split_squat",
+       "sets": 3,
+       "reps": "8–10 لكل رجل",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "barbell_hip_thrust",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_leg_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_calf_raise",
+       "sets": 4,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "hanging_leg_raise",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "id": "split_5days_ppl_ul",
+   "name": "برنامج 5 أيام — دفع/سحب/أرجل + علوي/سفلي",
+   "nameEn": "5-Day PPL + Upper / Lower",
+   "description": "تقسيم متقدم بخمس جلسات: ثلاث جلسات دفع/سحب/أرجل ثم جلستان علوي وسفلي لزيادة حجم التدريب الأسبوعي مع الحفاظ على أيام راحة.",
+   "place": "gym",
+   "level": "متوسط",
+   "goal": "زيادة الحجم العضلي",
+   "daysPerWeek": 5,
+   "durationMin": 65,
+   "caloriesEst": 390,
+   "category": "split_5",
+   "categoryAr": "تقسيم 5 أيام",
+   "tagline": "دفع • سحب • أرجل • علوي • سفلي",
+   "equipmentAr": "أجهزة الجيم والبار والدمبل",
+   "schedule": [
+    {
+     "dayAr": "السبت",
+     "focusAr": "دفع: صدر + كتف + ترايسبس"
+    },
+    {
+     "dayAr": "الأحد",
+     "focusAr": "سحب: ظهر + بايسبس"
+    },
+    {
+     "dayAr": "الاثنين",
+     "focusAr": "أرجل + بطن"
+    },
+    {
+     "dayAr": "الأربعاء",
+     "focusAr": "علوي: صدر + ظهر + كتف + بايسبس"
+    },
+    {
+     "dayAr": "الخميس",
+     "focusAr": "سفلي + بطن"
+    }
+   ],
+   "tipsAr": [
+    "هذا التقسيم يتطلب انتظاماً في النوم والتغذية؛ إن شعرت بإرهاق زائد خفّض أسبوعاً كاملاً.",
+    "وزّع 10–20 مجموعة أسبوعية لكل عضلة كبيرة ولا تفرط في المجموعات.",
+    "استخدم أوزاناً تسمح بأداء صحيح مع 1–3 تكرارات احتياطية في نهاية كل مجموعة.",
+    "يومان راحة أسبوعياً (الثلاثاء والجمعة مثلاً) ضروريان للاستشفاء."
+   ],
+   "days": [
+    {
+     "day": 1,
+     "title": "دفع — صدر + كتف + ترايسبس",
+     "focus": "دفع",
+     "weekday": "السبت",
+     "exerciseIds": [
+      "barbell_bench_press",
+      "incline_dumbbell_press",
+      "dumbbell_shoulder_press",
+      "lateral_raise",
+      "triceps_rope_pushdown",
+      "overhead_triceps_extension"
+     ],
+     "items": [
+      {
+       "exerciseId": "barbell_bench_press",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 120,
+       "note": ""
+      },
+      {
+       "exerciseId": "incline_dumbbell_press",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_shoulder_press",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "lateral_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "triceps_rope_pushdown",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "overhead_triceps_extension",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 2,
+     "title": "سحب — ظهر + بايسبس",
+     "focus": "سحب",
+     "weekday": "الأحد",
+     "exerciseIds": [
+      "pullup",
+      "barbell_row",
+      "seated_cable_row",
+      "face_pull",
+      "barbell_curl",
+      "hammer_curl"
+     ],
+     "items": [
+      {
+       "exerciseId": "pullup",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 90,
+       "note": "يمكن استبدالها بسحب عالي إن لزم."
+      },
+      {
+       "exerciseId": "barbell_row",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_cable_row",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "face_pull",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "barbell_curl",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "hammer_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 3,
+     "title": "أرجل — قرفصاء ورفعة وبطن",
+     "focus": "أرجل",
+     "weekday": "الاثنين",
+     "exerciseIds": [
+      "barbell_squat",
+      "romanian_deadlift",
+      "leg_press",
+      "lying_leg_curl",
+      "standing_calf_raise",
+      "cable_crunch"
+     ],
+     "items": [
+      {
+       "exerciseId": "barbell_squat",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 120,
+       "note": ""
+      },
+      {
+       "exerciseId": "romanian_deadlift",
+       "sets": 4,
+       "reps": "8–10 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "leg_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "lying_leg_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "standing_calf_raise",
+       "sets": 4,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "cable_crunch",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 4,
+     "title": "علوي — صدر وظهر وكتف وبايسبس",
+     "focus": "علوي",
+     "weekday": "الأربعاء",
+     "exerciseIds": [
+      "dumbbell_bench_press",
+      "lat_pulldown",
+      "machine_shoulder_press",
+      "chest_dips",
+      "lateral_raise",
+      "ez_bar_curl"
+     ],
+     "items": [
+      {
+       "exerciseId": "dumbbell_bench_press",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "lat_pulldown",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "machine_shoulder_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "chest_dips",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "lateral_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "ez_bar_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 5,
+     "title": "سفلي — أرجل وأرداف وبطن",
+     "focus": "سفلي",
+     "weekday": "الخميس",
+     "exerciseIds": [
+      "hack_squat",
+      "barbell_hip_thrust",
+      "bulgarian_split_squat",
+      "seated_leg_curl",
+      "seated_calf_raise",
+      "hanging_leg_raise",
+      "ab_roller"
+     ],
+     "items": [
+      {
+       "exerciseId": "hack_squat",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "barbell_hip_thrust",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "bulgarian_split_squat",
+       "sets": 3,
+       "reps": "8–10 لكل رجل",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_leg_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_calf_raise",
+       "sets": 4,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "hanging_leg_raise",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "ab_roller",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "id": "split_6days_ppl",
+   "name": "برنامج 6 أيام — دفع/سحب/أرجل مرتين",
+   "nameEn": "6-Day Push / Pull / Legs (Twice)",
+   "description": "برنامج مكثف للمتقدمين: يكرر دورة دفع/سحب/أرجل مرتين أسبوعياً بأحجام تدريب عالية وتنويع في التمارين بين الجلستين A وB.",
+   "place": "gym",
+   "level": "متقدم",
+   "goal": "تضخيم عضلي متقدم",
+   "daysPerWeek": 6,
+   "durationMin": 60,
+   "caloriesEst": 400,
+   "category": "split_6",
+   "categoryAr": "تقسيم 6 أيام",
+   "tagline": "PPL × 2 أسبوعياً",
+   "equipmentAr": "أجهزة الجيم والبار والدمبل",
+   "schedule": [
+    {
+     "dayAr": "السبت",
+     "focusAr": "دفع A"
+    },
+    {
+     "dayAr": "الأحد",
+     "focusAr": "سحب A"
+    },
+    {
+     "dayAr": "الاثنين",
+     "focusAr": "أرجل A"
+    },
+    {
+     "dayAr": "الثلاثاء",
+     "focusAr": "دفع B"
+    },
+    {
+     "dayAr": "الأربعاء",
+     "focusAr": "سحب B"
+    },
+    {
+     "dayAr": "الخميس",
+     "focusAr": "أرجل B"
+    }
+   ],
+   "tipsAr": [
+    "برنامج متقدم يتطلب خبرة سنة على الأقل في التدريب المنتظم ونوماً كافياً وتغذية جيدة.",
+    "إن لم تستطع الاستمرار 6 أيام أسبوعياً، اختر برنامج 4 أو 5 أيام بدلاً منه؛ الالتزام أهم من العدد.",
+    "كل 6–8 أسابيع خذ أسبوع تخفيف (خفّض الأوزان 40% أو المجموعات للنصف).",
+    "عند ظهور علامات إفراط التدريب (تعب مستمر، نوم متقطع، تراجع الأداء) خفّض الحجم فوراً."
+   ],
+   "days": [
+    {
+     "day": 1,
+     "title": "دفع A — صدر مستوي وكتف",
+     "focus": "دفع",
+     "weekday": "السبت",
+     "exerciseIds": [
+      "barbell_bench_press",
+      "incline_dumbbell_press",
+      "lateral_raise",
+      "triceps_rope_pushdown",
+      "overhead_triceps_extension"
+     ],
+     "items": [
+      {
+       "exerciseId": "barbell_bench_press",
+       "sets": 4,
+       "reps": "6–8 تكرار",
+       "restSec": 120,
+       "note": ""
+      },
+      {
+       "exerciseId": "incline_dumbbell_press",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "lateral_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "triceps_rope_pushdown",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "overhead_triceps_extension",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 2,
+     "title": "سحب A — عقلة وتجديف",
+     "focus": "سحب",
+     "weekday": "الأحد",
+     "exerciseIds": [
+      "pullup",
+      "barbell_row",
+      "face_pull",
+      "barbell_curl",
+      "hammer_curl"
+     ],
+     "items": [
+      {
+       "exerciseId": "pullup",
+       "sets": 4,
+       "reps": "6–10 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "barbell_row",
+       "sets": 4,
+       "reps": "6–8 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "face_pull",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "barbell_curl",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "hammer_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 3,
+     "title": "أرجل A — سكوات ورفعة رومانية",
+     "focus": "أرجل",
+     "weekday": "الاثنين",
+     "exerciseIds": [
+      "barbell_squat",
+      "romanian_deadlift",
+      "leg_press",
+      "standing_calf_raise",
+      "cable_crunch"
+     ],
+     "items": [
+      {
+       "exerciseId": "barbell_squat",
+       "sets": 4,
+       "reps": "6–8 تكرار",
+       "restSec": 120,
+       "note": ""
+      },
+      {
+       "exerciseId": "romanian_deadlift",
+       "sets": 4,
+       "reps": "8–10 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "leg_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "standing_calf_raise",
+       "sets": 4,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "cable_crunch",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 4,
+     "title": "دفع B — دمبل وكتف وأجهزة",
+     "focus": "دفع",
+     "weekday": "الثلاثاء",
+     "exerciseIds": [
+      "dumbbell_bench_press",
+      "machine_shoulder_press",
+      "pec_deck",
+      "chest_dips",
+      "lateral_raise",
+      "one_arm_cable_triceps"
+     ],
+     "items": [
+      {
+       "exerciseId": "dumbbell_bench_press",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "machine_shoulder_press",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "pec_deck",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "chest_dips",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "lateral_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "one_arm_cable_triceps",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 5,
+     "title": "سحب B — سحب عالي وتجديف أرضي",
+     "focus": "سحب",
+     "weekday": "الأربعاء",
+     "exerciseIds": [
+      "lat_pulldown",
+      "seated_cable_row",
+      "straight_arm_pulldown",
+      "machine_bicep_curl",
+      "preacher_curl",
+      "face_pull"
+     ],
+     "items": [
+      {
+       "exerciseId": "lat_pulldown",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_cable_row",
+       "sets": 4,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "straight_arm_pulldown",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "machine_bicep_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "preacher_curl",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "face_pull",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 6,
+     "title": "أرجل B — هاك وهيب ثرست",
+     "focus": "أرجل",
+     "weekday": "الخميس",
+     "exerciseIds": [
+      "hack_squat",
+      "barbell_hip_thrust",
+      "bulgarian_split_squat",
+      "seated_leg_curl",
+      "seated_calf_raise",
+      "hanging_leg_raise"
+     ],
+     "items": [
+      {
+       "exerciseId": "hack_squat",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "barbell_hip_thrust",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 90,
+       "note": ""
+      },
+      {
+       "exerciseId": "bulgarian_split_squat",
+       "sets": 3,
+       "reps": "8–10 لكل رجل",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_leg_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "seated_calf_raise",
+       "sets": 4,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "hanging_leg_raise",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "id": "home_no_equipment",
+   "name": "برنامج المنزل بدون أجهزة — 3 أيام",
+   "nameEn": "Home No-Equipment Program — 3 Days",
+   "description": "برنامج كامل بوزن الجسم فقط في المنزل: ثلاث جلسات قصيرة تغطي الجسم كله وتحرق سعرات دون أي أدوات، مع بدائل أسهل لكل تمرين.",
+   "place": "home",
+   "level": "مبتدئ",
+   "goal": "لياقة وحرق دهون وتقوية عامة",
+   "daysPerWeek": 3,
+   "durationMin": 30,
+   "caloriesEst": 230,
+   "category": "home",
+   "categoryAr": "منزل بدون أجهزة",
+   "tagline": "3 أيام • وزن الجسم فقط",
+   "equipmentAr": "لا تحتاج أي أدوات",
+   "schedule": [
+    {
+     "dayAr": "السبت",
+     "focusAr": "كامل الجسم A"
+    },
+    {
+     "dayAr": "الاثنين",
+     "focusAr": "كامل الجسم B"
+    },
+    {
+     "dayAr": "الخميس",
+     "focusAr": "كامل الجسم C + بطن وكارديو"
+    }
+   ],
+   "tipsAr": [
+    "ابدأ بـ 5 دقائق إحماء (jumping jacks وحركات المفاصل) قبل كل جلسة.",
+    "إن كان التمرين صعباً فابدأ بالنسخة الأسهل: الضغط على الركبتين، القرفصاء بمدى أقل، أو البلانك على الركبتين.",
+    "خذ 45–60 ثانية راحة بين المجموعات.",
+    "اجعل مساحتك واسعة وارتدِ حذاءً ثابتاً أو تدرّب حافياً على سطح غير زلق."
+   ],
+   "days": [
+    {
+     "day": 1,
+     "title": "يوم كامل الجسم A",
+     "focus": "كامل الجسم",
+     "weekday": "السبت",
+     "exerciseIds": [
+      "bodyweight_squat",
+      "pushup",
+      "walking_lunge",
+      "glute_bridge",
+      "plank",
+      "jumping_jacks"
+     ],
+     "items": [
+      {
+       "exerciseId": "bodyweight_squat",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "pushup",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": "على الركبتين إن لزم."
+      },
+      {
+       "exerciseId": "walking_lunge",
+       "sets": 3,
+       "reps": "10 لكل رجل",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "glute_bridge",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "plank",
+       "sets": 3,
+       "reps": "30–45 ثانية",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "jumping_jacks",
+       "sets": 3,
+       "reps": "45 ثانية",
+       "restSec": 30,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 2,
+     "title": "يوم كامل الجسم B",
+     "focus": "كامل الجسم",
+     "weekday": "الاثنين",
+     "exerciseIds": [
+      "incline_pushup",
+      "single_leg_glute_bridge",
+      "reverse_crunch",
+      "step_up_knee_raise",
+      "superman",
+      "high_knees"
+     ],
+     "items": [
+      {
+       "exerciseId": "incline_pushup",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "single_leg_glute_bridge",
+       "sets": 3,
+       "reps": "10 لكل رجل",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "reverse_crunch",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "step_up_knee_raise",
+       "sets": 3,
+       "reps": "10 لكل رجل",
+       "restSec": 60,
+       "note": "استخدم درجة ثابتة أو مقعداً متيناً."
+      },
+      {
+       "exerciseId": "superman",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "high_knees",
+       "sets": 3,
+       "reps": "30 ثانية",
+       "restSec": 30,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 3,
+     "title": "يوم كامل الجسم C — بطن وكارديو",
+     "focus": "كامل الجسم",
+     "weekday": "الخميس",
+     "exerciseIds": [
+      "jump_squat",
+      "decline_pushup",
+      "glute_kickback",
+      "russian_twist",
+      "side_plank",
+      "mountain_climber"
+     ],
+     "items": [
+      {
+       "exerciseId": "jump_squat",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": "يمكن استبداله بقرفصاء عادية منخفضة الشدة."
+      },
+      {
+       "exerciseId": "decline_pushup",
+       "sets": 3,
+       "reps": "6–10 تكرار",
+       "restSec": 60,
+       "note": "ضع قدميك على كرسي أو سرير."
+      },
+      {
+       "exerciseId": "glute_kickback",
+       "sets": 3,
+       "reps": "12–15 لكل رجل",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "russian_twist",
+       "sets": 3,
+       "reps": "12–15 لكل جهة",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "side_plank",
+       "sets": 3,
+       "reps": "20–30 ثانية لكل جهة",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "mountain_climber",
+       "sets": 3,
+       "reps": "30 ثانية",
+       "restSec": 30,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "id": "home_no_equipment_plus",
+   "name": "برنامج المنزل المتقدم — 4 أيام بدون أجهزة",
+   "nameEn": "Advanced Home Program — 4 Days No Equipment",
+   "description": "للمتوسطين في المنزل: أربع جلسات أوزان الجسم بتمارين مركبة وشدة أعلى لبناء القوة والعضلات دون أي معدات.",
+   "place": "home",
+   "level": "متوسط",
+   "goal": "قوة وتضخيم بوزن الجسم",
+   "daysPerWeek": 4,
+   "durationMin": 40,
+   "caloriesEst": 320,
+   "category": "home",
+   "categoryAr": "منزل متقدم بدون أجهزة",
+   "tagline": "4 أيام • وزن الجسم فقط",
+   "equipmentAr": "لا تحتاج أي أدوات",
+   "schedule": [
+    {
+     "dayAr": "السبت",
+     "focusAr": "علوي: صدر + كتف + ترايسبس + ظهر"
+    },
+    {
+     "dayAr": "الأحد",
+     "focusAr": "أرجل + أرداف"
+    },
+    {
+     "dayAr": "الثلاثاء",
+     "focusAr": "بطن + كارديو"
+    },
+    {
+     "dayAr": "الخميس",
+     "focusAr": "كامل الجسم بكثافة عالية"
+    }
+   ],
+   "tipsAr": [
+    "أضف صعوبة بتغيير الزاوية (رفع القدمين، تقليل مسافة اليدين) بدلاً من التكرار الممل.",
+    "في تمرين التجديف المقلوب استخدم طاولة متينة أو باراً منخفضاً وتأكد من ثباته تماماً.",
+    "راحة 60–75 ثانية بين المجموعات في التمارين المركبة و45 ثانية في البطن.",
+    "توقف عن أي تمرين يسبب ألماً حاداً في الكتف أو الركبة أو أسفل الظهر."
+   ],
+   "days": [
+    {
+     "day": 1,
+     "title": "علوي — صدر وكتف وظهر",
+     "focus": "علوي",
+     "weekday": "السبت",
+     "exerciseIds": [
+      "decline_pushup",
+      "handstand_pushup",
+      "diamond_pushup",
+      "inverted_row",
+      "plank"
+     ],
+     "items": [
+      {
+       "exerciseId": "decline_pushup",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "handstand_pushup",
+       "sets": 3,
+       "reps": "4–8 تكرار",
+       "restSec": 75,
+       "note": "تدرّب على الوقوف على الحائط أولاً وتحت إشراف مختص."
+      },
+      {
+       "exerciseId": "diamond_pushup",
+       "sets": 3,
+       "reps": "6–10 تكرار",
+       "restSec": 60,
+       "note": "على الركبتين إن لزم."
+      },
+      {
+       "exerciseId": "inverted_row",
+       "sets": 3,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": "تحت طاولة متينة أو بار منخفض."
+      },
+      {
+       "exerciseId": "plank",
+       "sets": 3,
+       "reps": "45 ثانية",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 2,
+     "title": "أرجل وأرداف",
+     "focus": "أرجل",
+     "weekday": "الأحد",
+     "exerciseIds": [
+      "jump_squat",
+      "walking_lunge",
+      "single_leg_glute_bridge",
+      "step_up_knee_raise",
+      "glute_kickback"
+     ],
+     "items": [
+      {
+       "exerciseId": "jump_squat",
+       "sets": 4,
+       "reps": "12–15 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "walking_lunge",
+       "sets": 4,
+       "reps": "12 لكل رجل",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "single_leg_glute_bridge",
+       "sets": 4,
+       "reps": "10–12 لكل رجل",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "step_up_knee_raise",
+       "sets": 4,
+       "reps": "10 لكل رجل",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "glute_kickback",
+       "sets": 3,
+       "reps": "15 لكل رجل",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 3,
+     "title": "بطن وكارديو",
+     "focus": "بطن وكارديو",
+     "weekday": "الثلاثاء",
+     "exerciseIds": [
+      "plank",
+      "side_plank",
+      "bicycle_crunch",
+      "lying_leg_raise",
+      "russian_twist",
+      "mountain_climber"
+     ],
+     "items": [
+      {
+       "exerciseId": "plank",
+       "sets": 3,
+       "reps": "45 ثانية",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "side_plank",
+       "sets": 3,
+       "reps": "30 ثانية لكل جهة",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "bicycle_crunch",
+       "sets": 3,
+       "reps": "15–20 لكل جهة",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "lying_leg_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "russian_twist",
+       "sets": 3,
+       "reps": "15 لكل جهة",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "mountain_climber",
+       "sets": 4,
+       "reps": "40 ثانية",
+       "restSec": 30,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 4,
+     "title": "كامل الجسم — كثافة عالية",
+     "focus": "كامل الجسم",
+     "weekday": "الخميس",
+     "exerciseIds": [
+      "burpees",
+      "pushup",
+      "bodyweight_squat",
+      "walking_lunge",
+      "inchworm"
+     ],
+     "items": [
+      {
+       "exerciseId": "burpees",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "pushup",
+       "sets": 4,
+       "reps": "10–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "bodyweight_squat",
+       "sets": 4,
+       "reps": "20 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "walking_lunge",
+       "sets": 3,
+       "reps": "12 لكل رجل",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "inchworm",
+       "sets": 3,
+       "reps": "8 تكرار",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    }
+   ]
+  },
+  {
+   "id": "home_dumbbell",
+   "name": "برنامج المنزل بالدمبل — 3 أيام",
+   "nameEn": "Home Dumbbell Program — 3 Days",
+   "description": "ثلاث جلسات بدمبلين فقط: دفع، سحب، وأرجل؛ برنامج متكامل يبني العضلات في المنزل دون الحاجة لأجهزة النادي.",
+   "place": "home",
+   "level": "متوسط",
+   "goal": "بناء عضلي في المنزل",
+   "daysPerWeek": 3,
+   "durationMin": 40,
+   "caloriesEst": 280,
+   "category": "home",
+   "categoryAr": "منزل بالدمبل",
+   "tagline": "3 أيام • دمبل فقط",
+   "equipmentAr": "دمبل (وزن قابل للتعديل مثالي)",
+   "schedule": [
+    {
+     "dayAr": "السبت",
+     "focusAr": "دفع: صدر + كتف + ترايسبس"
+    },
+    {
+     "dayAr": "الاثنين",
+     "focusAr": "سحب: ظهر + بايسبس + كتف خلفي"
+    },
+    {
+     "dayAr": "الخميس",
+     "focusAr": "أرجل + أرداف + بطن"
+    }
+   ],
+   "tipsAr": [
+    "الدمبل القابل للتعديل يوفّر مساحة كبيرة ويتيح التدرج بالأوزان.",
+    "في تمارين الضغط على الأرض لا تنزل بالمرفقين أكثر من لمس الأرض بلطف.",
+    "زد الوزن تدريجياً عندما تستطيع أداء 12 تكراراً بسهولة في كل المجموعات.",
+    "خصص 5 دقائق إحماء قبل كل جلسة."
+   ],
+   "days": [
+    {
+     "day": 1,
+     "title": "دفع — صدر وكتف وترايسبس",
+     "focus": "دفع",
+     "weekday": "السبت",
+     "exerciseIds": [
+      "pushup",
+      "dumbbell_shoulder_press",
+      "lateral_raise",
+      "triceps_kickback",
+      "diamond_pushup"
+     ],
+     "items": [
+      {
+       "exerciseId": "pushup",
+       "sets": 4,
+       "reps": "10–15 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_shoulder_press",
+       "sets": 4,
+       "reps": "8–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "lateral_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "triceps_kickback",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "diamond_pushup",
+       "sets": 3,
+       "reps": "6–10 تكرار",
+       "restSec": 60,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 2,
+     "title": "سحب — ظهر وبايسبس وكتف خلفي",
+     "focus": "سحب",
+     "weekday": "الاثنين",
+     "exerciseIds": [
+      "one_arm_dumbbell_row",
+      "two_arm_dumbbell_row",
+      "bent_over_rear_delt_raise",
+      "dumbbell_bicep_curl",
+      "hammer_curl",
+      "superman"
+     ],
+     "items": [
+      {
+       "exerciseId": "one_arm_dumbbell_row",
+       "sets": 4,
+       "reps": "10–12 لكل ذراع",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "two_arm_dumbbell_row",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "bent_over_rear_delt_raise",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_bicep_curl",
+       "sets": 4,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "hammer_curl",
+       "sets": 3,
+       "reps": "10–12 تكرار",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "superman",
+       "sets": 3,
+       "reps": "12–15 تكرار",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    },
+    {
+     "day": 3,
+     "title": "أرجل وأرداف وبطن",
+     "focus": "أرجل",
+     "weekday": "الخميس",
+     "exerciseIds": [
+      "goblet_squat",
+      "dumbbell_romanian_deadlift",
+      "dumbbell_lunge",
+      "dumbbell_calf_raise",
+      "glute_bridge",
+      "plank"
+     ],
+     "items": [
+      {
+       "exerciseId": "goblet_squat",
+       "sets": 4,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_romanian_deadlift",
+       "sets": 4,
+       "reps": "10–12 تكرار",
+       "restSec": 75,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_lunge",
+       "sets": 3,
+       "reps": "10 لكل رجل",
+       "restSec": 60,
+       "note": ""
+      },
+      {
+       "exerciseId": "dumbbell_calf_raise",
+       "sets": 4,
+       "reps": "15–20 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "glute_bridge",
+       "sets": 3,
+       "reps": "15 تكرار",
+       "restSec": 45,
+       "note": ""
+      },
+      {
+       "exerciseId": "plank",
+       "sets": 3,
+       "reps": "40 ثانية",
+       "restSec": 45,
+       "note": ""
+      }
+     ],
+     "rounds": 3
+    }
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 موقع تعريفي ثابت (HTML + CSS + JS خفيف بلا أي مكتبات خارجية أو تتبّع) داخل المجلد `site/`، جاهز للنشر على **GitHub Pages** أو أي استضافة مواقع ثابتة (Cloudflare Pages، Netlify، Vercel، Firebase Hosting، أو رفع مباشر).
 
-- **الرابط الافتراضي:** `https://rn0x.github.io/qiwam/` (GitHub Pages لمستودع `rn0x/qiwam`).
+- **الرابط الرسمي:** `https://qiwam.i8x.net/` (GitHub Pages عبر النطاق المخصص `site/CNAME`، والمستودع عام الآن). رابط GitHub Pages البديل `https://rn0x.github.io/qiwam/` يحوّل إلى النطاق الرسمي.
 - **اللغة والاتجاه:** الصفحة الرئيسية عربية بالكامل RTL، وسياسة الخصوصية متاحة **بالعربية والإنجليزية** (`privacy.html` و`privacy-en.html`).
 
 ## 1) الصفحات والملفات
@@ -55,13 +55,9 @@ python -m http.server 8765 --bind 127.0.0.1 --directory site
 
 1. في GitHub: **Settings ← Pages ← Build and deployment ← Source:** اختر **GitHub Actions**.
 2. ادفع إلى `main` (أو شغّل يدوياً من Actions ← Deploy static site to GitHub Pages ← Run workflow).
-3. الرابط: `https://rn0x.github.io/qiwam/`.
+3. الرابط الرسمي: `https://qiwam.i8x.net/` (ورابط GitHub Pages `https://rn0x.github.io/qiwam/` يحوّل إليه).
 
-> **ملاحظة مهمة:** GitHub Pages للمستودعات **الخاصة** يتطلب خطة مدفوعة (Pro/Team/Enterprise). المستودع حالياً خاص حتى قبول Google Play؛ بعد تحويله إلى **عام**:
-> ```powershell
-> gh repo edit rn0x/qiwam --visibility public --accept-visibility-change-consequences
-> ```
-> يعمل النشر تلقائياً. أو انشر الموقع فوراً على Cloudflare Pages/Netlify من المستودع الخاص دون انتظار.
+> **الحالة:** المستودع `rn0x/qiwam` عام، وPages مُفعَّل بمصدر **GitHub Actions** والنطاق المخصص `qiwam.i8x.net` مربوط (ملف `site/CNAME` + إعدادات Pages + DNS على Cloudflare). أي دفع يعدّل `site/**` يعيد النشر تلقائياً.
 
 ### ب) نشر يدوي سريع (بدون إعداد)
 
@@ -75,17 +71,17 @@ python -m http.server 8765 --bind 127.0.0.1 --directory site
 | **Firebase Hosting** | `firebase init hosting` ← public: `site` ← `firebase deploy` |
 | **استضافة مشتركة / cPanel** | انسخ محتوى `site/` إلى `public_html` |
 
-## 5) نطاق مخصص وتغيير الرابط الأساسي
+## 5) النطاق المخصص وتغييره لاحقاً
 
-الرابط الأساسي الحالي `https://rn0x.github.io/qiwam` مكتوب في الوسوم المطلقة (canonical، hreflang، Open Graph، JSON-LD، `sitemap.xml`، `robots.txt`). عند استخدام نطاق مخصص (مثل `https://qiwam.app/`):
+النطاق الحالي `https://qiwam.i8x.net` مكتوب في الوسوم المطلقة (canonical، hreflang، Open Graph، JSON-LD، `sitemap.xml`، `robots.txt`) وفي `site/CNAME`، ومربوط في GitHub Pages (Settings ← Pages ← Custom domain) مع DNS على Cloudflare (سجل `qiwam` → GitHub Pages). عند تغيير النطاق لاحقاً:
 
-1. استبدل كل `https://rn0x.github.io/qiwam` بالنطاق الجديد في: `site/index.html`، `site/privacy.html`، `site/privacy-en.html`، `site/sitemap.xml`، `site/robots.txt`.
-2. لـGitHub Pages: أضف ملف `site/CNAME` يحتوي النطاق (سطر واحد) واضبط DNS (سجل `CNAME` إلى `rn0x.github.io` للنطاق الفرعي، أو سجلات `A` لنطاق جذر).
+1. استبدل كل `https://qiwam.i8x.net` بالنطاق الجديد في: `site/index.html`، `site/privacy.html`، `site/privacy-en.html`، `site/sitemap.xml`، `site/robots.txt`.
+2. حدّث `site/CNAME` والنطاق في GitHub Pages (Settings ← Pages ← Custom domain) واضبط DNS (سجل `CNAME` إلى `rn0x.github.io` للنطاق الفرعي، أو سجلات `A` لنطاق جذر). مع Cloudflare استخدم Proxy «DNS only» أثناء إصدار الشهادة أو SSL/TLS = Full.
 3. حدّث روابط الموقع في: `store/play/listing-ar.md` (حقل Website وسياسة الخصوصية)، `docs/PLAY_COMPLIANCE.md`، و`README.md`.
 
 ```powershell
 # عرض كل المواضع التي تحتوي الرابط الأساسي
-Select-String -Path site\* -Pattern 'rn0x\.github\.io/qiwam' -Recurse
+Select-String -Path site\* -Pattern 'qiwam\.i8x\.net' -Recurse
 ```
 
 ## 6) ما المضمّن في تحسين محركات البحث (SEO)
@@ -95,7 +91,7 @@ Select-String -Path site\* -Pattern 'rn0x\.github\.io/qiwam' -Recurse
 - **Open Graph وTwitter:** `og:type/site_name/locale/title/description/url/image` بصورة **1200×630** (`og-image.jpg`، 101 KB) و`twitter:card=summary_large_image` — تعمل المعاينات على واتساب وتيليجرام وإكس ولينكدإن وفيسبوك.
 - **بيانات منظمة JSON-LD (Schema.org):**
   - `WebSite` + `Person` (المطوّر) كعقد مشتركة.
-  - `MobileApplication` (مع `operatingSystem`، `applicationCategory=HealthApplication`، `softwareVersion`، `fileSize`، `downloadUrl`، `installUrl`، `screenshots`، `featureList`، `offers` مجاني، `privacyPolicy`، `softwareRequirements`/`memoryRequirements`/`storageRequirements`/`permissions`، `releaseNotes`).
+  - `MobileApplication` (مع `operatingSystem`، `applicationCategory=HealthApplication`، `softwareVersion`، `fileSize`، `downloadUrl`، `installUrl`، `screenshot`، `featureList`، `offers` مجاني، `privacyPolicy`، `softwareRequirements`/`memoryRequirements`/`storageRequirements`/`permissions`، `releaseNotes`).
   - `FAQPage` بتسع أسئلة مطابقة تماماً للأسئلة الظاهرة في الصفحة (يمكن أن تظهر كأسئلة منسدلة في نتائج البحث).
   - `WebPage` + `BreadcrumbList` في صفحتي الخصوصية.
 - **بنية دلالية:** `header`/`nav`/`main`/`section`/`article`/`aside`/`footer`، عنوان `h1` واحد لكل صفحة، تسلسل عناوين سليم، نصوص بديلة عربية وصفية لكل الصور، أسماء ARIA للنماذج التفاعلية.
@@ -110,13 +106,14 @@ Select-String -Path site\* -Pattern 'rn0x\.github\.io/qiwam' -Recurse
 3. **Schema Markup Validator / Rich Results Test:** تأكد من `MobileApplication` و`FAQPage` بدون أخطاء.
 4. **Facebook Sharing Debugger / X Card Validator / معاينة واتساب:** افحص `og-image.jpg` بعد النشر (قد تحتاج لتحديث الكاش).
 5. **PageSpeed Insights:** قياس الأداء Core Web Vitals للموبايل والديسكتوب.
-6. **Google Play Console:** ضع في حقل Website رابط الموقع، وفي حقل Privacy Policy رابط `https://<النطاق>/privacy.html` (والنسخة الإنجليزية `privacy-en.html` متاحة أيضاً).
-7. **تحديث GitHub:** أضف الرابط في حقل Homepage للمستودع (مضبوط حالياً على رابط Play) وفي `README.md`.
+6. **Google Play Console:** في حقل Website ضع `https://qiwam.i8x.net/`، وفي حقل Privacy Policy ضع `https://qiwam.i8x.net/privacy.html` (والنسخة الإنجليزية `https://qiwam.i8x.net/privacy-en.html` متاحة أيضاً).
+7. **GitHub:** حقل Homepage للمستودع مضبوط على `https://qiwam.i8x.net/` وموضّح الرابط في `README.md`.
 
 ## 7) ملاحظات مهمة
 
 - **زر Google Play** يظهر بحالة «قريباً» (غير قابل للنقر) عن قصد حتى اعتماد النشر على المتجر، ثم عدّله إلى رابط `https://play.google.com/store/apps/details?id=me.rn0x.qiwam`.
-- **روابط التحميل** تشير إلى `https://github.com/rn0x/qiwam/releases/latest`؛ تعمل للعامة بعد تحويل المستودع إلى عام (أو انشر الـAPK على استضافة/رابط آخر وحدّث الروابط).
-- **روابط GitHub في التذييل** (دليل المستخدم، التوقيع والرفع، المستودع) تتطلب أيضاً أن يكون المستودع عاماً.
+- **روابط التحميل** تشير إلى `https://github.com/rn0x/qiwam/releases/latest` وتعمل الآن لأن المستودع عام (الإصدار `v1.0.0` مع `qiwam-1.0.0.apk`).
+- **روابط GitHub في التذييل** (دليل المستخدم، التوقيع والرفع، المستودع) تعمل الآن أيضاً بعد جعل المستودع عاماً.
 - **لا أسرار ولا تحليلات:** الموقع لا يحتوي أي سكربتات تتبّع (Google Analytics أو غيرهما) ولا مفاتيح ولا روابط خاصة — متوافق مع سياسة خصوصية التطبيق.
+- **HTTPS وشهادة GitHub:** الموقع يعمل الآن على `https://qiwam.i8x.net/` بشهادة Cloudflare (لأن Proxy مفعّل على سجل `qiwam`). شهادة GitHub Pages للنطاق و«Enforce HTTPS» يتطلبان إيقاف Proxy مؤقتاً (DNS only) ثم إعادة حفظ النطاق من Settings ← Pages؛ أو يمكن إبقاء Proxy وتفعيل **Always Use HTTPS** من Cloudflare. الصفحات تتضمن تحويلاً فورياً من `http` إلى `https`. التفاصيل في `docs/handoffs/PHASE-55.md`.
 - **تحديث سياسة الخصوصية:** حدّث المصدرين `docs/PRIVACY_POLICY.md` و`docs/PRIVACY_POLICY_EN.md` ثم انسخ التعديلات إلى `site/privacy.html` و`site/privacy-en.html` وحدّث تاريخ «آخر تحديث» و`dateModified` في JSON-LD و`sitemap.xml`.

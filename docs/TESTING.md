@@ -357,3 +357,12 @@ adb shell am start -n me.rn0x.qiwam/.MainActivity
   - لقطات مراجعة بصرية محفوظة في `%TEMP%\opencode\qiwam_site_build\pw` (الهيرو ديسكتوب/موبايل/تابلت، كل الأقسام، الخصوصية عربي/إنجليزي، 404، قائمة الجوال، Lightbox).
 - **فحص المشروع:** `powershell -NoProfile -ExecutionPolicy Bypass -File tools\verify-model.ps1` ← `VERIFY OK` (لم يُعدَّل كود التطبيق؛ 269/269 اختبار وحدة في 33 فئة).
 
+## 32) التحقق الفعلي للمرحلة 55 — نشر الموقع على qiwam.i8x.net وفتح المستودع (27 ديسمبر 2026)
+- **المستودع العام:** `GET https://api.github.com/repos/rn0x/qiwam` ← `private=false` و`visibility=public`؛ روابط GitHub العامة (المستودع، `releases/latest` ← `v1.0.0`، وملف `qiwam-1.0.0.apk`) تُرجع 200 دون مصادقة.
+- **GitHub Pages:** `GET /repos/rn0x/qiwam/pages` ← `build_type=workflow`، `cname=qiwam.i8x.net`، `protected_domain_state=verified`؛ سير العمل `Deploy static site to GitHub Pages` (تشغيل `52021183369`) نجح بكل خطواته ونشر في 26 ديسمبر 2026 22:55:25 UTC؛ `https://rn0x.github.io/qiwam/` ← 301 إلى `http(s)://qiwam.i8x.net/`.
+- **النطاق والـDNS:** `qiwam.i8x.net` يُحل إلى IPs خاصة بـCloudflare (Proxy مفعّل على `i8x.net`) ويعيد المحتوى من GitHub Pages؛ شهادة TLS المُقدَّمة من Cloudflare (Google Trust Services WE1، SAN: `i8x.net` و`*.i8x.net`). GitHub لم يصدر شهادة للنطاق بعد (`https_enforced=false`) بسبب Proxy؛ `http://qiwam.i8x.net/` يصل 200 ويحوّل من داخل الصفحة إلى HTTPS.
+- **الروابط المطلقة:** فحص الصفحات المنشورة يؤكد `canonical`/`hreflang`/`og:url`/`og:image`/JSON-LD و`sitemap.xml`/`robots.txt` على `https://qiwam.i8x.net` بلا أي مرجع لـ`rn0x.github.io` في محتوى الصفحات.
+- **فحص حي (Playwright + HTTP):** الرئيسية 200 (111,149 بايت HTML)، `privacy.html` 200 (11 قسماً، RTL)، `privacy-en.html` 200 (11 قسماً، LTR)، `sitemap.xml` 200 (3 روابط)، `robots.txt` 200، `manifest.webmanifest` 200، `og-image.jpg` 200 (103,469 بايت)، CSS/JS/خط Tajawal/لقطة WebP = 200، مسار غير موجود = 404 بصفحة «الصفحة غير موجودة» العربية.
+- **تفاعلات الموقع الحي:** Playwright (1440×900 و390×844): لا أخطاء كونسول ولا طلبات فاشلة ولا استجابات ≥400، لا تمرير أفقي، جميع الصور (42 عنصر `<img>` منها صورة الـLightbox المخفية) تُحمَّل عند التمرير، Lightbox يفتح 07/20 ثم `ArrowLeft` ← 08/20 ثم `Escape` يغلق، قائمة الجوال تفتح، ورابطا سياستي الخصوصية يعملان.
+- **الوثائق:** `site/README.md` (الحالة الجديدة والنطاق)، `docs/PLAY_COMPLIANCE.md` (قسم 9)، `store/play/listing-ar.md` (روابط Play الرسمية)، `README.md` (رابط الموقع الرسمي وصف الوثائق)، `Plan.md` (المرحلة 55)، `docs/handoffs/PHASE-55.md`.
+

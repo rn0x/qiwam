@@ -67,3 +67,11 @@
 - **الموقع التعريفي:** `site/index.html` — كل البيانات والمزايا واللقطات العشرين والتحميل وبصمة SHA-256 والأسئلة الشائعة والتقنيات، بلا أي أدوات تتبّع أو طلبات خارجية، ومتوافق مع هوية قِوام العربية RTL.
 - **ملاحظة نشر:** GitHub Pages للمستودعات الخاصة يتطلب خطة مدفوعة؛ يمكن النشر فوراً على Cloudflare Pages/Netlify من المستودع الخاص، أو بعد تحويل المستودع إلى عام. التفاصيل في `site/README.md`.
 
+## 9) النشر العلني وربط النطاق qiwam.i8x.net (27 ديسمبر 2026)
+- **المستودع عام (Public):** `rn0x/qiwam` — الإصدار `v1.0.0` والأصل `qiwam-1.0.0.apk` وملف البصمة متاحون للعامة (روابط التحميل في الموقع تعمل)، و`build.json`/`qiwam.keystore`/`barcode_catalog.db`/ملفات الحِزَم تبقى مستبعدة عبر `.gitignore` ولم تُرفع.
+- **GitHub Pages:** مُفعَّل بمصدر GitHub Actions؛ سير العمل `.github/workflows/pages.yml` نجح (تشغيل `52021183369`، 26 ديسمبر 2026 22:55 UTC) ونشر `site/` كاملاً.
+- **النطاق المخصص:** `https://qiwam.i8x.net/` مربوط (ملف `site/CNAME` + إعداد Pages + DNS على Cloudflare) — الصفحة الرئيسية وسياسة الخصوصية بالعربية والإنجليزية و`sitemap.xml` و`robots.txt` و`og-image.jpg` و404 العربية تعمل على النطاق الرسمي، و`https://rn0x.github.io/qiwam/` يحوّل إلى النطاق الرسمي.
+- **شهادة HTTPS:** الموقع يُقدَّم حالياً عبر Cloudflare مع شهادة Edge صالحة (`*.i8x.net` من Google Trust Services). لأن سجل Cloudflare مُفعَّل عليه Proxy (برتقالي)، لم يصدر GitHub Pages شهادة Let's Encrypt للنطاق بعد، لذا `https_enforced` على GitHub = `false` (طلبات `http://` تصل 200 مع تحويل فوري من داخل الصفحة إلى HTTPS). لإكمال التطابق: اجعل سجل `qiwam` في Cloudflare **DNS only** (أو أوقف Proxy) ثم من GitHub ← Settings ← Pages اضغط Save بجوار النطاق ثم **Enforce HTTPS**؛ أو أبقِ Proxy وشغّل **Always Use HTTPS** في Cloudflare.
+- **الروابط الجاهزة في Play Console:** Website: `https://qiwam.i8x.net/` · Privacy Policy: `https://qiwam.i8x.net/privacy.html` (والنسخة الإنجليزية `https://qiwam.i8x.net/privacy-en.html`).
+- **SEO بعد النشر:** أرسل `https://qiwam.i8x.net/sitemap.xml` في Google Search Console وBing، وافحص البيانات المنظمة ومعاينة OG على النطاق الرسمي. جميع الوسوم المطلقة (canonical/hreflang/OG/JSON-LD/sitemap/robots) محدّثة إلى `https://qiwam.i8x.net`.
+

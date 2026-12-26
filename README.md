@@ -19,6 +19,7 @@
 
   <p>
     <strong>الإصدار 1.0.0</strong> · Android 8.0 فأحدث · عربي RTL بالكامل<br>
+    <a href="https://qiwam.i8x.net/">الموقع الرسمي</a> ·
     <a href="https://github.com/rn0x/qiwam/releases/latest">أحدث إصدار</a> ·
     <a href="store/play/screenshots/">لقطات المتجر</a> ·
     <a href="docs/USER_GUIDE.md">دليل المستخدم</a> ·
@@ -29,6 +30,8 @@
 ---
 
 **قِوام (QIWAM)** تطبيق أندرويد عربي بالكامل يجمع التغذية والتدريب والمدرب الذكي المحلي في مكان واحد. يعمل دون إنترنت بعد التهيئة الأولى، ويُبقي بياناتك على جهازك: بلا حساب، بلا إعلانات، وبلا تتبّع.
+
+> **الموقع الرسمي:** [qiwam.i8x.net](https://qiwam.i8x.net/) — معرض اللقطات، التحميل، وسياسة الخصوصية بالعربية والإنجليزية.
 
 > **تنبيه:** قِوام أداة إرشادية للتغذية واللياقة وليس جهازاً طبياً ولا بديلاً عن استشارة طبيب أو أخصائي تغذية.
 
@@ -173,13 +176,14 @@ tools/                 أدوات البيانات والتحقق ومولّد �
 | [`docs/PLAY_COMPLIANCE.md`](docs/PLAY_COMPLIANCE.md) | قائمة توافق Google Play وإجابات Data safety |
 | [`docs/PRIVACY_POLICY.md`](docs/PRIVACY_POLICY.md) | سياسة الخصوصية المرجعية للنشر العام (العربية) |
 | [`docs/PRIVACY_POLICY_EN.md`](docs/PRIVACY_POLICY_EN.md) | Privacy Policy — English translation (النسخة الإنجليزية) |
-| [`site/`](site/) · [`site/README.md`](site/README.md) | الموقع التعريفي الثابت الجاهز للنشر: عربي RTL، معرض 20 لقطة، سياستا خصوصية، SEO كامل، ونشر GitHub Pages |
+| [`site/`](site/) · [`site/README.md`](site/README.md) | الموقع الرسمي المنشور على [qiwam.i8x.net](https://qiwam.i8x.net/): عربي RTL، معرض 20 لقطة، سياستا خصوصية، SEO كامل، ونشر GitHub Pages عبر GitHub Actions |
 | [`docs/BRAND.md`](docs/BRAND.md) | الهوية البصرية والألوان والشعار والخطوط |
 | [`docs/LICENSES.md`](docs/LICENSES.md) | تراخيص النماذج والبيانات والمكتبات |
 | [`docs/SIGNING_AND_PLAY_UPLOAD.md`](docs/SIGNING_AND_PLAY_UPLOAD.md) | التوقيع ورفع AAB إلى Play Console |
 | [`docs/handoffs/PHASE-52.md`](docs/handoffs/PHASE-52.md) | المرحلة 52: رحلة التهيئة الأولى من 6 خطوات والاستئناف التلقائي |
 | [`docs/handoffs/PHASE-53.md`](docs/handoffs/PHASE-53.md) | المرحلة 53: أصول المتجر والـREADME وإصدار GitHub 1.0.0 |
 | [`docs/handoffs/PHASE-54.md`](docs/handoffs/PHASE-54.md) | المرحلة 54: الموقع التعريفي الثابت وسياسة الخصوصية ثنائية اللغة |
+| [`docs/handoffs/PHASE-55.md`](docs/handoffs/PHASE-55.md) | المرحلة 55: نشر الموقع على GitHub Pages، فتح المستودع، وربط النطاق qiwam.i8x.net |
 | [`Plan.md`](Plan.md) | خطة التطوير الكاملة وسجل المراحل |
 
 ## الخصوصية والصلاحيات

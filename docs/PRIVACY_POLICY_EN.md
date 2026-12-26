@@ -75,5 +75,5 @@ For questions, suggestions, or bug reports:
 
 ---
 
-> **Published version:** `https://rn0x.github.io/qiwam/privacy-en.html` (English) · `https://rn0x.github.io/qiwam/privacy.html` (Arabic)  
+> **Published version:** `https://qiwam.i8x.net/privacy-en.html` (English) · `https://qiwam.i8x.net/privacy.html` (Arabic)  
 > The Arabic version in `docs/PRIVACY_POLICY.md` is the reference version.

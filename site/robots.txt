@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rn0x.github.io/qiwam/sitemap.xml
+Sitemap: https://qiwam.i8x.net/sitemap.xml

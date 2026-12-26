@@ -14,8 +14,8 @@
 | اللغة الافتراضية | العربية (ar-SA) |
 | الحزمة | `me.rn0x.qiwam` |
 | البريد الإلكتروني | `rn0x.me@gmail.com` |
-| الموقع الإلكتروني | `https://rn0x.github.io/qiwam/` بعد نشر `site/` على GitHub Pages (وإلا `https://github.com/rn0x/qiwam` بعد تحويله إلى عام) |
-| سياسة الخصوصية | بعد نشر `site/`: `https://rn0x.github.io/qiwam/privacy.html` (العربية) و`privacy-en.html` (English) — المصدران `docs/PRIVACY_POLICY.md` و`docs/PRIVACY_POLICY_EN.md`، ودليل النشر في `site/README.md` |
+| الموقع الإلكتروني | `https://qiwam.i8x.net/` بعد نشر `site/` على GitHub Pages (وإلا `https://github.com/rn0x/qiwam` بعد تحويله إلى عام) |
+| سياسة الخصوصية | بعد نشر `site/`: `https://qiwam.i8x.net/privacy.html` (العربية) و`privacy-en.html` (English) — المصدران `docs/PRIVACY_POLICY.md` و`docs/PRIVACY_POLICY_EN.md`، ودليل النشر في `site/README.md` |
 | الأصول البصرية | الأيقونة والرسم المميز واللقطات في `store/play/` (انظر `docs/STORE_ASSETS.md`) |
 
 ## 2) الوصف الكامل (الحد 4000 حرف)

@@ -60,9 +60,9 @@
 
 ## 8) تحديث المرحلة 54 — الموقع الثابت وسياسة الخصوصية ثنائية اللغة (27 ديسمبر 2026)
 - **روابط سياسة الخصوصية جاهزة للنشر:** `site/privacy.html` (العربية — المطابق لـ`docs/PRIVACY_POLICY.md`) و`site/privacy-en.html` (English — المطابق لـ`docs/PRIVACY_POLICY_EN.md`). بعد نشر الموقع على GitHub Pages أو أي استضافة تصبح الروابط:
-  - العربية: `https://rn0x.github.io/qiwam/privacy.html`
-  - English: `https://rn0x.github.io/qiwam/privacy-en.html`
-  - ضع الرابط في Play Console ← Store presence ← Store listing ← Privacy Policy، وفي حقل Website ضع `https://rn0x.github.io/qiwam/`.
+  - العربية: `https://qiwam.i8x.net/privacy.html`
+  - English: `https://qiwam.i8x.net/privacy-en.html`
+  - ضع الرابط في Play Console ← Store presence ← Store listing ← Privacy Policy، وفي حقل Website ضع `https://qiwam.i8x.net/`.
 - **تغطية المتطلبات:** الصفحتان تتضمنان: الخلاصة، البيانات المحفوظة محلياً، جدول الصلاحيات الاختيارية وبدائلها، Health Connect، الإنترنت والنماذج المحلية، النسخ الاحتياطي والمشاركة، الحذف والتحكم، الإعلانات والأطفال، الأمن، إخلاء المسؤولية الطبي، التغييرات، والتواصل — بصيغة قابلة للطباعة (`@media print`) وعلى الجوال بلا تمرير أفقي.
 - **الموقع التعريفي:** `site/index.html` — كل البيانات والمزايا واللقطات العشرين والتحميل وبصمة SHA-256 والأسئلة الشائعة والتقنيات، بلا أي أدوات تتبّع أو طلبات خارجية، ومتوافق مع هوية قِوام العربية RTL.
 - **ملاحظة نشر:** GitHub Pages للمستودعات الخاصة يتطلب خطة مدفوعة؛ يمكن النشر فوراً على Cloudflare Pages/Netlify من المستودع الخاص، أو بعد تحويل المستودع إلى عام. التفاصيل في `site/README.md`.

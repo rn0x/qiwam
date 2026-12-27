@@ -37,4 +37,4 @@ target_include_directories(qiwam_vlm PRIVATE
     ${LLAMA_DIR}/ggml/include)
 target_link_libraries(qiwam_vlm PRIVATE mtmd llama-common llama ggml android log)
 target_compile_options(qiwam_vlm PRIVATE -O2 -fvisibility=hidden -ffunction-sections -fdata-sections)
-target_link_options(qiwam_vlm PRIVATE -Wl,--gc-sections -Wl,--exclude-libs,ALL)
+target_link_options(qiwam_vlm PRIVATE -Wl,--gc-sections -Wl,--exclude-libs,ALL -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384)

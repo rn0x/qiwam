@@ -75,3 +75,10 @@
 - **الروابط الجاهزة في Play Console:** Website: `https://qiwam.i8x.net/` · Privacy Policy: `https://qiwam.i8x.net/privacy.html` (والنسخة الإنجليزية `https://qiwam.i8x.net/privacy-en.html`).
 - **SEO بعد النشر:** أرسل `https://qiwam.i8x.net/sitemap.xml` في Google Search Console وBing، وافحص البيانات المنظمة ومعاينة OG على النطاق الرسمي. جميع الوسوم المطلقة (canonical/hreflang/OG/JSON-LD/sitemap/robots) محدّثة إلى `https://qiwam.i8x.net`.
 
+## 10) دعم صفحات الذاكرة 16KB وتحديث الإصدار إلى versionCode 2 (27 ديسمبر 2026)
+- **المشكلة:** أظهر Play Console عند رفع AAB الخطأ «لا يتوافق تطبيقك مع صفحات الذاكرة بحجم 16 كيلوبايت». الفحص أظهر أن `libqiwam_vlm.so` و`libqiwam_vlm_dotprod.so` (arm64-v8a) و`libqiwam_vlm.so` (x86_64) كانت مبنية بمحاذاة 4KB (`LOAD align = 0x1000`)، بينما مكتبات Whisper وONNX Runtime كانت 16KB مسبقاً (`0x4000`).
+- **الإصلاح:** أُضيفت أعلام الرابط `-Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384` إلى `tools/vlm_android/CMakeLists.txt` و`tools/whisper_android/CMakeLists.txt`، وأُعيد بناء مكتبات VLM الثلاث وتجريدها وتحديثها في `app/src/main/jniLibs/` (كل مقاطع LOAD الآن `0x4000` مع بقاء رموز JNI الخمسة في كل مكتبة).
+- **الإصدار:** رُفع `versionCode` من 1 إلى 2 (مع الإبقاء على `versionName = "1.0.0"`) وأُعيد بناء `app/build/outputs/bundle/release/app-release.aab` (3,840,650,510 بايت، versionCode=2).
+- **التحقق:** `.\gradlew.bat testDebugUnitTest bundleRelease` نجح؛ وتوليد APKs من الـAAB عبر bundletool ثم `zipalign -c -P 16 4` نجح لكل الحزم وكل مكتبة أصلية (arm64-v8a وx86_64) — الحزم غير المضغوطة محاذاة 16KB (libqiwam_vlm.so عند 36536320، libqiwam_whisper.so عند 51150848…).
+- **سياق المراجعة:** الإصدار الأول (versionCode 1) أُرسل للمراجعة قبل الإصلاح بعد تجاوز تحذير Play Console بزر «المتابعة على أي حال»؛ الإصدار الجديد versionCode 2 جاهز للرفع فوراً إذا رفضت المراجعة أو طلبت دعم 16KB. لا تغيير في السلوك أو الصلاحيات أو Data safety.
+

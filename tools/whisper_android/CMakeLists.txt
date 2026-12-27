@@ -31,4 +31,4 @@ target_include_directories(qiwam_whisper PRIVATE
     ${WHISPER_DIR}/ggml/include)
 target_link_libraries(qiwam_whisper PRIVATE whisper ggml android log)
 target_compile_options(qiwam_whisper PRIVATE -O2 -fvisibility=hidden -ffunction-sections -fdata-sections)
-target_link_options(qiwam_whisper PRIVATE -Wl,--gc-sections -Wl,--exclude-libs,ALL)
+target_link_options(qiwam_whisper PRIVATE -Wl,--gc-sections -Wl,--exclude-libs,ALL -Wl,-z,max-page-size=16384 -Wl,-z,common-page-size=16384)

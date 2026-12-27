@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>عرض توضيحي — خدمة تنزيل النماذج في الخلفية | قِوام</title>
+<style>
+  :root { --emerald:#0e8f72; --emerald-dark:#0b5c4a; --lime:#c6f26b; --bg:#f4f8f5; --card:#ffffff; --ink:#12251f; --muted:#5b6b65; --border:#dfe9e3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif; line-height:1.7; }
+  main { max-width:860px; margin:0 auto; padding:28px 18px 48px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:14px; }
+  .mark { width:46px; height:46px; border-radius:14px; background:var(--emerald); color:var(--lime); display:grid; place-items:center; font-weight:800; font-size:22px; }
+  h1 { font-size:1.35rem; margin:0; }
+  .sub { color:var(--muted); font-size:.95rem; margin:4px 0 0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:16px; margin-top:16px; }
+  video { width:100%; height:auto; display:block; border-radius:12px; background:#000; }
+  h2 { font-size:1.05rem; margin:0 0 8px; color:var(--emerald-dark); }
+  ul { margin:0; padding-inline-start:20px; }
+  li { margin:6px 0; }
+  a { color:var(--emerald-dark); font-weight:700; }
+  code { direction:ltr; display:inline-block; background:#eef5f0; border:1px solid var(--border); border-radius:6px; padding:1px 6px; font-size:.9em; }
+  .meta { color:var(--muted); font-size:.9rem; margin-top:10px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="mark">ق</div>
+    <div>
+      <h1>عرض توضيحي — خدمة تنزيل النماذج في الخلفية</h1>
+      <p class="sub">تطبيق قِوام — تصريح <code>FOREGROUND_SERVICE_DATA_SYNC</code> لمتجر Google Play</p>
+    </div>
+  </header>
+
+  <div class="card">
+    <video controls playsinline preload="metadata">
+      <source src="data-sync-model-download.mp4" type="video/mp4">
+      متصفحك لا يدعم تشغيل الفيديو. <a href="data-sync-model-download.mp4">تحميل المقطع</a>.
+    </video>
+    <p class="meta">المدة: 36 ثانية — تسجيل شاشة حقيقي من التطبيق (1080×2400). رابط مباشر للملف: <a href="data-sync-model-download.mp4">data-sync-model-download.mp4</a></p>
+  </div>
+
+  <div class="card">
+    <h2>ما يُظهره الفيديو</h2>
+    <ul>
+      <li>فتح «مركز النماذج المحلية» وإظهار بطاقة Gemma 4 E2B ومكوّناتها (3.35 GB + 557 MB).</li>
+      <li>ضغط المستخدم على زر «تنزيل النموذج (3.91 GB)» — بدء تنزيل اختياري بطلب صريح من المستخدم.</li>
+      <li>ظهور شريط التقدم وسرعة التنزيل والوقت المتبقي وحالة المكوّنات داخل البطاقة.</li>
+      <li>الخروج من التطبيق بفتح لوحة الإشعارات وبقاء خدمة التنزيل الأمامية تعمل: إشعار دائم «إعداد التحليل الذكي — قِوام» مع شريط تقدّم يتحدّث تلقائياً من 2% إلى 3% والمستخدم خارج التطبيق.</li>
+      <li>العودة إلى التطبيق والضغط على «إيقاف مؤقت» فتتوقف الخدمة ويختفي الإشعار الدائم فوراً، وتظهر الحالة «متوقف مؤقتاً» مع زر «متابعة التنزيل».</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>ملاحظات</h2>
+    <ul>
+      <li>التنزيل اختياري بالكامل وبمبادرة المستخدم؛ التطبيق يعمل دون أي تنزيل للمزايا الأساسية، ولا يُرسل أي بيانات مستخدم — الاتصال فقط لجلب ملفات النموذج من مصدرها.</li>
+      <li>الإشعار الدائم من نوع <code>dataSync</code> يوضّح تقدّم التنزيل، ويتوقف ويُزال عند إيقاف التنزيل مؤقتاً أو اكتماله.</li>
+      <li>التنزيل يدعم الاستئناف (HTTP Range) والتحقق من البصمة SHA-256، ويعرض الإشعار على شريط النظام دون أي محتوى آخر.</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>

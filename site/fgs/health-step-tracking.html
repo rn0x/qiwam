@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>عرض توضيحي — خدمة تتبّع الخطوات الأمامية | قِوام</title>
+<style>
+  :root { --emerald:#0e8f72; --emerald-dark:#0b5c4a; --lime:#c6f26b; --bg:#f4f8f5; --card:#ffffff; --ink:#12251f; --muted:#5b6b65; --border:#dfe9e3; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:"Tajawal","Segoe UI",Tahoma,Arial,sans-serif; line-height:1.7; }
+  main { max-width:860px; margin:0 auto; padding:28px 18px 48px; }
+  header { display:flex; align-items:center; gap:12px; margin-bottom:14px; }
+  .mark { width:46px; height:46px; border-radius:14px; background:var(--emerald); color:var(--lime); display:grid; place-items:center; font-weight:800; font-size:22px; }
+  h1 { font-size:1.35rem; margin:0; }
+  .sub { color:var(--muted); font-size:.95rem; margin:4px 0 0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:16px; margin-top:16px; }
+  video { width:100%; height:auto; display:block; border-radius:12px; background:#000; }
+  h2 { font-size:1.05rem; margin:0 0 8px; color:var(--emerald-dark); }
+  ul { margin:0; padding-inline-start:20px; }
+  li { margin:6px 0; }
+  a { color:var(--emerald-dark); font-weight:700; }
+  code { direction:ltr; display:inline-block; background:#eef5f0; border:1px solid var(--border); border-radius:6px; padding:1px 6px; font-size:.9em; }
+  .meta { color:var(--muted); font-size:.9rem; margin-top:10px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="mark">ق</div>
+    <div>
+      <h1>عرض توضيحي — خدمة تتبّع الخطوات الأمامية</h1>
+      <p class="sub">تطبيق قِوام — تصريح <code>FOREGROUND_SERVICE_HEALTH</code> لمتجر Google Play</p>
+    </div>
+  </header>
+
+  <div class="card">
+    <video controls playsinline preload="metadata">
+      <source src="health-fgs-step-tracking.mp4" type="video/mp4">
+      متصفحك لا يدعم تشغيل الفيديو. <a href="health-fgs-step-tracking.mp4">تحميل المقطع</a>.
+    </video>
+    <p class="meta">المدة: 41 ثانية — تسجيل شاشة حقيقي من التطبيق (1080×2400). رابط مباشر للملف: <a href="health-fgs-step-tracking.mp4">health-fgs-step-tracking.mp4</a></p>
+  </div>
+
+  <div class="card">
+    <h2>ما يُظهره الفيديو</h2>
+    <ul>
+      <li>فتح شاشة «تقدّمي» ثم مفتاح «تتبع الخطوات في الخلفية دائماً» والضغط على «منح الصلاحية».</li>
+      <li>ظهور إفصاح التطبيق البارز قبل نافذة صلاحية «النشاط البدني»، ثم نافذة النظام لمنح الصلاحية، ثم صلاحية الإشعارات.</li>
+      <li>بدء الخدمة الأمامية من نوع <code>health</code> وظهور الإشعار الدائم «نشاط اليوم • قِوام» مع الخطوات والهدف وشريط التقدّم والمسافة والحرق.</li>
+      <li>الخروج من التطبيق (فتح لوحة الإشعارات) وبقاء الإشعار الدائم يعمل، وتحدّث عدد الخطوات مباشرة من 32 إلى 44 ثم 59 أثناء بقاء التطبيق في الخلفية.</li>
+      <li>الضغط على «إيقاف التتبع» من الإشعار، فتُزال الخدمة والإشعار، ثم العودة إلى التطبيق وإظهار أن التتبع متوقف.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>ملاحظات</h2>
+    <ul>
+      <li>قياس الخطوات والحرق والمسافة يتم محلياً على الجهاز فقط، ولا يُرسل أي شيء إلى الإنترنت.</li>
+      <li>على الأجهزة التي لا تحتوي حسّاس خطوات مدمجاً يستخدم التطبيق عدّاد مشي تقديرياً من مقياس التسارع (ظاهر في ملاحظة الشاشة).</li>
+      <li>«إيقاف التتبع» يوقف الخدمة الأمامية فوراً ويحدّث التفضيل، ويبقى تسجيل المشي اليدوي وHealth Connect متاحين دائماً.</li>
+    </ul>
+  </div>
+</main>
+</body>
+</html>

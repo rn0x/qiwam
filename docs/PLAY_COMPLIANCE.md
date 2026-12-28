@@ -82,3 +82,16 @@
 - **التحقق:** `.\gradlew.bat testDebugUnitTest bundleRelease` نجح؛ وتوليد APKs من الـAAB عبر bundletool ثم `zipalign -c -P 16 4` نجح لكل الحزم وكل مكتبة أصلية (arm64-v8a وx86_64) — الحزم غير المضغوطة محاذاة 16KB (libqiwam_vlm.so عند 36536320، libqiwam_whisper.so عند 51150848…).
 - **سياق المراجعة:** الإصدار الأول (versionCode 1) أُرسل للمراجعة قبل الإصلاح بعد تجاوز تحذير Play Console بزر «المتابعة على أي حال»؛ الإصدار الجديد versionCode 2 جاهز للرفع فوراً إذا رفضت المراجعة أو طلبت دعم 16KB. لا تغيير في السلوك أو الصلاحيات أو Data safety.
 
+## 11) تحديث 1.0.1 — إصلاح انهيار الإصدار ورفع AAB الإنتاج (28 ديسمبر 2026)
+- **سبب التحديث:** إصلاح انهيار `java.lang.ClassCastException` في APK الإصدار 1.0.0 بسبب غياب قواعد keep/Library Gson في R8 (التفاصيل في `docs/handoffs/PHASE-56.md` و`docs/benchmarks/phase56_verify.txt`).
+- **GitHub Release v1.0.1 (منشور):** `https://github.com/rn0x/qiwam/releases/tag/v1.0.1` — ويُعاد توجيه `releases/latest` إليه. الأصول:
+  - `qiwam-1.0.1.apk` — 214,830,803 بايت (204.9 MB) — SHA-256 `07d5b5ef9970e9052c187f0a5fe41c8134ee4a9c4506abd95999e277a1bfff37` (GitHub asset digest مطابق) — موقّع v2 بنفس شهادة الإصدار (`37:AC:79:...:BB:2B`).
+  - `qiwam-1.0.1.apk.sha256` — 64 بايت.
+- **تحديث الموقع والـREADME:** الإصدار 1.0.1، الحجم 204.9 MB، البصمة الجديدة، وروابط `releases/download/v1.0.1/qiwam-1.0.1.apk.sha256` على `site/index.html` و`site/privacy.html` و`site/privacy-en.html` و`site/sitemap.xml` (lastmod 2026-12-28) و`README.md`. سير عمل GitHub Pages (`Deploy static site to GitHub Pages`) نجح بعد الدفع وظهر الإصدار 1.0.1 على `https://qiwam.i8x.net/`.
+- **AAB الإنتاج الجاهز لرفع Google Play:** `app/build/outputs/bundle/release/app-release.aab` (نسخة الرفع: `dist/qiwam-1.0.1.aab` + `dist/qiwam-1.0.1.aab.sha256`):
+  - الحجم: **3,840,804,248 بايت** — SHA-256: `787cf6bcbc57019ab419189d4f9ade61aa02da1dd7da23108c8974893367ad2b`.
+  - الإصدار: `versionCode 3` / `versionName 1.0.1` — `minSdk 26` / `targetSdk 36`.
+  - موقّع بمفتاح الإصدار (`jarsigner -verify`: `jar verified`؛ `CN=Qiwam, OU=Mobile, O=rn0x, L=Riyadh, C=SA`).
+  - المحتوى: `base` + 5 وحدات Play Asset Delivery (`whisper_small`، `gemma_mmproj`، `gemma_llm_1`، `gemma_llm_2`، `gemma_llm_3`) + مكتبات 16KB أصلية (`arm64-v8a` و`x86_64`)؛ ولا يتضمن `build.json` أو `qiwam.keystore` أو أي مفاتيح توقيع.
+- **ملاحظات الإصدار في Play Console:** `store/play/listing-ar.md` القسم 3.1. لا تغيير في الصلاحيات أو Data safety (نفس صلاحيات 1.0.0).
+

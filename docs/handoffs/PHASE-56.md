@@ -96,9 +96,16 @@
 - `docs/benchmarks/phase56_*` (5 ملفات أدلة)
 - `docs/handoffs/PHASE-56.md` (هذا الملف)، `Plan.md`، `docs/TESTING.md` (قسم 33)
 
-## 7) الخطوات التالية (تحتاج مصادقة GitHub/المتجر)
-1. **نشر GitHub Release v1.0.1:** `gh` غير مُصادَق في البيئة (`gh auth status` = غير مسجل، ولا `GH_TOKEN`)، والملف جاهز:
-   `gh release create v1.0.1 dist/qiwam-1.0.1.apk dist/qiwam-1.0.1.apk.sha256 --title "قِوام 1.0.1 — إصلاح انهيار الإصدار" --notes-file docs/handoffs/PHASE-56.md`
-   ثم تحديث README/الموقع/`store/play/listing-ar.md` إلى 1.0.1 (الحجم 214,830,803 بايت والبصمة أعلاه) بعد التأكد من نشر الإصدار.
-2. **Google Play:** إعادة بناء حزمة AAB بـ versionCode 3 ورفعها مع ملاحظات الإصدار 1.0.1 (الإصلاح لا يغيّر الصلاحيات ولا Data safety).
-3. بعد استلام أي نسخة مستقبلية: الالتزام بقواعد keep عند إضافة أي نموذج يُقرأ/يُكتب بـ Gson أو عبر JNI، واختبار APK الإصدار (لا debug فقط) قبل النشر.
+## 7) النشر والرفع — تم (28 ديسمبر 2026)
+1. **رفع التغييرات إلى GitHub:** دُفعت كوميتات `main` إلى `origin` (`490a02c` الإصلاح + `1770b2c` تحديث README والموقع إلى 1.0.1).
+2. **نشر GitHub Release v1.0.1:** `https://github.com/rn0x/qiwam/releases/tag/v1.0.1` — منشور كأحدث إصدار (`releases/latest` يحوّل إليه) ومستهدف على كوميت `1770b2c`:
+   - `qiwam-1.0.1.apk` — 214,830,803 بايت — SHA-256 `07d5b5ef9970e9052c187f0a5fe41c8134ee4a9c4506abd95999e277a1bfff37` (GitHub digest مطابق).
+   - `qiwam-1.0.1.apk.sha256` — 64 بايت.
+   - تحقق عام دون مصادقة: `HEAD` للـAPK = 200 و`Content-Length` = 214,830,803؛ وملف البصمة العام مطابق.
+   - سير عمل GitHub Pages نجح بعد الدفع وظهر الإصدار 1.0.1 والبصمة الجديدة على `https://qiwam.i8x.net/`.
+3. **AAB الإنتاج (جاهز للرفع على Google Play):**
+   - `dist/qiwam-1.0.1.aab` (نسخة من `app/build/outputs/bundle/release/app-release.aab`) + `dist/qiwam-1.0.1.aab.sha256`.
+   - الحجم 3,840,804,248 بايت — SHA-256 `787cf6bcbc57019ab419189d4f9ade61aa02da1dd7da23108c8974893367ad2b`.
+   - `versionCode 3` / `versionName 1.0.1` — موقّع بمفتاح الإصدار (`jarsigner -verify`: `jar verified`) — يتضمن `base` + 5 حزم Play Asset Delivery — خالٍ من `build.json`/`qiwam.keystore`.
+   - **المتبقي على المالك:** رفع `qiwam-1.0.1.aab` في Play Console (المسار: الإنتاج → إنشاء إصدار جديد) مع ملاحظات الإصدار من `store/play/listing-ar.md` القسم 3.1.
+4. **للمستقبل:** الالتزام بقواعد keep عند إضافة أي نموذج يُقرأ/يُكتب بـ Gson أو عبر JNI، واختبار APK الإصدار (لا debug فقط) قبل النشر.

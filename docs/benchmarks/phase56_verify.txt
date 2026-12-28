@@ -30,7 +30,9 @@
 - APK Release: 214,830,803 بايت (2026-12-28 18:16:57) — SHA-256: 07d5b5ef9970e9052c187f0a5fe41c8134ee4a9c4506abd95999e277a1bfff37
 - apksigner verify: Verifies | APK Signature Scheme v2: true | شهادة SHA-256: 37ac798436e39dc96c7389d5a6e54ac04fb5d95c3f548e1fb813af1a23bebb2b
 - aapt2 dump badging: package name='me.rn0x.qiwam' versionCode='3' versionName='1.0.1' | targetSdkVersion 36 | native-code arm64-v8a, x86_64
-- النسخة الجاهزة محلياً: dist/qiwam-1.0.1.apk + dist/qiwam-1.0.1.apk.sha256 (لم يُنشر Release على GitHub لعدم توفر gh auth).
+- النسخة الجاهزة محلياً: dist/qiwam-1.0.1.apk + dist/qiwam-1.0.1.apk.sha256 (لم تُستبدل qiwam-1.0.0.apk).
+- نُشر GitHub Release v1.0.1: https://github.com/rn0x/qiwam/releases/tag/v1.0.1 (أحدث إصدار؛ APK 214,830,803 بايت + sha256، GitHub digest مطابق؛ HEAD عام 200).
+- AAB الإنتاج: dist/qiwam-1.0.1.aab = 3,840,804,248 بايت — SHA-256: 787cf6bcbc57019ab419189d4f9ade61aa02da1dd7da23108c8974893367ad2b — versionCode 3 / 1.0.1 — موقّع (jarsigner: jar verified) — base + 5 حزم Play Asset Delivery — بلا build.json/keystore.
 
 4) التحقق من mapping.txt بعد الإصلاح
 - me.rn0x.qiwam.domain.model.PlanDay -> me.rn0x.qiwam.domain.model.PlanDay

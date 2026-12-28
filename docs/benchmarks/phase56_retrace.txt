@@ -1,0 +1,44 @@
+# فك تمويه أثر الانهيار (retrace) — الإصدار 1.0.0 المنشور
+# المصدر: mapping.txt الخاص ببناء الإصدار + Android SDK retrace.bat
+# الأثر الأصلي أُعيد إنتاجه فعلياً على الهاتف 733a49a8 بتاريخ 2026-12-28 17:29:42 (logcat -b crash):
+#   FATAL EXCEPTION: main
+#   Process: me.rn0x.qiwam, PID: 26038
+#   java.lang.ClassCastException
+#   at x5.u0.b(SourceFile:977)
+#   ... (نفس الإطارات الظاهرة في لقطة شاشة المالك)
+
+java.lang.ClassCastException
+at me.rn0x.qiwam.ui.screens.HomeScreenKt.HomeScreen$lambda$152$lambda$151$lambda$124(HomeScreen.kt:430)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:130)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+at androidx.compose.foundation.lazy.LazyListIntervalContent$item$3.invoke(LazyListIntervalContent.java:60)
+at androidx.compose.foundation.lazy.LazyListIntervalContent$item$3.invoke(LazyListIntervalContent.java:60)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:142)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+at androidx.compose.foundation.lazy.LazyListItemProviderImpl$Item$1.invoke(LazyListItemProviderImpl.java:84)
+at androidx.compose.foundation.lazy.LazyListItemProviderImpl$Item$1.invoke(LazyListItemProviderImpl.java:82)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+at androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:384)
+at androidx.compose.foundation.lazy.layout.LazyLayoutPinnableItemKt.LazyLayoutPinnableItem(LazyLayoutPinnableItem.kt:56)
+at androidx.compose.foundation.lazy.LazyListItemProviderImpl.Item(LazyListItemProvider.kt:82)
+at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt$SkippableItem$1.invoke(LazyLayoutItemContentFactory.kt:130)
+at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt$SkippableItem$1.invoke(LazyLayoutItemContentFactory.kt:129)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+at androidx.compose.runtime.CompositionLocalKt.CompositionLocalProvider(CompositionLocal.kt:384)
+at androidx.compose.runtime.saveable.SaveableStateHolderImpl.SaveableStateProvider(SaveableStateHolder.kt:79)
+at androidx.compose.foundation.lazy.layout.LazySaveableStateHolder.SaveableStateProvider(LazySaveableStateHolder.kt:76)
+at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt.SkippableItem-JVlU9Rs(LazyLayoutItemContentFactory.kt:129)
+at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt.access$SkippableItem-JVlU9Rs(LazyLayoutItemContentFactory.kt:1)
+at androidx.compose.foundation.lazy.layout.LazyLayoutItemContentFactoryKt$SkippableItem$1.invoke(LazyLayoutItemContentFactory.kt:130)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:121)
+at androidx.compose.runtime.internal.ComposableLambdaImpl.invoke(ComposableLambda.kt:51)
+at androidx.compose.foundation.lazy.layout.PrefetchHandleProvider$HandleAndRequestImpl.performFullComposition(LazyLayoutPrefetchState.kt:404)
+at androidx.compose.foundation.lazy.layout.PrefetchHandleProvider$HandleAndRequestImpl.execute(LazyLayoutPrefetchState.kt:340)
+at androidx.compose.foundation.lazy.layout.AndroidPrefetchScheduler.run(PrefetchScheduler.android.kt:122)
+at android.os.Handler.handleCallback(Handler.java:1029)
+at android.os.Handler.dispatchMessage(Handler.java:107)
+at android.os.Looper.loopOnce(Looper.java:274)
+at android.os.Looper.loop(Looper.java:369)
+at android.app.ActivityThread.main(ActivityThread.java:10089)

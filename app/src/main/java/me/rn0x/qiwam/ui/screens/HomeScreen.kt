@@ -570,7 +570,7 @@ fun HomeScreen(vm: QiwamViewModel, onNavigate: (String) -> Unit) {
         // ===== توقيع =====
         item {
             Column(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
-                Text("قِوام v1.0  •  يعمل محلياً دون إنترنت", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
+                Text("قِوام v${me.rn0x.qiwam.BuildConfig.VERSION_NAME}  •  يعمل محلياً دون إنترنت", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
             }
         }
     }

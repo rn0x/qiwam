@@ -70,7 +70,17 @@ class QiwamRepository(
 
     private fun parsePlanDays(json: String): List<PlanDay> {
         val type = object : TypeToken<List<PlanDay>>() {}.type
-        return runCatching { gson.fromJson<List<PlanDay>>(json, type) }.getOrDefault(emptyList())
+        return runCatching {
+            // فلترة العناصر التالفة/القديمة (مثل JSON الذي كُتب في نسخة 1.0.0 قبل إصلاح قواعد R8)
+            // قبل التحويل إلى كائنات حتى لا تصل حقول null إلى أنواع Kotlin غير القابلة للفراغ.
+            val arr = com.google.gson.JsonParser.parseString(json).asJsonArray
+            val valid = arr.filter { el ->
+                el.isJsonObject && el.asJsonObject.get("exerciseIds")?.isJsonArray == true &&
+                    el.asJsonObject.get("title")?.isJsonPrimitive == true
+            }
+            if (valid.isEmpty()) emptyList()
+            else gson.fromJson<List<PlanDay>>(gson.toJson(valid), type) ?: emptyList()
+        }.getOrDefault(emptyList())
     }
     val products: Flow<List<Product>> = dao.observeProducts().map { list -> list.filter { it.isCustom }.map { it.toDomain() } }
     val meals: Flow<List<MealEntry>> = dao.observeAllMeals().map { list -> list.map { it.toDomain() } }

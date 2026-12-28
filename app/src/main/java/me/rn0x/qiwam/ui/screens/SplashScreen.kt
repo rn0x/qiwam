@@ -165,7 +165,7 @@ fun SplashScreen(durationMs: Long = SPLASH_DURATION_MS) {
             }
             Spacer(Modifier.height(18.dp))
             Text(
-                "الإصدار 1.0.0  •  محلي بالكامل",
+                "الإصدار ${me.rn0x.qiwam.BuildConfig.VERSION_NAME}  •  محلي بالكامل",
                 color = Color.White.copy(alpha = 0.62f), fontFamily = Tajawal, fontSize = 12.sp, textAlign = TextAlign.Center
             )
             Spacer(Modifier.height(16.dp))

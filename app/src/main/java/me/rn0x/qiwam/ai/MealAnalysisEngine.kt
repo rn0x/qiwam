@@ -35,7 +35,16 @@ class CorrectionStore(context: Context) {
         val raw = prefs.getString("corrections", "{}") ?: "{}"
         return runCatching {
             val type = object : TypeToken<Map<String, DishCorrection>>() {}.type
-            gson.fromJson<Map<String, DishCorrection>>(raw, type) ?: emptyMap()
+            // تجاهل أي تصحيحات قديمة/تالفة لا تحتوي الحقول المتوقعة (مثل بيانات كُتبت قبل إصلاح R8)
+            val root = com.google.gson.JsonParser.parseString(raw).asJsonObject
+            val clean = root.entrySet()
+                .filter { (_, v) ->
+                    v.isJsonObject && v.asJsonObject.get("dishNorm")?.isJsonPrimitive == true &&
+                        v.asJsonObject.get("entries")?.isJsonArray == true &&
+                        v.asJsonObject.get("count")?.isJsonPrimitive == true
+                }
+                .associate { (k, v) -> k to v }
+            gson.fromJson<Map<String, DishCorrection>>(gson.toJson(clean), type) ?: emptyMap()
         }.getOrDefault(emptyMap())
     }
 

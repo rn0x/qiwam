@@ -146,7 +146,7 @@ fun PrivacyPolicyScreen(onBack: () -> Unit) {
             }
 
             item {
-                PolicyFooterLine("آخر تحديث: 26 ديسمبر 2026  •  الإصدار 1.0.0")
+                PolicyFooterLine("آخر تحديث: 28 ديسمبر 2026  •  الإصدار ${me.rn0x.qiwam.BuildConfig.VERSION_NAME}")
             }
         }
     }
@@ -348,7 +348,7 @@ fun LicensesScreen(onBack: () -> Unit) {
                     icon = Icons.Rounded.Shield
                 )
             }
-            item { PolicyFooterLine("آخر تحديث: 26 ديسمبر 2026  •  الإصدار 1.0.0") }
+            item { PolicyFooterLine("آخر تحديث: 28 ديسمبر 2026  •  الإصدار ${me.rn0x.qiwam.BuildConfig.VERSION_NAME}") }
         }
     }
 }

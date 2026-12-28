@@ -17,7 +17,8 @@ import java.io.BufferedReader
  */
 object SeedLoader {
 
-    const val TRAINING_SEED_VERSION = 2
+    // 3: إعادة بذر إجبارية بعد إصلاح قواعد R8/Gson في الإصدار 1.0.1 (كانت daysJson في نسخة 1.0.0 مشوّهة)
+    const val TRAINING_SEED_VERSION = 3
     private const val META_PREFS = "qiwam_seed_meta"
     private const val KEY_TRAINING_VERSION = "training_seed_version"
 

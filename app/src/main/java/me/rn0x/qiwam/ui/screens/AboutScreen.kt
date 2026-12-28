@@ -125,7 +125,7 @@ fun AboutScreen(
                             color = Color.White.copy(alpha = 0.85f), style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center, lineHeight = 19.sp
                         )
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                            HeroChip("الإصدار 1.0.0")
+                            HeroChip("الإصدار ${me.rn0x.qiwam.BuildConfig.VERSION_NAME}")
                             HeroChip("يعمل دون إنترنت")
                             HeroChip("عربي بالكامل")
                         }

@@ -184,6 +184,7 @@ tools/                 أدوات البيانات والتحقق ومولّد �
 | [`docs/handoffs/PHASE-53.md`](docs/handoffs/PHASE-53.md) | المرحلة 53: أصول المتجر والـREADME وإصدار GitHub 1.0.0 |
 | [`docs/handoffs/PHASE-54.md`](docs/handoffs/PHASE-54.md) | المرحلة 54: الموقع التعريفي الثابت وسياسة الخصوصية ثنائية اللغة |
 | [`docs/handoffs/PHASE-55.md`](docs/handoffs/PHASE-55.md) | المرحلة 55: نشر الموقع على GitHub Pages، فتح المستودع، وربط النطاق qiwam.i8x.net |
+| [`docs/handoffs/PHASE-56.md`](docs/handoffs/PHASE-56.md) | المرحلة 56: إصلاح انهيار ClassCastException في APK الإصدار 1.0.0 (R8/Gson) وإصدار 1.0.1 |
 | [`Plan.md`](Plan.md) | خطة التطوير الكاملة وسجل المراحل |
 
 ## الخصوصية والصلاحيات

@@ -27,7 +27,7 @@ import java.io.File
 data class BackupPayload(
     val format: String = "qiwam-backup",
     val version: Int = 1,
-    val appVersion: String = "1.0.0",
+    val appVersion: String = me.rn0x.qiwam.BuildConfig.VERSION_NAME,
     val exportedAt: Long = System.currentTimeMillis(),
     val profile: UserProfileEntity? = null,
     val foods: List<FoodEntity> = emptyList(),

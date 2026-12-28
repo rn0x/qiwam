@@ -733,7 +733,7 @@ fun SettingsScreen(
                                 SettingsLinkRow(Icons.Rounded.AutoStories, extra.gold, "التراخيص والمصادر", "النماذج والبيانات والمكتبات المستخدمة", open)
                             }
                             if (onOpenAbout == null && onOpenPrivacy == null && onOpenLicenses == null) {
-                                Text("قِوام — الإصدار 1.0.0", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, modifier = Modifier.padding(14.dp))
+                                Text("قِوام — الإصدار ${me.rn0x.qiwam.BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold, modifier = Modifier.padding(14.dp))
                             }
                         }
                     }
@@ -758,7 +758,7 @@ fun SettingsScreen(
 
             item {
                 Column(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Text("قِوام 1.0.0", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
+                    Text("قِوام ${me.rn0x.qiwam.BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.labelMedium, color = MaterialTheme.colorScheme.primary, fontWeight = FontWeight.Bold)
                     Text("يعمل محلياً دون إنترنت • خصوصية كاملة", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant, textAlign = TextAlign.Center)
                 }
             }

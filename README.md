@@ -18,7 +18,7 @@
   </p>
 
   <p>
-    <strong>الإصدار 1.0.0</strong> · Android 8.0 فأحدث · عربي RTL بالكامل<br>
+    <strong>الإصدار 1.0.1</strong> · Android 8.0 فأحدث · عربي RTL بالكامل<br>
     <a href="https://qiwam.i8x.net/">الموقع الرسمي</a> ·
     <a href="https://github.com/rn0x/qiwam/releases/latest">أحدث إصدار</a> ·
     <a href="store/play/screenshots/">لقطات المتجر</a> ·
@@ -106,13 +106,13 @@
 
 | | |
 |---|---|
-| **GitHub Releases** | [أحدث إصدار](https://github.com/rn0x/qiwam/releases/latest) — الملف `qiwam-1.0.0.apk` موقّع وجاهز للتثبيت اليدوي |
+| **GitHub Releases** | [أحدث إصدار](https://github.com/rn0x/qiwam/releases/latest) — الملف `qiwam-1.0.1.apk` موقّع وجاهز للتثبيت اليدوي |
 | **Google Play** | [صفحة التطبيق على المتجر](https://play.google.com/store/apps/details?id=me.rn0x.qiwam) |
-| الإصدار | `1.0.0` — `versionCode 1` |
+| الإصدار | `1.0.1` — `versionCode 3` |
 | الحزمة | `me.rn0x.qiwam` |
 | المتطلبات | Android 8.0+ (API 26) · `arm64-v8a` و`x86_64` · التطبيق الهدف API 36 |
-| حجم APK | 204.8 MB (214,748,879 بايت) — يشمل قاعدة المنتجات والنماذج المدمجة |
-| بصمة APK (SHA-256) | `432503430e51085056ce6cbb25f9303a745947de1a38c751b5a14043973b022a` |
+| حجم APK | 204.9 MB (214,830,803 بايت) — يشمل قاعدة المنتجات والنماذج المدمجة |
+| بصمة APK (SHA-256) | `07d5b5ef9970e9052c187f0a5fe41c8134ee4a9c4506abd95999e277a1bfff37` |
 | شهادة التوقيع (SHA-256) | `37:AC:79:84:36:E3:9D:C9:6C:73:89:D5:A6:E5:4A:C0:4F:B5:D9:5C:3F:54:8E:1F:B8:13:AF:1A:23:BE:BB:2B` |
 
 - **عبر Google Play:** تُسلَّم النماذج الكبيرة (Gemma 4 E2B وWhisper) بحِزَم Play Asset Delivery ولا تُحزم داخل APK الأساسي.

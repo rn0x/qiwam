@@ -101,4 +101,5 @@
 - **GitHub Release v1.0.2 (منشور):** https://github.com/rn0x/qiwam/releases/tag/v1.0.2 — الأصول: `qiwam-1.0.2.apk` (214,847,227 بايت — 204.9 MB — SHA-256 `932fba175f55f69f452ce22ad9cef390569bfba920f1ea03b6d261281c848325` — موقّع v2 بشهادة `CN=Qiwam`)، `qiwam-1.0.2.apk.sha256`، و6 لقطات للميزة الجديدة (`01-battery-permission-card.png` … `06-home-background-download.png`) أُضيفت إلى Releases فقط.
 - **AAB الإنتاج الجاهز لرفع Google Play:** `dist/qiwam-1.0.2.aab` (3,840,849,838 بايت — SHA-256 `685f049620c5a5336208b60ae2188e09284251a60869550798227cd915464000`، versionCode 4/versionName 1.0.2) + `dist/qiwam-1.0.2.aab.sha256`؛ موقّع بمفتاح الإصدار (`jarsigner -verify`: `jar verified`) ويضم `base` + 5 حزم Play Asset Delivery، وخالٍ من `build.json`/`qiwam.keystore` وأي مفاتيح.
 - **ملاحظات الإصدار في Play Console:** `store/play/listing-ar.md` القسم 3.2. لا جمع بيانات جديد ولا تغيير في Data safety؛ الصلاحية الجديدة محلية بالكامل.
+- **الدفع والنشر:** `0c4b2c7` (الميزة + رفع الإصدار) و`e6df060` (الوثائق والموقع) مدفوعان إلى `main`، وGitHub Pages نُشر بنجاح من `e6df060`.
 

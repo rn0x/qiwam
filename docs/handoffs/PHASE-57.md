@@ -70,6 +70,7 @@
 - لا جمع بيانات جديد ولا تغيير في Data safety؛ طلب الصلاحية محلي بالكامل.
 
 ## 6) النشر
-- الكوميتات المدفوعة إلى `main`: __PUSH_INFO__
-- GitHub Release: https://github.com/rn0x/qiwam/releases/tag/v1.0.2 — الأصول: `qiwam-1.0.2.apk` و`qiwam-1.0.2.apk.sha256` و6 لقطات للميزة الجديدة.
+- الكوميتات المدفوعة إلى `main`: `0c4b2c7` (الميزة + رفع الإصدار إلى 1.0.2) و`e6df060` (تحديث الوثائق والموقع والـREADME وملاحظات الإصدار إلى 1.0.2) — `git ls-remote origin refs/heads/main` = `e6df0604b424b359a44ab41a83f8e75b159513bf`.
+- GitHub Release: https://github.com/rn0x/qiwam/releases/tag/v1.0.2 — منشور كأحدث إصدار (`releases/latest` يحوّل إليه) ومستهدف على `e6df060`؛ الأصول (8): `qiwam-1.0.2.apk` (214,847,227 بايت، بصمة GitHub `sha256:932fba175f55f69f452ce22ad9cef390569bfba920f1ea03b6d261281c848325` مطابقة)، `qiwam-1.0.2.apk.sha256`، و6 لقطات للميزة الجديدة (`01-battery-permission-card.png` … `06-home-background-download.png`). روابط الإصدار والأصول العامة = HTTP 200 دون مصادقة.
+- **الموقع:** سير عمل `Deploy static site to GitHub Pages` نجح للم commit `e6df060` ونُشرت نسخة الموقع 1.0.2.
 - **المتبقي على المالك:** رفع `dist/qiwam-1.0.2.aab` إلى Google Play Console (المسار: الإنتاج ← إنشاء إصدار جديد) مع ملاحظات الإصدار من `store/play/listing-ar.md` القسم 3.2.

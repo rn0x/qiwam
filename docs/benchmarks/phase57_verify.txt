@@ -39,5 +39,6 @@ bundletool dump manifest: package="me.rn0x.qiwam" versionCode="4" versionName="1
 
 [5] GitHub Release
 الرابط: https://github.com/rn0x/qiwam/releases/tag/v1.0.2
-الحالة: منشور كأحدث إصدار (releases/latest يحوّل إليه) — الأصول: qiwam-1.0.2.apk، qiwam-1.0.2.apk.sha256، 6 صور PNG للميزة الجديدة (01-battery-permission-card.png … 06-home-background-download.png).
-صفحة الإصدار وروابط الأصول العامة تعمل دون مصادقة (HTTP 200)، وبصمة APK المنشورة تطابق 932fba175f55f69f452ce22ad9cef390569bfba920f1ea03b6d261281c848325.
+الحالة: منشور كأحدث إصدار (releases/latest ← /releases/tag/v1.0.2) — الأصول (8): qiwam-1.0.2.apk، qiwam-1.0.2.apk.sha256، 6 صور PNG للميزة الجديدة (01-battery-permission-card.png … 06-home-background-download.png).
+صفحة الإصدار وروابط الأصول العامة تعمل دون مصادقة (HTTP 200)، وبصمة GitHub لملف APK (digest) = sha256:932fba175f55f69f452ce22ad9cef390569bfba920f1ea03b6d261281c848325 مطابقة للملف المحلي.
+سير عمل Deploy static site to GitHub Pages: success — headSha e6df0604b424b359a44ab41a83f8e75b159513bf.

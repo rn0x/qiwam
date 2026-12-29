@@ -95,3 +95,10 @@
   - المحتوى: `base` + 5 وحدات Play Asset Delivery (`whisper_small`، `gemma_mmproj`، `gemma_llm_1`، `gemma_llm_2`، `gemma_llm_3`) + مكتبات 16KB أصلية (`arm64-v8a` و`x86_64`)؛ ولا يتضمن `build.json` أو `qiwam.keystore` أو أي مفاتيح توقيع.
 - **ملاحظات الإصدار في Play Console:** `store/play/listing-ar.md` القسم 3.1. لا تغيير في الصلاحيات أو Data safety (نفس صلاحيات 1.0.0).
 
+## 12) تحديث 1.0.2 — صلاحية العمل في الخلفية وتجهيز النماذج في الخلفية (29 ديسمبر 2026)
+- **سبب التحديث:** إضافة بطاقة «العمل في الخلفية والبطارية» (استثناء تحسين البطارية عبر `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS`) في خطوة الصلاحيات، وإتاحة إكمال الإعداد واستخدام التطبيق أثناء تجهيز النماذج المحلية في الخلفية مع مؤشر عائم أعلى الشاشة يعرض التقدّم والمتبقي والسرعة وحالة كل نموذج، واستئناف تلقائي عند إعادة فتح التطبيق. التفاصيل في `docs/handoffs/PHASE-57.md`.
+- **الصلاحية وسياسة Google Play:** `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` صلاحية وصول خاص مقيّدة؛ تُطلب اختيارياً في سياق الإعداد بشرح واضح ويمكن للمستخدم تجاهلها، مع مسار بديل إلى قائمة تحسين البطارية/إعدادات التطبيق. قد تطلب Play Console إقراراً/تبريراً لهذه الصلاحية عند مراجعة الإصدار.
+- **GitHub Release v1.0.2 (منشور):** https://github.com/rn0x/qiwam/releases/tag/v1.0.2 — الأصول: `qiwam-1.0.2.apk` (214,847,227 بايت — 204.9 MB — SHA-256 `932fba175f55f69f452ce22ad9cef390569bfba920f1ea03b6d261281c848325` — موقّع v2 بشهادة `CN=Qiwam`)، `qiwam-1.0.2.apk.sha256`، و6 لقطات للميزة الجديدة (`01-battery-permission-card.png` … `06-home-background-download.png`) أُضيفت إلى Releases فقط.
+- **AAB الإنتاج الجاهز لرفع Google Play:** `dist/qiwam-1.0.2.aab` (3,840,849,838 بايت — SHA-256 `685f049620c5a5336208b60ae2188e09284251a60869550798227cd915464000`، versionCode 4/versionName 1.0.2) + `dist/qiwam-1.0.2.aab.sha256`؛ موقّع بمفتاح الإصدار (`jarsigner -verify`: `jar verified`) ويضم `base` + 5 حزم Play Asset Delivery، وخالٍ من `build.json`/`qiwam.keystore` وأي مفاتيح.
+- **ملاحظات الإصدار في Play Console:** `store/play/listing-ar.md` القسم 3.2. لا جمع بيانات جديد ولا تغيير في Data safety؛ الصلاحية الجديدة محلية بالكامل.
+

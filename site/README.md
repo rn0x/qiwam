@@ -112,7 +112,7 @@ Select-String -Path site\* -Pattern 'qiwam\.i8x\.net' -Recurse
 ## 7) ملاحظات مهمة
 
 - **زر Google Play** يظهر بحالة «قريباً» (غير قابل للنقر) عن قصد حتى اعتماد النشر على المتجر، ثم عدّله إلى رابط `https://play.google.com/store/apps/details?id=me.rn0x.qiwam`.
-- **روابط التحميل** تشير إلى `https://github.com/rn0x/qiwam/releases/latest` وتعمل الآن لأن المستودع عام (الإصدار `v1.0.1` مع `qiwam-1.0.1.apk`).
+- **روابط التحميل** تشير إلى `https://github.com/rn0x/qiwam/releases/latest` وتعمل الآن لأن المستودع عام (الإصدار `v1.0.2` مع `qiwam-1.0.2.apk`).
 - **روابط GitHub في التذييل** (دليل المستخدم، التوقيع والرفع، المستودع) تعمل الآن أيضاً بعد جعل المستودع عاماً.
 - **لا أسرار ولا تحليلات:** الموقع لا يحتوي أي سكربتات تتبّع (Google Analytics أو غيرهما) ولا مفاتيح ولا روابط خاصة — متوافق مع سياسة خصوصية التطبيق.
 - **HTTPS وشهادة GitHub:** الموقع يعمل الآن على `https://qiwam.i8x.net/` بشهادة Cloudflare (لأن Proxy مفعّل على سجل `qiwam`). شهادة GitHub Pages للنطاق و«Enforce HTTPS» يتطلبان إيقاف Proxy مؤقتاً (DNS only) ثم إعادة حفظ النطاق من Settings ← Pages؛ أو يمكن إبقاء Proxy وتفعيل **Always Use HTTPS** من Cloudflare. الصفحات تتضمن تحويلاً فورياً من `http` إلى `https`. التفاصيل في `docs/handoffs/PHASE-55.md`.

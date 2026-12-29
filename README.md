@@ -18,7 +18,7 @@
   </p>
 
   <p>
-    <strong>الإصدار 1.0.1</strong> · Android 8.0 فأحدث · عربي RTL بالكامل<br>
+    <strong>الإصدار 1.0.2</strong> · Android 8.0 فأحدث · عربي RTL بالكامل<br>
     <a href="https://qiwam.i8x.net/">الموقع الرسمي</a> ·
     <a href="https://github.com/rn0x/qiwam/releases/latest">أحدث إصدار</a> ·
     <a href="store/play/screenshots/">لقطات المتجر</a> ·
@@ -39,7 +39,7 @@
 
 | | الميزة | ما تقدمه |
 |:-:|---|---|
-| <img src="docs/assets/icons/feature-models.svg" width="44" alt=""> | **ذكاء محلي دون إنترنت** | Whisper Small للصوت (190 MB)، FoodSeg103 مدمج للصور (27.6 MB)، وGemma 4 E2B للغة والرؤية (3.91 GB على الأجهزة المدعومة). تنزيل عبر Play Asset Delivery أو مرايا مع تحقق SHA-256، وإيقاف واستئناف آمن. |
+| <img src="docs/assets/icons/feature-models.svg" width="44" alt=""> | **ذكاء محلي دون إنترنت** | Whisper Small للصوت (190 MB)، FoodSeg103 مدمج للصور (27.6 MB)، وGemma 4 E2B للغة والرؤية (3.91 GB على الأجهزة المدعومة). تنزيل عبر Play Asset Delivery أو مرايا مع تحقق SHA-256، وإيقاف واستئناف آمن، مع استمرار التجهيز في الخلفية أثناء استخدام التطبيق ومؤشر تقدّم عائم أعلى الشاشة. |
 | <img src="docs/assets/icons/feature-coach.svg" width="44" alt=""> | **مدرب ذكي محلي** | محادثة عربية تعتمد على بياناتك وتفهم وجباتك وتمارينك، دون إرسال أي محتوى إلى خوادم. |
 | <img src="docs/assets/icons/feature-nutrition.svg" width="44" alt=""> | **تغذية وخطة شخصية** | احتياجك من السعرات والماكروز والماء، خطة غذائية لسبعة أيام، 15 جدول تغذية و45 قائمة يومية. |
 | <img src="docs/assets/icons/feature-plan.svg" width="44" alt=""> | **وجبات مرنة** | أضف وجبتك بصورة أو من المعرض أو بالصوت أو بوصف نصي، مع تحليل محلي وتعديل للمكوّنات، وتوزيع تلقائي على 3–5 وجبات. |
@@ -106,13 +106,13 @@
 
 | | |
 |---|---|
-| **GitHub Releases** | [أحدث إصدار](https://github.com/rn0x/qiwam/releases/latest) — الملف `qiwam-1.0.1.apk` موقّع وجاهز للتثبيت اليدوي |
+| **GitHub Releases** | [أحدث إصدار](https://github.com/rn0x/qiwam/releases/latest) — الملف `qiwam-1.0.2.apk` موقّع وجاهز للتثبيت اليدوي |
 | **Google Play** | [صفحة التطبيق على المتجر](https://play.google.com/store/apps/details?id=me.rn0x.qiwam) |
-| الإصدار | `1.0.1` — `versionCode 3` |
+| الإصدار | `1.0.2` — `versionCode 4` |
 | الحزمة | `me.rn0x.qiwam` |
 | المتطلبات | Android 8.0+ (API 26) · `arm64-v8a` و`x86_64` · التطبيق الهدف API 36 |
-| حجم APK | 204.9 MB (214,830,803 بايت) — يشمل قاعدة المنتجات والنماذج المدمجة |
-| بصمة APK (SHA-256) | `07d5b5ef9970e9052c187f0a5fe41c8134ee4a9c4506abd95999e277a1bfff37` |
+| حجم APK | 204.9 MB (214,847,227 بايت) — يشمل قاعدة المنتجات والنماذج المدمجة |
+| بصمة APK (SHA-256) | `932fba175f55f69f452ce22ad9cef390569bfba920f1ea03b6d261281c848325` |
 | شهادة التوقيع (SHA-256) | `37:AC:79:84:36:E3:9D:C9:6C:73:89:D5:A6:E5:4A:C0:4F:B5:D9:5C:3F:54:8E:1F:B8:13:AF:1A:23:BE:BB:2B` |
 
 - **عبر Google Play:** تُسلَّم النماذج الكبيرة (Gemma 4 E2B وWhisper) بحِزَم Play Asset Delivery ولا تُحزم داخل APK الأساسي.
@@ -147,7 +147,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools\verify-model.ps1
 | البيانات | Room 2.7.2 (`user_version=3`) · DataStore Preferences · SQLite وJSON محليان |
 | الذكاء المحلي | ONNX Runtime Android 1.32.0 (FoodSeg103) · JNI لـllama.cpp (Gemma 4 E2B) وwhisper.cpp (Whisper Small) |
 | النظام | WorkManager · AlarmManager · CameraX 1.4.1 · ZXing 3.5.4 · Health Connect 1.1.0 · PdfDocument · Coil · Play Asset Delivery 2.3.0 |
-| الجودة | 269 اختبار وحدة في 33 فئة (JUnit) · `tools/verify-model.ps1` · أدلة لقطات وسجلات تحقق |
+| الجودة | 274 اختبار وحدة في 34 فئة (JUnit) · `tools/verify-model.ps1` · أدلة لقطات وسجلات تحقق |
 
 ```text
 app/src/main/java/me/rn0x/qiwam/
@@ -156,7 +156,7 @@ app/src/main/java/me/rn0x/qiwam/
   domain/        منطق الخطة والتغذية والتدريب والتهيئة والاستئناف
   ui/            شاشات Compose والمكوّنات والثيم
 app/src/main/assets/   قواعد الغذاء (9,038 عنصراً) والمنتجات (518,251) والنماذج المدمجة
-app/src/test/          269 اختبار وحدة
+app/src/test/          274 اختبار وحدة
 assetpacks/            وحدات Play Asset Delivery: Gemma (4 وحدات) وWhisper
 store/play/            أيقونة المتجر والرسم المميز و20 لقطة
 docs/                  الوثائق والأدلة والهوية
@@ -185,12 +185,13 @@ tools/                 أدوات البيانات والتحقق ومولّد �
 | [`docs/handoffs/PHASE-54.md`](docs/handoffs/PHASE-54.md) | المرحلة 54: الموقع التعريفي الثابت وسياسة الخصوصية ثنائية اللغة |
 | [`docs/handoffs/PHASE-55.md`](docs/handoffs/PHASE-55.md) | المرحلة 55: نشر الموقع على GitHub Pages، فتح المستودع، وربط النطاق qiwam.i8x.net |
 | [`docs/handoffs/PHASE-56.md`](docs/handoffs/PHASE-56.md) | المرحلة 56: إصلاح انهيار ClassCastException في APK الإصدار 1.0.0 (R8/Gson) وإصدار 1.0.1 |
+| [`docs/handoffs/PHASE-57.md`](docs/handoffs/PHASE-57.md) | المرحلة 57: صلاحية العمل في الخلفية (البطارية)، تجهيز النماذج في الخلفية مع مؤشر عائم، وإصدار 1.0.2 |
 | [`Plan.md`](Plan.md) | خطة التطوير الكاملة وسجل المراحل |
 
 ## الخصوصية والصلاحيات
 
 - **لا جمع بيانات:** لا حسابات ولا خوادم ولا تحليلات ولا إعلانات؛ الإنترنت يُستخدم فقط لتنزيل النماذج الاختيارية وعرض صفحة المتجر عند طلب التقييم.
-- **صلاحيات اختيارية بسياق:** الإشعارات، النشاط البدني، الكاميرا، والميكروفون تُطلب عند الحاجة فقط، ولكل منها بديل يعمل عند الرفض (إدخال يدوي، معرض الصور، وصف نصي).
+- **صلاحيات اختيارية بسياق:** الإشعارات، النشاط البدني، الكاميرا، والميكروفون تُطلب عند الحاجة فقط، ولكل منها بديل يعمل عند الرفض (إدخال يدوي، معرض الصور، وصف نصي). ويُطلب استثناء تحسين البطارية اختيارياً لاستمرار عدّ الخطوات وتجهيز النماذج في الخلفية.
 - **الحذف:** «إعدادات ← إعادة ضبط البيانات» يمسح البيانات المحلية ويعيد رحلة التهيئة من البداية.
 - **التنبيه الإرشادي:** التطبيق لا يشخّص ولا يعالج، والقيم المعروضة تقديرية.
 

@@ -1,0 +1,43 @@
+المرحلة 57 — أدلة التحقق من العمل في الخلفية وتجهيز النماذج أثناء الاستخدام وإصدار 1.0.2
+التاريخ: 29 ديسمبر 2026
+
+[1] الاختبارات والبناء
+الأمر: .\gradlew.bat testDebugUnitTest assembleDebug assembleRelease bundleRelease --console=plain
+النتيجة: BUILD SUCCESSFUL in 20m 33s
+نتائج الاختبارات: 274 اختباراً في 34 فئة، 0 فشل (منها 5 اختبارات ModelSetupProgressTest).
+
+[2] APK الإصدار
+الملف: dist/qiwam-1.0.2.apk (نسخة من app/build/outputs/apk/release/app-release.apk)
+الحجم: 214,847,227 بايت (204.9 MB)
+SHA-256: 932fba175f55f69f452ce22ad9cef390569bfba920f1ea03b6d261281c848325
+ملف البصمة: dist/qiwam-1.0.2.apk.sha256 (64 بايت)
+apksigner verify: Verifies — APK Signature Scheme v2
+الشهادة: CN=Qiwam, OU=Mobile, O=rn0x, L=Riyadh, C=SA
+SHA-256 للشهادة: 37ac798436e39dc96c7389d5a6e54ac04fb5d95c3f548e1fb813af1a23bebb2b
+aapt2 dump badging: package: name='me.rn0x.qiwam' versionCode='4' versionName='1.0.2'
+targetSdkVersion: 36 | minSdkVersion: 26 | native-code: arm64-v8a, x86_64
+
+[3] AAB الإنتاج
+الملف: dist/qiwam-1.0.2.aab (نسخة من app/build/outputs/bundle/release/app-release.aab)
+الحجم: 3,840,849,838 بايت
+SHA-256: 685f049620c5a5336208b60ae2188e09284251a60869550798227cd915464000
+ملف البصمة: dist/qiwam-1.0.2.aab.sha256 (64 بايت)
+jarsigner -verify: jar verified (exit 0)
+bundletool dump manifest: package="me.rn0x.qiwam" versionCode="4" versionName="1.0.2" minSdkVersion="26" targetSdkVersion="36"
+المحتوى: base + gemma_llm_1 + gemma_llm_2 + gemma_llm_3 + gemma_mmproj + whisper_small
+فحص الأسرار: لا يوجد build.json أو qiwam.keystore أو أي ملف مفاتيح داخل الحزمة.
+
+[4] التحقق الفعلي على المحاكي emulator-5554 (Android 15 / API 35)
+- صفحة الصلاحيات: بطاقة «العمل في الخلفية والبطارية» ضمن 5 صلاحيات، ونافذة النظام ظهرت، وبعد الموافقة أصبحت الحالة «مسموح / مفعّلة».
+- خطوة النماذج (منخفض الذاكرة): Gemma «غير مطلوب»، FoodSeg «جاهز»، Whisper نزّل 28 MB من 218 MB، وزر «متابعة في الخلفية» ظاهر.
+- خطوة الجاهزية والرئيسية: المؤشر العائم المضغوط «13% • متبقٍ 188 MB»، والبطاقة الموسّعة تعرض 13% و30 MB من 218 MB والسرعة ~29-32 KB/ث والوقت المتبقي وحالة النماذج.
+- تبويب التغذية: المؤشر بقي ظاهراً مع استمرار التنزيل.
+- dumpsys activity services: ModelDownloadService بحالة isForeground=true foregroundId=7301.
+- الإيقاف المؤقت: «التجهيز متوقف مؤقتاً» وWhisper «متوقف» وزر «متابعة التنزيل»، والمتابعة أعادت «جارٍ».
+- am force-stop ثم إعادة التشغيل: استؤنف التنزيل تلقائياً (14%، متبقٍ 186 MB) والخدمة أمامية والمؤشر ظاهر على الرئيسية.
+- APK الإصدار النهائي (1.0.2/versionCode 4): ثُبّت على المحاكي بعد إزالة نسخة debug، وأقلع MainActivity بنجاح دون أي انهيار (logcat -b crash فارغ).
+
+[5] GitHub Release
+الرابط: https://github.com/rn0x/qiwam/releases/tag/v1.0.2
+الحالة: منشور كأحدث إصدار (releases/latest يحوّل إليه) — الأصول: qiwam-1.0.2.apk، qiwam-1.0.2.apk.sha256، 6 صور PNG للميزة الجديدة (01-battery-permission-card.png … 06-home-background-download.png).
+صفحة الإصدار وروابط الأصول العامة تعمل دون مصادقة (HTTP 200)، وبصمة APK المنشورة تطابق 932fba175f55f69f452ce22ad9cef390569bfba920f1ea03b6d261281c848325.

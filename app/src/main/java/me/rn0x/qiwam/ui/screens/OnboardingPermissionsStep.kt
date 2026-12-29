@@ -6,6 +6,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
+import android.os.PowerManager
 import android.provider.Settings
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -31,6 +32,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.BatteryChargingFull
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.DirectionsWalk
 import androidx.compose.material.icons.rounded.Lock
@@ -117,10 +119,25 @@ private val permissionSpecs = listOf(
         icon = Icons.Rounded.Mic,
         color = Color(0xFF8E7CF5),
         permission = Manifest.permission.RECORD_AUDIO
+    ),
+    PermissionSpec(
+        key = "battery",
+        title = "العمل في الخلفية والبطارية",
+        desc = "استثناء قِوام من تحسين البطارية حتى يستمر عدّ خطواتك وتجهيز النماذج في الخلفية دون انقطاع.",
+        fallback = "بدون الاستثناء قد يوقف النظام عدّ الخطوات أو التنزيل عند إغلاق الشاشة — يمكنك تفعيله لاحقاً من إعدادات النظام.",
+        icon = Icons.Rounded.BatteryChargingFull,
+        color = Color(0xFF0E8F72),
+        permission = Manifest.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
     )
 )
 
+private fun ignoringBatteryOptimizations(context: Context): Boolean {
+    val pm = context.getSystemService(Context.POWER_SERVICE) as? PowerManager ?: return false
+    return runCatching { pm.isIgnoringBatteryOptimizations(context.packageName) }.getOrDefault(false)
+}
+
 private fun grantedNow(context: Context, spec: PermissionSpec): Boolean {
+    if (spec.key == "battery") return ignoringBatteryOptimizations(context)
     if (Build.VERSION.SDK_INT < spec.minApi) return true
     val permOk = ContextCompat.checkSelfPermission(context, spec.permission) == PackageManager.PERMISSION_GRANTED
     return if (spec.key == "notifications") permOk && NotificationManagerCompat.from(context).areNotificationsEnabled() else permOk
@@ -133,6 +150,23 @@ private fun openAppSettings(context: Context) {
                 .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         )
     }
+}
+
+/**
+ * يفتح نافذة طلب استثناء قِوام من تحسين البطارية (ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)،
+ * وإن لم تتوفر على الجهاز يفتح قائمة تحسين البطارية العامة، ثم إعدادات التطبيق كحل أخير.
+ */
+private fun openBatteryOptimizationSettings(context: Context) {
+    if (ignoringBatteryOptimizations(context)) return
+    val direct = Intent(
+        Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,
+        Uri.parse("package:${context.packageName}")
+    ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    val list = Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS)
+        .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    val opened = runCatching { context.startActivity(direct) }.isSuccess ||
+        runCatching { context.startActivity(list) }.isSuccess
+    if (!opened) openAppSettings(context)
 }
 
 @Composable
@@ -193,7 +227,10 @@ fun OnboardingPermissionsStep() {
                 onAllow = {
                     pendingKey = spec.key
                     lastDeniedKey = null
-                    if (Build.VERSION.SDK_INT >= spec.minApi) {
+                    if (spec.key == "battery") {
+                        pendingKey = null
+                        openBatteryOptimizationSettings(context)
+                    } else if (Build.VERSION.SDK_INT >= spec.minApi) {
                         runCatching { launcher.launch(spec.permission) }.onFailure {
                             lastDeniedKey = spec.key
                             openAppSettings(context)

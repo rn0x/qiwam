@@ -431,7 +431,7 @@ class ModelDownloadManager(
             }
             waitingForWifi = false
         }
-        ModelDownloadService.stop(appContext)
+        ModelDownloadService.stopTask(appContext, ModelDownloadService.TASK_MODELS)
         publish()
     }
 
@@ -481,7 +481,7 @@ class ModelDownloadManager(
     private fun finishGemmaSetup() {
         setupSkipped = false
         synchronized(lock) { waitingForWifi = false; storageError = null }
-        ModelDownloadService.stop(appContext)
+        ModelDownloadService.stopTask(appContext, ModelDownloadService.TASK_MODELS)
         publish()
     }
 
@@ -520,7 +520,10 @@ class ModelDownloadManager(
         bundledJob?.join()
         val files = manifest.setupFiles()
         val totalAll = files.sumOf { it.sizeBytes }.coerceAtLeast(1L)
-        ModelDownloadService.start(appContext, aggregatePercent(files), "بدء تنزيل نموذج Gemma 4 E2B…")
+        ModelDownloadService.startTask(
+            appContext, ModelDownloadService.TASK_MODELS,
+            aggregatePercent(files), "جارٍ تنزيل نموذج Gemma 4 E2B…"
+        )
         try {
             for (spec in files) {
                 currentCoroutineContext().ensureActive()
@@ -547,7 +550,10 @@ class ModelDownloadManager(
                             prog.getOrPut(spec.id) { Prog() }.apply { status = DownloadStatus.WAITING_WIFI; speed = 0; eta = -1 }
                         }
                         publish()
-                        ModelDownloadService.update(appContext, aggregatePercent(files), "بانتظار اتصال Wi-Fi لإكمال التنزيل…")
+                        ModelDownloadService.updateTask(
+                            appContext, ModelDownloadService.TASK_MODELS,
+                            aggregatePercent(files), "بانتظار اتصال Wi-Fi لإكمال التنزيل…"
+                        )
                         return
                     }
                     is FileOutcome.Failed -> {
@@ -557,6 +563,8 @@ class ModelDownloadManager(
                             }
                         }
                         publish()
+                        // لا تُترك خدمة أمامية/إشعار تقدّم معلّقاً بعد الفشل — التفاصيل تظهر داخل التطبيق.
+                        ModelDownloadService.stopTask(appContext, ModelDownloadService.TASK_MODELS)
                         return
                     }
                 }
@@ -619,7 +627,10 @@ class ModelDownloadManager(
                 }
                 publish()
                 val pct = aggregatePercent(manifest.setupFiles())
-                ModelDownloadService.update(appContext, pct, "جارٍ تجهيز النموذج من حِزَم متجر جوجل بلاي… $pct%")
+                ModelDownloadService.updateTask(
+                    appContext, ModelDownloadService.TASK_MODELS,
+                    pct, "جارٍ تجهيز النموذج من حِزَم متجر جوجل بلاي… $pct%"
+                )
             }
         }
         if (ok) {
@@ -816,7 +827,19 @@ class ModelDownloadManager(
 
     private fun updateServiceProgress(files: List<ModelFileSpec>) {
         val pct = aggregatePercent(files)
-        ModelDownloadService.update(appContext, pct, "جارٍ تنزيل نموذج Gemma 4 E2B… $pct%")
+        val remaining = synchronized(lock) {
+            files.sumOf { spec ->
+                val p = prog[spec.id] ?: return@sumOf spec.sizeBytes
+                if (p.status == DownloadStatus.COMPLETED) 0L
+                else (spec.sizeBytes - p.downloaded.coerceIn(0L, spec.sizeBytes)).coerceAtLeast(0L)
+            }
+        }
+        val text = if (remaining > 0L) {
+            "جارٍ تنزيل نموذج Gemma 4 E2B… $pct% • متبقٍ ${ModelFileState.mbLabel(remaining)}"
+        } else {
+            "جارٍ التحقق من نموذج Gemma 4 E2B… $pct%"
+        }
+        ModelDownloadService.updateTask(appContext, ModelDownloadService.TASK_MODELS, pct, text)
     }
 
     private fun aggregatePercent(files: List<ModelFileSpec>): Int {

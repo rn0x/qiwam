@@ -51,6 +51,7 @@ import me.rn0x.qiwam.domain.onboarding.SetupDraft
 import me.rn0x.qiwam.domain.onboarding.SetupFlow
 import me.rn0x.qiwam.domain.onboarding.SetupStep
 import me.rn0x.qiwam.ui.QiwamViewModel
+import me.rn0x.qiwam.ui.components.ModelDownloadPill
 import me.rn0x.qiwam.ui.components.OnboardingBackdrop
 import me.rn0x.qiwam.ui.components.PrimaryButton
 import me.rn0x.qiwam.ui.components.QiwamWordmark
@@ -129,7 +130,7 @@ fun OnboardingScreen(vm: QiwamViewModel) {
             SetupStep.PERMISSIONS -> "متابعة"
             SetupStep.PROFILE -> "التالي"
             SetupStep.LIFESTYLE -> "حفظ والمتابعة"
-            SetupStep.MODELS -> "متابعة"
+            SetupStep.MODELS -> if (modelsReady) "متابعة" else "متابعة في الخلفية"
             else -> "ابدأ رحلتي الآن"
         },
         nextIcon = when (step) {
@@ -139,13 +140,14 @@ fun OnboardingScreen(vm: QiwamViewModel) {
         },
         nextEnabled = when (step) {
             SetupStep.LIFESTYLE -> !savingProfile
-            SetupStep.MODELS -> modelsReady
-            SetupStep.FINISH -> true
             else -> true
         },
         loading = savingProfile || (step == SetupStep.FINISH && finishing),
         note = when {
-            step == SetupStep.MODELS && !modelsReady -> "أكمل تجهيز النماذج للمتابعة — تقدمك محفوظ تلقائياً ويمكنك العودة لهذه الخطوة في أي وقت."
+            step == SetupStep.MODELS && !modelsReady ->
+                "يمكنك المتابعة الآن واستخدام قِوام مباشرة — يستمر تجهيز النماذج في الخلفية مع مؤشر تقدّم عائم أعلى الشاشة، وتقدمك محفوظ تلقائياً."
+            step == SetupStep.MODELS ->
+                "كل النماذج جاهزة — اضغط «متابعة» لإكمال رحلتك."
             step == SetupStep.FINISH -> "بالضغط على الزر تُنشأ خطتك الغذائية وتُحفظ بياناتك، ثم تنتقل إلى قِوام."
             else -> null
         },
@@ -175,14 +177,12 @@ fun OnboardingScreen(vm: QiwamViewModel) {
                     }
                 }
                 SetupStep.MODELS -> {
-                    if (modelsReady) persistStep(SetupStep.FINISH)
-                    else error = "أكمل تجهيز النماذج المحلية أولاً (Gemma و Whisper)"
+                    // يُسمح بالمتابعة أثناء التنزيل — يستمر التجهيز في الخلفية ويظهر المؤشر العائم.
+                    persistStep(SetupStep.FINISH)
                 }
                 SetupStep.FINISH -> {
                     if (draft.toProfileOrNull() == null && profile == null) {
                         error = "أكمل بياناتك الشخصية أولاً"
-                    } else if (!modelsReady) {
-                        error = "أكمل تجهيز النماذج المحلية أولاً"
                     } else if (!finishing) {
                         vm.finishOnboarding()
                     }
@@ -213,7 +213,8 @@ fun OnboardingScreen(vm: QiwamViewModel) {
                         SetupStep.LIFESTYLE -> OnboardingLifestyleStep(draft) { draft = it }
                         SetupStep.MODELS -> OnboardingModelsStep(vm)
                         SetupStep.FINISH -> OnboardingFinishStep(
-                            profile = profile, draft = draft, gemmaSupported = gemmaSupported
+                            profile = profile, draft = draft, gemmaSupported = gemmaSupported,
+                            modelsReady = modelsReady
                         )
                         else -> Unit
                     }
@@ -225,6 +226,14 @@ fun OnboardingScreen(vm: QiwamViewModel) {
                 error = error,
                 state = state,
                 onBack = { goBack() }
+            )
+        }
+        // مؤشر عائم صغير يظهر أثناء تجهيز النماذج في الخلفية (خطوة النماذج نفسها تعرض اللوحة الكاملة)
+        if (step != SetupStep.MODELS) {
+            ModelDownloadPill(
+                vm = vm,
+                modifier = Modifier.align(Alignment.TopCenter).statusBarsPadding()
+                    .padding(start = 12.dp, end = 12.dp, top = 2.dp)
             )
         }
     }

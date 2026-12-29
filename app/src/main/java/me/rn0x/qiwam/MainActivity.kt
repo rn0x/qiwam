@@ -29,6 +29,7 @@ import androidx.compose.foundation.layout.ime
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.FitnessCenter
@@ -86,6 +87,7 @@ import me.rn0x.qiwam.ui.QiwamViewModel
 import me.rn0x.qiwam.ui.UiEvent
 import me.rn0x.qiwam.ui.components.ExitConfirmDialog
 import me.rn0x.qiwam.ui.components.ExitDialogCopy
+import me.rn0x.qiwam.ui.components.ModelDownloadPill
 import me.rn0x.qiwam.ui.components.PrimaryButton
 import me.rn0x.qiwam.ui.components.QiwamCard
 import me.rn0x.qiwam.ui.components.SharePreviewDialog
@@ -623,6 +625,12 @@ private fun MainScaffold(vm: QiwamViewModel, routeRequest: StateFlow<String?>? =
                 modifier = Modifier.align(Alignment.BottomCenter)
             )
         }
+        // مؤشر عائم صغير أعلى الشاشة أثناء تجهيز النماذج المحلية في الخلفية (يظهر في كل صفحات التطبيق)
+        ModelDownloadPill(
+            vm = vm,
+            modifier = Modifier.align(Alignment.TopCenter).statusBarsPadding()
+                .padding(start = 12.dp, end = 12.dp, top = 2.dp)
+        )
         if (showExitDialog) {
             ExitConfirmDialog(
                 onDismiss = { showExitDialog = false },

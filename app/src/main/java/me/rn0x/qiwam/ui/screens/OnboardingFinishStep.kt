@@ -25,6 +25,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoGraph
 import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.CloudDownload
 import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.LocalFireDepartment
 import androidx.compose.material.icons.rounded.MonitorWeight
@@ -65,7 +66,8 @@ import kotlin.math.abs
 fun OnboardingFinishStep(
     profile: UserProfile?,
     draft: SetupDraft,
-    gemmaSupported: Boolean
+    gemmaSupported: Boolean,
+    modelsReady: Boolean = true
 ) {
     val extra = QiwamColors.extra
     val p = profile ?: draft.toProfileOrNull()
@@ -77,7 +79,7 @@ fun OnboardingFinishStep(
         contentPadding = PaddingValues(start = 20.dp, end = 20.dp, top = 6.dp, bottom = 16.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        item { FinishHeroCard(name = p?.name.orEmpty()) }
+        item { FinishHeroCard(name = p?.name.orEmpty(), modelsReady = modelsReady) }
 
         item {
             QiwamCard(
@@ -91,10 +93,17 @@ fun OnboardingFinishStep(
                     Text("كل شيء في مكانه", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.ExtraBold)
                     ChecklistRow(if (savedName.isNotBlank()) "ملفك الشخصي محفوظ — $savedName" else "ملفك الشخصي محفوظ")
                     ChecklistRow("الصلاحيات: اخترت ما يناسبك — ويمكنك تعديلها في أي وقت من الإعدادات")
-                    ChecklistRow(
-                        if (gemmaSupported) "النماذج المحلية جاهزة: Gemma 4 E2B + FoodSeg103 + Whisper"
-                        else "النماذج المحلية جاهزة: FoodSeg103 + Whisper (Gemma يحتاج جهازاً بذاكرة 6GB فأكثر)"
-                    )
+                    if (modelsReady) {
+                        ChecklistRow(
+                            if (gemmaSupported) "النماذج المحلية جاهزة: Gemma 4 E2B + FoodSeg103 + Whisper"
+                            else "النماذج المحلية جاهزة: FoodSeg103 + Whisper (Gemma يحتاج جهازاً بذاكرة 6GB فأكثر)"
+                        )
+                    } else {
+                        ChecklistRow(
+                            "تجهيز النماذج المحلية يكمل في الخلفية — استخدم قِوام الآن وتابع التقدّم والمتبقي من المؤشر العائم أعلى الشاشة.",
+                            done = false
+                        )
+                    }
                 }
             }
         }
@@ -115,7 +124,7 @@ fun OnboardingFinishStep(
 }
 
 @Composable
-private fun FinishHeroCard(name: String) {
+private fun FinishHeroCard(name: String, modelsReady: Boolean) {
     val extra = QiwamColors.extra
     val transition = rememberInfiniteTransition(label = "finishHero")
     val drift by transition.animateFloat(
@@ -163,7 +172,8 @@ private fun FinishHeroCard(name: String) {
             )
             Spacer(Modifier.height(5.dp))
             Text(
-                "أكملت إعداد قِوام — خطتك الغذائية وذكاؤك المحلي جاهزان للعمل دون إنترنت.",
+                if (modelsReady) "أكملت إعداد قِوام — خطتك الغذائية وذكاؤك المحلي جاهزان للعمل دون إنترنت."
+                else "أكملت إعداد قِوام — خطتك الغذائية جاهزة الآن، وذكاؤك المحلي يكمل تجهيزه في الخلفية.",
                 color = Color.White.copy(alpha = 0.90f), style = MaterialTheme.typography.bodySmall,
                 textAlign = TextAlign.Center, lineHeight = 20.sp
             )
@@ -172,17 +182,24 @@ private fun FinishHeroCard(name: String) {
                 Modifier.clip(RoundedCornerShape(50)).background(Color.White.copy(alpha = 0.14f)).padding(horizontal = 13.dp, vertical = 7.dp),
                 verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)
             ) {
-                Icon(Icons.Rounded.CheckCircle, null, tint = extra.lime, modifier = Modifier.size(15.dp))
-                Text("الإعداد مكتمل • يعمل دون إنترنت", color = Color.White, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold)
+                Icon(
+                    if (modelsReady) Icons.Rounded.CheckCircle else Icons.Rounded.CloudDownload,
+                    null, tint = extra.lime, modifier = Modifier.size(15.dp)
+                )
+                Text(
+                    if (modelsReady) "الإعداد مكتمل • يعمل دون إنترنت" else "الإعداد مكتمل • التنزيل يكمل في الخلفية",
+                    color = Color.White, style = MaterialTheme.typography.labelMedium, fontWeight = FontWeight.Bold
+                )
             }
         }
     }
 }
 
 @Composable
-private fun ChecklistRow(text: String) {
+private fun ChecklistRow(text: String, done: Boolean = true) {
+    val tint = if (done) QiwamColors.extra.success else MaterialTheme.colorScheme.primary
     Row(verticalAlignment = Alignment.Top, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        Icon(Icons.Rounded.CheckCircle, null, tint = QiwamColors.extra.success, modifier = Modifier.size(18.dp))
+        Icon(if (done) Icons.Rounded.CheckCircle else Icons.Rounded.CloudDownload, null, tint = tint, modifier = Modifier.size(18.dp))
         Text(text, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurface, modifier = Modifier.weight(1f), lineHeight = 19.sp)
     }
 }

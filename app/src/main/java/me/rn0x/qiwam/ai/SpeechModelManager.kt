@@ -21,6 +21,7 @@ import java.security.MessageDigest
 import java.util.concurrent.atomic.AtomicBoolean
 import java.util.Locale
 import kotlin.math.roundToInt
+import me.rn0x.qiwam.services.ModelDownloadService
 
 enum class SpeechModelStatus { NOT_DOWNLOADED, DOWNLOADING, READY, ERROR, PAUSED }
 
@@ -181,6 +182,11 @@ class SpeechModelManager(context: Context) {
         }
         previous?.cancel()
         _state.value = _state.value.copy(status = SpeechModelStatus.DOWNLOADING, error = null, speedBps = 0L)
+        val startPct = _state.value.percent
+        ModelDownloadService.startTask(
+            appContext, ModelDownloadService.TASK_SPEECH, startPct,
+            "جارٍ تنزيل نموذج الصوت Whisper… $startPct%"
+        )
         downloadJob = scope.launch {
             try {
                 val free = runCatching { root.usableSpace }.getOrDefault(Long.MAX_VALUE)
@@ -201,11 +207,7 @@ class SpeechModelManager(context: Context) {
                         val now = System.currentTimeMillis()
                         if (!flag.get() && (now - lastPackEmit >= 300L || done >= total)) {
                             lastPackEmit = now
-                            _state.value = _state.value.copy(
-                                status = SpeechModelStatus.DOWNLOADING,
-                                downloadedBytes = done.coerceIn(0L, SIZE_BYTES),
-                                speedBps = 0L
-                            )
+                            emitProgress(done, 0L)
                         }
                     }
                 }.getOrDefault(false)
@@ -254,7 +256,7 @@ class SpeechModelManager(context: Context) {
                     error = "تعذّر تنزيل النموذج: ${t.message ?: "تحقّق من الاتصال"}"
                 )
             } finally {
-                synchronized(lock) {
+                val wasCurrent = synchronized(lock) {
                     if (activeConnFlag === flag) {
                         activeConn = null
                         activeConnFlag = null
@@ -263,10 +265,29 @@ class SpeechModelManager(context: Context) {
                         running = false
                         activeCancel = null
                         downloadJob = null
-                    }
+                        true
+                    } else false
                 }
+                if (wasCurrent) ModelDownloadService.stopTask(appContext, ModelDownloadService.TASK_SPEECH)
             }
         }
+    }
+
+    /** تحديث حالة التنزيل + إشعار التقدّم الموحّد (يُستدعى من مساري Play Asset Delivery وHTTP). */
+    private fun emitProgress(downloaded: Long, speedBps: Long) {
+        val bounded = downloaded.coerceIn(0L, SIZE_BYTES)
+        _state.value = _state.value.copy(
+            status = SpeechModelStatus.DOWNLOADING,
+            downloadedBytes = bounded,
+            speedBps = speedBps,
+            error = null
+        )
+        val pct = _state.value.percent
+        val remaining = (SIZE_BYTES - bounded).coerceAtLeast(0L)
+        ModelDownloadService.updateTask(
+            appContext, ModelDownloadService.TASK_SPEECH, pct,
+            "جارٍ تنزيل نموذج الصوت Whisper… $pct% • متبقٍ ${mbLabel(remaining)}"
+        )
     }
 
     /**
@@ -308,7 +329,7 @@ class SpeechModelManager(context: Context) {
                                 var lastEmit = 0L
                                 var lastBytes = total
                                 var lastTime = System.currentTimeMillis()
-                                _state.value = _state.value.copy(status = SpeechModelStatus.DOWNLOADING, downloadedBytes = total, error = null)
+                                emitProgress(total, 0L)
                                 while (true) {
                                     if (flag.get()) throw CancellationException("paused")
                                     val n = ins.read(buf)
@@ -319,21 +340,13 @@ class SpeechModelManager(context: Context) {
                                     if (now - lastEmit >= 400L) {
                                         val dt = (now - lastTime).coerceAtLeast(1L)
                                         val speed = ((total - lastBytes) * 1000L / dt).coerceAtLeast(0L)
-                                        if (!flag.get()) {
-                                            _state.value = _state.value.copy(
-                                                status = SpeechModelStatus.DOWNLOADING,
-                                                downloadedBytes = total.coerceAtMost(SIZE_BYTES),
-                                                speedBps = speed
-                                            )
-                                        }
+                                        if (!flag.get()) emitProgress(total.toLong(), speed)
                                         lastEmit = now
                                         lastBytes = total
                                         lastTime = now
                                     }
                                 }
-                                if (!flag.get()) {
-                                    _state.value = _state.value.copy(downloadedBytes = total.coerceAtMost(SIZE_BYTES), speedBps = 0L)
-                                }
+                                if (!flag.get()) emitProgress(total.toLong(), 0L)
                             }
                         }
                         if (flag.get()) throw CancellationException("paused")

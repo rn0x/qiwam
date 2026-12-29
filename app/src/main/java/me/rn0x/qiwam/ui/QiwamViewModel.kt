@@ -15,6 +15,7 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.isActive
@@ -88,6 +89,7 @@ import me.rn0x.qiwam.domain.nutrition.MealTableVariation
 import me.rn0x.qiwam.domain.nutrition.MealTablesData
 import me.rn0x.qiwam.domain.nutrition.NutritionCalculator
 import me.rn0x.qiwam.domain.onboarding.SetupDraft
+import me.rn0x.qiwam.domain.onboarding.SetupFlow
 import me.rn0x.qiwam.domain.onboarding.SetupStep
 import me.rn0x.qiwam.reports.DayCardTargets
 import me.rn0x.qiwam.reports.MealShareStyle
@@ -326,6 +328,16 @@ class QiwamViewModel(application: Application) : AndroidViewModel(application) {
         viewModelScope.launch {
             runCatching { repo.ensureSeeded(); modelDownloadManager.refresh() }
         }
+        // استئناف تجهيز النماذج تلقائياً في الخلفية عند إعادة فتح التطبيق (بعد حفظ الملف الشخصي)
+        // إذا لم تكن جاهزة بعد — حتى لو أكمل المستخدم الإعداد وتصفّح التطبيق أثناء التنزيل.
+        viewModelScope.launch {
+            runCatching {
+                val s = repo.settings.first()
+                if ((s.onboardingDone || s.setupCompleted) && !modelsReadyNow()) {
+                    startOnboardingModels()
+                }
+            }
+        }
         refreshCatalogInfo()
         viewModelScope.launch(Dispatchers.IO) {
             runCatching {
@@ -500,7 +512,21 @@ class QiwamViewModel(application: Application) : AndroidViewModel(application) {
         runCatching { container.speechModelManager.pauseDownload() }
     }
 
-    /** إنهاء رحلة التهيئة: يُعلن اكتمال الإعداد (الملف + الصلاحيات + النماذج) ويدخل التطبيق الرئيسي. */
+    /** هل كل النماذج المطلوبة جاهزة الآن (Gemma إن كان مدعوماً + FoodSeg + Whisper)؟ */
+    private fun modelsReadyNow(): Boolean {
+        val st = setupState.value
+        val sp = speechModelState.value
+        return SetupFlow.requiredModelsReady(
+            gemmaSupported = st.advice.supported,
+            gemmaFilesReady = st.allDone && st.totalBytes > 0,
+            whisperReady = sp.ready
+        )
+    }
+
+    /**
+     * إنهاء رحلة التهيئة: يُعلن اكتمال الإعداد ويدخل التطبيق الرئيسي.
+     * إن كانت النماذج ما تزال تُنزَّل فيكمل تنزيلها في الخلفية مع المؤشر العائم.
+     */
     fun finishOnboarding() {
         if (_finishingSetup.value) return
         _finishingSetup.value = true
@@ -513,7 +539,10 @@ class QiwamViewModel(application: Application) : AndroidViewModel(application) {
                 prefs().clearSetupDraft()
                 ReminderScheduler.rescheduleAll(app, prefs().current().reminders)
             }.onSuccess {
-                message("تم إنشاء خطتك المخصصة بنجاح — رحلة سعيدة مع قِوام")
+                message(
+                    if (modelsReadyNow()) "تم إنشاء خطتك المخصصة بنجاح — رحلة سعيدة مع قِوام"
+                    else "تم إنشاء خطتك المخصصة — وتجهيز الذكاء المحلي يكمل في الخلفية"
+                )
                 _finishingSetup.value = false
             }.onFailure {
                 _finishingSetup.value = false
